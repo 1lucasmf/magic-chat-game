@@ -1,0 +1,95 @@
+# Quandrix Unlimited — precon-original
+
+Use Zimone e marcadores para reduzir o custo de mágicas com X e crescer exponencialmente.
+
+Fonte: [lista integral EDHREC](https://edhrec.com/precons/quandrix-unlimited). 100 cartas. Guia inicial; fichas com descrição pendente precisam de consulta ao Oracle e explicação em português antes de uso.
+
+- 1 × [Zimone, Infinite Analyst](../../cartas/edhrec-parte-08.md#a92b6d577c5a9c)
+- 1 × [Altered Ego](../../cartas/edhrec-parte-01.md#c493da9a5cf2c2) — PT-BR pendente
+- 1 × [Benevolent Hydra](../../cartas/edhrec-parte-01.md#1a50759e675a3c) — PT-BR pendente
+- 1 × [Deekah, Fractal Theorist](../../cartas/edhrec-parte-02.md#3311ee4d8a7683) — PT-BR pendente
+- 1 × [Elusive Otter // Grove's Bounty](../../cartas/edhrec-parte-02.md#01350f536fd2ab) (EDHREC: Elusive Otter) — PT-BR pendente
+- 1 × [Forgotten Ancient](../../cartas/parte-03.md#728f000e6fcc60) — PT-BR pendente
+- 1 × [Goldvein Hydra](../../cartas/edhrec-parte-03.md#d48f795f41a9db) — PT-BR pendente
+- 1 × [Guardian Augmenter](../../cartas/edhrec-parte-03.md#19c2cb9eee005e) — PT-BR pendente
+- 1 × [Hangarback Walker](../../cartas/edhrec-parte-03.md#38e2692bb9e63b) — PT-BR pendente
+- 1 × [Hydroid Krasis](../../cartas/edhrec-parte-03.md#bbca31d9e969c7) — PT-BR pendente
+- 1 × [Ingenious Prodigy](../../cartas/edhrec-parte-04.md#1b323ca03714e1) — PT-BR pendente
+- 1 × [Kami of Whispered Hopes](../../cartas/parte-05.md#7f3ac7d10d7d28) — PT-BR pendente
+- 1 × [Kinetic Ooze](../../cartas/edhrec-parte-04.md#7eb904e787c2f8) — PT-BR pendente
+- 1 × [Lifeblood Hydra](../../cartas/edhrec-parte-04.md#e8349686294c45) — PT-BR pendente
+- 1 × [Nev, the Practical Dean](../../cartas/edhrec-parte-05.md#c3387d6eef9db9) — PT-BR pendente
+- 1 × [Owlin Spiralmancer](../../cartas/edhrec-parte-05.md#db2afb26f7143c) — PT-BR pendente
+- 1 × [Primo, the Unbounded](../../cartas/edhrec-parte-05.md#d705973cf87e07) — PT-BR pendente
+- 1 × [Primordial Hydra](../../cartas/edhrec-parte-05.md#bf2964bb5e52e3) — PT-BR pendente
+- 1 × [Quandrix Apprentice](../../cartas/edhrec-parte-05.md#15d2c1a711bc55) — PT-BR pendente
+- 1 × [Steelbane Hydra](../../cartas/parte-07.md#d24b75f6c44e2b) — PT-BR pendente
+- 1 × [Stonecoil Serpent](../../cartas/edhrec-parte-07.md#25ff6361e7e942) — PT-BR pendente
+- 1 × [Striding Shotcaller // Run the Play](../../cartas/edhrec-parte-07.md#8306d1cb5ad76f) (EDHREC: Striding Shotcaller) — PT-BR pendente
+- 1 × [Tanazir Quandrix](../../cartas/edhrec-parte-07.md#a5c89c5c8345ac) — PT-BR pendente
+- 1 × [The Goose Mother](../../cartas/edhrec-parte-07.md#b8ac8158b117a7) — PT-BR pendente
+- 1 × [Troyan, Gutsy Explorer](../../cartas/edhrec-parte-07.md#d7fcf041b03497) — PT-BR pendente
+- 1 × [Yavimaya Bloomsage // Channel](../../cartas/edhrec-parte-08.md#d707f6c3005919) (EDHREC: Yavimaya Bloomsage) — PT-BR pendente
+- 1 × [Zimone, All-Questioning](../../cartas/edhrec-parte-08.md#8761830db46909) — PT-BR pendente
+- 1 × [Zimone, Quandrix Prodigy](../../cartas/edhrec-parte-08.md#b18fa40334911e) — PT-BR pendente
+- 1 × [Beast Within](../../cartas/parte-01.md#44681e1384584e)
+- 1 × [Biomass Mutation](../../cartas/edhrec-parte-01.md#1f29d6461f5c91) — PT-BR pendente
+- 1 × [Commander's Insight](../../cartas/edhrec-parte-02.md#4650b830c9f5e8) — PT-BR pendente
+- 1 × [Decisive Denial](../../cartas/edhrec-parte-02.md#130e0d187df201) — PT-BR pendente
+- 1 × [Eureka Moment](../../cartas/edhrec-parte-03.md#ad373afa33e368) — PT-BR pendente
+- 1 × [Nexus Mentality](../../cartas/edhrec-parte-05.md#4e6983d39a30f4) — PT-BR pendente
+- 1 × [Perplexing Test](../../cartas/parte-06.md#b95237e24c36af) — PT-BR pendente
+- 1 × [Pull from Tomorrow](../../cartas/edhrec-parte-05.md#cf57350367ead3) — PT-BR pendente
+- 1 × [Quandrix Charm](../../cartas/edhrec-parte-05.md#7e58f7edff9d86) — PT-BR pendente
+- 1 × [Quandrix Command](../../cartas/edhrec-parte-05.md#78c979855ccaea) — PT-BR pendente
+- 1 × [Rapid Hybridization](../../cartas/parte-06.md#35605c48159a14) — PT-BR pendente
+- 1 × [Silkguard](../../cartas/edhrec-parte-06.md#46aec138dd8f45) — PT-BR pendente
+- 1 × [Stroke of Genius](../../cartas/edhrec-parte-07.md#6362a06b42bcbe) — PT-BR pendente
+- 1 × [Tyvar's Stand](../../cartas/parte-09.md#82e49968501549) — PT-BR pendente
+- 1 × [Zimone's Hypothesis](../../cartas/edhrec-parte-08.md#81a002d4486aa2) — PT-BR pendente
+- 1 × [Animist's Awakening](../../cartas/edhrec-parte-01.md#647c7a73d42f5f) — PT-BR pendente
+- 1 × [Curse of the Swine](../../cartas/edhrec-parte-02.md#a7ae19730c88de) — PT-BR pendente
+- 1 × [Entrancing Melody](../../cartas/edhrec-parte-03.md#a78ba04b8ba889) — PT-BR pendente
+- 1 × [Expansion Algorithm](../../cartas/edhrec-parte-03.md#5197c4ec87da2c) — PT-BR pendente
+- 1 × [Nature's Lore](../../cartas/parte-06.md#c68918ff5ddda6)
+- 1 × [Open the Way](../../cartas/edhrec-parte-05.md#4144d3cd908732) — PT-BR pendente
+- 1 × [Oversimplify](../../cartas/edhrec-parte-05.md#da59d1212c4852) — PT-BR pendente
+- 1 × [Primal Might](../../cartas/edhrec-parte-05.md#8b7549ec682a1f) — PT-BR pendente
+- 1 × [Three Visits](../../cartas/parte-08.md#1a3c3fd4578e98)
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Astral Cornucopia](../../cartas/edhrec-parte-01.md#240709398b6441) — PT-BR pendente
+- 1 × [Brass Infiniscope](../../cartas/edhrec-parte-01.md#ae16ef0d5cbcb2) — PT-BR pendente
+- 1 × [Elementalist's Palette](../../cartas/edhrec-parte-02.md#d2ff0933388a30) — PT-BR pendente
+- 1 × [Fractal Harness](../../cartas/edhrec-parte-03.md#d16ba6b01df3b9) — PT-BR pendente
+- 1 × [Ozolith, the Shattered Spire](../../cartas/parte-06.md#b49a9808bc0c7f) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Hardened Scales](../../cartas/parte-04.md#a6c696db17f95a) — PT-BR pendente
+- 1 × [Lattice Library](../../cartas/edhrec-parte-04.md#433b618d4deeae) — PT-BR pendente
+- 1 × [Mana Bloom](../../cartas/edhrec-parte-04.md#7036fa88ebdbb9) — PT-BR pendente
+- 1 × [Unbound Flourishing](../../cartas/edhrec-parte-08.md#66c69b8d16274c) — PT-BR pendente
+- 1 × [Alchemist's Refuge](../../cartas/parte-01.md#c4adf17021da76) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 1 × [Fabled Passage](../../cartas/parte-03.md#55aaa0a80e18ad) — PT-BR pendente
+- 1 × [Flooded Grove](../../cartas/parte-03.md#84a5fcae67cfb5) — PT-BR pendente
+- 6 × [Forest](../../cartas/parte-03.md#eed88b3afe90b7)
+- 1 × [Hinterland Harbor](../../cartas/parte-04.md#33e69e3a83a759) — PT-BR pendente
+- 7 × [Island](../../cartas/parte-05.md#730f5017a47fd1)
+- 1 × [Opal Palace](../../cartas/edhrec-parte-05.md#dabb2c113fc171) — PT-BR pendente
+- 1 × [Oran-Rief, the Vastwood](../../cartas/edhrec-parte-05.md#9d9ba28906f51f) — PT-BR pendente
+- 1 × [Overflowing Basin](../../cartas/edhrec-parte-05.md#8ba6e7cd711401) — PT-BR pendente
+- 1 × [Paradox Gardens](../../cartas/edhrec-parte-05.md#e1d0a54c96a23e) — PT-BR pendente
+- 1 × [Path of Ancestry](../../cartas/parte-06.md#3fdf7423976593) — PT-BR pendente
+- 1 × [Quandrix Campus](../../cartas/edhrec-parte-05.md#f7f403900a946b) — PT-BR pendente
+- 1 × [Rain-Slicked Copse](../../cartas/edhrec-parte-05.md#968baf2ab1383b) — PT-BR pendente
+- 1 × [Reliquary Tower](../../cartas/parte-06.md#64cb7a875ce0e9) — PT-BR pendente
+- 1 × [Rogue's Passage](../../cartas/parte-07.md#db9491b16d0583) — PT-BR pendente
+- 1 × [Sodden Verdure](../../cartas/edhrec-parte-06.md#28d45ffb78e7c4) — PT-BR pendente
+- 1 × [Study Hall](../../cartas/edhrec-parte-07.md#aa357ae1116ef4) — PT-BR pendente
+- 1 × [Tangled Islet](../../cartas/edhrec-parte-07.md#5c455f892782f6) — PT-BR pendente
+- 1 × [Temple of Mystery](../../cartas/edhrec-parte-07.md#9e1daf5716768a) — PT-BR pendente
+- 1 × [Temple of the False God](../../cartas/edhrec-parte-07.md#1808fe866fbc97) — PT-BR pendente
+- 1 × [Terramorphic Expanse](../../cartas/parte-08.md#388053997c1c0f) — PT-BR pendente
+- 1 × [Turbulent Wilderness](../../cartas/edhrec-parte-07.md#c3dce56667e141) — PT-BR pendente
+- 1 × [Vineglimmer Snarl](../../cartas/parte-09.md#78dadeb2850282) — PT-BR pendente
+- 1 × [Yavimaya Coast](../../cartas/parte-09.md#2445887053e58f) — PT-BR pendente

@@ -12,14 +12,22 @@
       ],
       "origin_type": "precon",
       "source_type": "list",
-      "source_url": "https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+      "source_url": "https://edhrec.com/precons/limit-break",
       "source_date": "2026-12-23",
       "source_filters": {
         "import_batch": "2026-12-23",
         "guide_count": 17,
         "distinct_count": 94,
         "collection_role": "owned_or_in_testing",
-        "precon_comparison": "pending_official_export"
+        "precon_comparison": "pending_official_export",
+        "list_fingerprint": "0fe353162df88d987a6e14512ebfca13cf11ffb30a17bd1244d8e10c76b727d7",
+        "composition_fingerprint": "1eb018d076f1003ef2f1f3f6afb46159455559115aef332b8369c605d5e7d073",
+        "commander_fingerprint": "2fd917ebf174410622d0dc2bc185961b99178c4a09f543aeba85fde9f7baa29c",
+        "edhrec_decklist_url": "https://edhrec.com/precons/limit-break",
+        "edhrec_decklist_match": "exact_100_and_commanders",
+        "edhrec_checked_at": "2026-12-23",
+        "matchmaking_preferred": true,
+        "previous_source_url": "https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists"
       },
       "source_bracket": 2,
       "sha256": "e3cb78ec737d3754af46a51ce50a88b51b86419162abd46fdded1c41e6d07204",
@@ -80,7 +88,8 @@
         "notes": [
           "Lista original reconstruída exatamente pela reversão das quatro trocas documentadas da lista física; comparação integral com exportação oficial pendente. Fonte pública: https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
           "Lista preservada com 100 cartas; não altera configuração física.",
-          "17/94 fichas PT-BR iniciais; completar e revisar antes de verified."
+          "17/94 fichas PT-BR iniciais; completar e revisar antes de verified.",
+          "Comparação de 100 cartas e comandantes com decklist EDHREC em 2026-12-23: correspondência exata, sem nova versão; exportação oficial independente continua pendente."
         ]
       }
     },
@@ -101,7 +110,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 19,
         "distinct_count": 94,
-        "collection_role": "owned_or_in_testing"
+        "collection_role": "owned_or_in_testing",
+        "list_fingerprint": "27b8a45a48cd3c915a716a9814267247cabb29be7c88dea64579bcab4866b227",
+        "composition_fingerprint": "f4986b6c3c5934c369d1e65d6ec055985dff47bffe27bcb46fdf50e7275a9539",
+        "commander_fingerprint": "2fd917ebf174410622d0dc2bc185961b99178c4a09f543aeba85fde9f7baa29c"
       },
       "source_bracket": 2,
       "sha256": "b0adc2802ce9e34efea86711cb87b5c162645fb5702b74109d3ba2406c9e7129",
@@ -184,7 +196,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 23,
         "distinct_count": 94,
-        "collection_role": "owned_or_in_testing"
+        "collection_role": "owned_or_in_testing",
+        "list_fingerprint": "0c07454d9699e9f65b800a315c9b996d9db6ff867cfaf628b0b49614fba62590",
+        "composition_fingerprint": "538aa681e8fc16d6a8d6d45d6e433832bfb19fae488b51174b1707b1a6bee87c",
+        "commander_fingerprint": "2fd917ebf174410622d0dc2bc185961b99178c4a09f543aeba85fde9f7baa29c"
       },
       "source_bracket": 3,
       "sha256": "ca4f9bd174c6a9412443ccb70d70c124d1bd5b1818a2d3246d831415c668ba23",
@@ -278,7 +293,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 21,
         "distinct_count": 94,
-        "collection_role": "owned_or_in_testing"
+        "collection_role": "owned_or_in_testing",
+        "list_fingerprint": "353341ab7ad88915629664cacbacc6837dd624b9fb910dafb591654d3c886817",
+        "composition_fingerprint": "a254e3c48f9fe7784138caff919d81e4ffdf12143517faf4d957a2e53251c95e",
+        "commander_fingerprint": "2fd917ebf174410622d0dc2bc185961b99178c4a09f543aeba85fde9f7baa29c"
       },
       "source_bracket": 3,
       "sha256": "62811620dd7896862cf5b276e65a1872cb1681a1a986cc09cd6468e072f3773b",
@@ -366,7 +384,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 27,
         "distinct_count": 97,
-        "collection_role": "owned_or_in_testing"
+        "collection_role": "owned_or_in_testing",
+        "list_fingerprint": "0d3229b2a7e1af3bdf31ede85971c30cd50f9a08910696f65b7f0a643bdb2080",
+        "composition_fingerprint": "4ec36390f4b50b789423667192df6571f42335294fdf28d79709caa3e7db783f",
+        "commander_fingerprint": "2fd917ebf174410622d0dc2bc185961b99178c4a09f543aeba85fde9f7baa29c"
       },
       "source_bracket": 3,
       "sha256": "3e06e1412195facb5d7cfde8f2fca3af6199c31c2ee442f3bdb576966b3e6069",
@@ -460,7 +481,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 25,
         "distinct_count": 97,
-        "collection_role": "owned_or_in_testing"
+        "collection_role": "owned_or_in_testing",
+        "list_fingerprint": "70093c42991e018e49ebfb8902b199cba7fdad7f374252b50b8fe62afacaf44a",
+        "composition_fingerprint": "a3260097fef0ff599cd2ef7519eb629adb7536f4470aff39309b90f5239f912c",
+        "commander_fingerprint": "2fd917ebf174410622d0dc2bc185961b99178c4a09f543aeba85fde9f7baa29c"
       },
       "source_bracket": 3,
       "sha256": "675425e338f9b1d0212e242b1452752da57ddfd4fe3fe8d1f2fb25e40104b697",
@@ -554,7 +578,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 17,
         "distinct_count": 83,
-        "collection_role": "owned_or_in_testing"
+        "collection_role": "owned_or_in_testing",
+        "list_fingerprint": "fed2153f60acddf4e849a2730656b927782463de2b62b0d6de0e7f35559a1864",
+        "composition_fingerprint": "c115598d61e86086ccb2f2446163a1fb83b75c1294aade7c32fc37f4240dd6d9",
+        "commander_fingerprint": "15b3d3e9d36b6508001132be3bafbfd7dda4b23cc7f1ae93303aa3df92a1ef0d"
       },
       "source_bracket": null,
       "sha256": "77a1a6ab53cddafa5a6031214b040029ffa21dc112548d0c7bfe148284c0eb81",
@@ -636,7 +663,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 21,
         "distinct_count": 82,
-        "collection_role": "owned_or_in_testing"
+        "collection_role": "owned_or_in_testing",
+        "list_fingerprint": "ace4f460af763b2296957f9fa4653514c39533945ea90a8b40eb1e03623207a6",
+        "composition_fingerprint": "060f560da031db9f9c8745f333f224a6915c77c29526941704afb261b45e8038",
+        "commander_fingerprint": "15b3d3e9d36b6508001132be3bafbfd7dda4b23cc7f1ae93303aa3df92a1ef0d"
       },
       "source_bracket": 3,
       "sha256": "d0e1fa9680a9efe685148786c34d534fd366c52cca9c527ead7d9566401817d0",
@@ -723,7 +753,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 21,
         "distinct_count": 82,
-        "collection_role": "owned_or_in_testing"
+        "collection_role": "owned_or_in_testing",
+        "list_fingerprint": "192e5bf2af6083e3146d2e474c29de940f484a86fa057e792c796dd1493e7f94",
+        "composition_fingerprint": "c0fdb7fae6646bc757f7ab53e51e2ded4468c28029e6b26e1d08e6be755f2a43",
+        "commander_fingerprint": "15b3d3e9d36b6508001132be3bafbfd7dda4b23cc7f1ae93303aa3df92a1ef0d"
       },
       "source_bracket": 3,
       "sha256": "4e973408516adb7dd7e8712e8e11a8ffc9af133070ad29c078891923d97d45fc",
@@ -810,7 +843,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 26,
         "distinct_count": 82,
-        "collection_role": "owned_or_in_testing"
+        "collection_role": "owned_or_in_testing",
+        "list_fingerprint": "b2b296378ea4586c946f131b8bf6ddb095300cb6dcd0d284e902547b153e76bc",
+        "composition_fingerprint": "0592226df29d2b0ee7860045441c7ddef8d145a44a6a4012f5b17b729778c721",
+        "commander_fingerprint": "15b3d3e9d36b6508001132be3bafbfd7dda4b23cc7f1ae93303aa3df92a1ef0d"
       },
       "source_bracket": 3,
       "sha256": "84f6b42766314ad33aeb7eed98194b1f3f13a958d23c69eb4cf97f33959b8c41",
@@ -903,7 +939,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 24,
         "distinct_count": 82,
-        "collection_role": "owned_or_in_testing"
+        "collection_role": "owned_or_in_testing",
+        "list_fingerprint": "c0d1bbada7438c9e038402fca164c130aeb1612593023155cb7d39d5db1b9c56",
+        "composition_fingerprint": "1b4ef57021735b425ac5fb9a73113135ca6919aefc5748431bda1d3e30969cca",
+        "commander_fingerprint": "15b3d3e9d36b6508001132be3bafbfd7dda4b23cc7f1ae93303aa3df92a1ef0d"
       },
       "source_bracket": 3,
       "sha256": "fb2ea45b2547daed16593b1a6e9fcb70d89dc6cc8c23292e9893dc8a1dd4ed9e",
@@ -990,7 +1029,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 32,
         "distinct_count": 82,
-        "collection_role": "owned_or_in_testing"
+        "collection_role": "owned_or_in_testing",
+        "list_fingerprint": "76907fd0de1847918ed6d85a6c5e1e434fdffa4445fc03783c67a9f3783c765a",
+        "composition_fingerprint": "221dc28e70656b852b48fa6baceadb7da3a4d0da32f9e2b05ea873e189c96807",
+        "commander_fingerprint": "15b3d3e9d36b6508001132be3bafbfd7dda4b23cc7f1ae93303aa3df92a1ef0d"
       },
       "source_bracket": 3,
       "sha256": "cb6f512ac4c256093b6612af80fceac3b570f605e74b1f6c4213ee70f3587bab",
@@ -1084,7 +1126,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 23,
         "distinct_count": 77,
-        "collection_role": "owned_or_in_testing"
+        "collection_role": "owned_or_in_testing",
+        "list_fingerprint": "10ba17bf9eb77f19fdd589ddb32a6a20920d570d96910a4f3ac8cc3c91d00e68",
+        "composition_fingerprint": "ec4524897813de94839378bd7f715670d1fd2565757159784b5c6c552f4b73b9",
+        "commander_fingerprint": "9d80e0a05afa7357de6441ec46203dda78d25eb61714b1251929f7fc1f2e0fe6"
       },
       "source_bracket": 3,
       "sha256": "fb7075c8cde8721ef6686926c0e6fd484a925859fbff112924aee49c5ef4ce50",
@@ -1170,7 +1215,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 42,
         "distinct_count": 88,
-        "collection_role": "owned_or_in_testing"
+        "collection_role": "owned_or_in_testing",
+        "list_fingerprint": "ed6c2fecc248b17d8518c02431aeb1c497369a908d0db6c155e12729540dcf2d",
+        "composition_fingerprint": "9c83686bef90bf21303f141c874e19252ac8f54dcda59e1c42d420edde6b889d",
+        "commander_fingerprint": "9d80e0a05afa7357de6441ec46203dda78d25eb61714b1251929f7fc1f2e0fe6"
       },
       "source_bracket": 3,
       "sha256": "5286d9db9f89019e60949ac1ebcf82dd5b0b0440b0afa11ce057d09d5ffd8cba",
@@ -1262,7 +1310,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 42,
         "distinct_count": 88,
-        "collection_role": "owned_or_in_testing"
+        "collection_role": "owned_or_in_testing",
+        "list_fingerprint": "cdf7c3d892a538ec0016cddcde27a26a548b1558e5c2677baa37fc5ed57ce1a9",
+        "composition_fingerprint": "bf09a6490b0404b1a29d79fb143e690034cd693dcf28c6f9132156c027cf644a",
+        "commander_fingerprint": "9d80e0a05afa7357de6441ec46203dda78d25eb61714b1251929f7fc1f2e0fe6"
       },
       "source_bracket": 3,
       "sha256": "684773a80ab8a93e95ddf976fab23c0a327decc90f9c8d95b0070b6ac3a4b1a3",
@@ -1349,14 +1400,22 @@
       ],
       "origin_type": "precon",
       "source_type": "list",
-      "source_url": "https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+      "source_url": "https://edhrec.com/precons/revival-trance",
       "source_date": "2026-12-23",
       "source_filters": {
         "import_batch": "2026-12-23",
         "guide_count": 10,
         "distinct_count": 93,
         "collection_role": "owned_or_in_testing",
-        "precon_comparison": "pending_official_export"
+        "precon_comparison": "pending_official_export",
+        "list_fingerprint": "5f4cce402d866a1e6534c5501c5af8ca0ca6c684f76ba062ca9d580942388f51",
+        "composition_fingerprint": "e17df507623d921a808a652e0c6312d24e3de58489de4a66ad03462f94b26b0d",
+        "commander_fingerprint": "e4c372f70a1ad077fc479ad82be84f3bc857ed81cee9baeaa7080b23b33de56a",
+        "edhrec_decklist_url": "https://edhrec.com/precons/revival-trance",
+        "edhrec_decklist_match": "exact_100_and_commanders",
+        "edhrec_checked_at": "2026-12-23",
+        "matchmaking_preferred": true,
+        "previous_source_url": "https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists"
       },
       "source_bracket": 2,
       "sha256": "6445061422cd8cd0c11555d0dee4ebe3f33991ca4f052cb235acfa40b69def7d",
@@ -1417,7 +1476,8 @@
           "Lista salva como oficial de lançamento; comparação integral com exportação oficial pendente. Fonte pública: https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
           "Lista preservada com 100 cartas; não altera configuração física.",
           "Versão preferencial para consulta e revisão, não equivale a lista elegível para sorteio.",
-          "10/93 fichas PT-BR iniciais; completar e revisar antes de verified."
+          "10/93 fichas PT-BR iniciais; completar e revisar antes de verified.",
+          "Comparação de 100 cartas e comandantes com decklist EDHREC em 2026-12-23: correspondência exata, sem nova versão; exportação oficial independente continua pendente."
         ]
       }
     },
@@ -1438,7 +1498,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 11,
         "distinct_count": 93,
-        "collection_role": "owned_or_in_testing"
+        "collection_role": "owned_or_in_testing",
+        "list_fingerprint": "a72be08477c695e8d854f60ec867b81ec61891d2585ad9efab0bdf982d1fbeb0",
+        "composition_fingerprint": "4d0830d0a39ad24285a2a285f725684952efdd1f957249f4463507afef1c86b8",
+        "commander_fingerprint": "e4c372f70a1ad077fc479ad82be84f3bc857ed81cee9baeaa7080b23b33de56a"
       },
       "source_bracket": 3,
       "sha256": "a459da8f7d28d1193828a58b9f9e54e849ca99c66c6aacc9348b15e36072e3a3",
@@ -1525,7 +1588,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 20,
         "distinct_count": 82,
-        "collection_role": "planned_or_reference"
+        "collection_role": "planned_or_reference",
+        "list_fingerprint": "6d537a1a49ff9c467888969190b081d3c13b3c742bfe68570eb8a9cc3cbf009a",
+        "composition_fingerprint": "6ba906d7632a549436bcc58cac7a77893d06389c7f540a43ec96da685b6d24f7",
+        "commander_fingerprint": "7673a86f52313292673532d2ef1a57f8420c330752a27d8c6fff36ded6f84309"
       },
       "source_bracket": null,
       "sha256": "c2f51bfa8678dc49d4fcc9627c097beeadb874a43fbc9c29f098b4faf5fc50a6",
@@ -1620,7 +1686,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 20,
         "distinct_count": 82,
-        "collection_role": "planned_or_reference"
+        "collection_role": "planned_or_reference",
+        "list_fingerprint": "174d0bcb472b0a3e37d6e312bdaa32e404d630193d13dc6bc265a4ec99d14a88",
+        "composition_fingerprint": "a0e4542b0e9161bbc5d148897092631c4f49c2710eeb6e60203bf5a4fa3cf671",
+        "commander_fingerprint": "7673a86f52313292673532d2ef1a57f8420c330752a27d8c6fff36ded6f84309"
       },
       "source_bracket": 3,
       "sha256": "fe616214178b6d60df729777367055cfe2345934f5871cda02f8251611255e11",
@@ -1715,7 +1784,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 15,
         "distinct_count": 84,
-        "collection_role": "planned_or_reference"
+        "collection_role": "planned_or_reference",
+        "list_fingerprint": "754c3bb5515aadf409ae24b6258131c93fc6278257494fa056ce312ebe3b7629",
+        "composition_fingerprint": "3a1a9a37dc5179a0a9c2ed11411d30ab78039b12dcf3878a39b856094853255d",
+        "commander_fingerprint": "1c3babc040cac73a9b5a2ef85ab8b4806999c165a5b38e8ca414d30a27bbeb25"
       },
       "source_bracket": 3,
       "sha256": "cda36141183a2d58666aac2a019990240db615dad316cc5de778a2da34c9e089",
@@ -1802,7 +1874,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 16,
         "distinct_count": 87,
-        "collection_role": "planned_or_reference"
+        "collection_role": "planned_or_reference",
+        "list_fingerprint": "f95d0535fcc2ec13e9b8aaef051f94e70be667011d5c27727885b1dde7ba2cca",
+        "composition_fingerprint": "2ff7f4581f6f1d581aacc502546113d11f5c51ffd9cd82e30907f2457eaee367",
+        "commander_fingerprint": "e3132c2e99dd16a3794021870ed5b60628e60843aaf13dcc0c48d0bb6c14823d"
       },
       "source_bracket": 3,
       "sha256": "4187e9865fa49bf29b80781671eef94d031d81ae4933d07f0c0ebc1b7b836343",
@@ -1891,7 +1966,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 31,
         "distinct_count": 87,
-        "collection_role": "planned_or_reference"
+        "collection_role": "planned_or_reference",
+        "list_fingerprint": "78c956c63eb50d25ba5d66baaa44e267af0b417e5896d1489429f1bf21aa5a44",
+        "composition_fingerprint": "7d3d0d1b40477eb1a4876b86265756fecd568c303f4cf34b45dc6b997fcf3bd6",
+        "commander_fingerprint": "d1222aca80dba7f7318c6d150a2bb126b169f8bd1fc22c0d032fd5440d3f00e3"
       },
       "source_bracket": 3,
       "sha256": "33838127db76ae7934ec724d7e82d66e3558dce2ae42a1d9e72c1846357b08fb",
@@ -1982,7 +2060,10 @@
         "import_batch": "2026-12-23",
         "guide_count": 19,
         "distinct_count": 72,
-        "collection_role": "planned_or_reference"
+        "collection_role": "planned_or_reference",
+        "list_fingerprint": "160facf184b66232b6ce81de9e7a7b4bed0f17acc60558defa5a2f63d0c534ce",
+        "composition_fingerprint": "ffc4c5152278bbce1836b4a2c56746f877cf94e21cb64166c8479eab2bb4e7d7",
+        "commander_fingerprint": "8c0d189f028d16690c506b6dbe3891e96c050aca07b69f72e55ff7fa0be61650"
       },
       "source_bracket": 3,
       "sha256": "cf75fbc1246b9a0e2335057a3dc9c7334e67925673fe03c7f6ba0c009c87f65b",
@@ -2076,7 +2157,10 @@
           "Barrow-Downs": "Bojuka Bog",
           "Green Dragon Inn": "Homeward Path",
           "The Dead Marshes": "Urborg, Tomb of Yawgmoth"
-        }
+        },
+        "list_fingerprint": "759d289a745f606f0894c1f85f35d67f63880488d5378c1e8794dbb5baf0c57d",
+        "composition_fingerprint": "713953f044d729b52816a9614b687a9c7d1c4a72572b8c46a414a994304ee260",
+        "commander_fingerprint": "f3ef04e79c00c85ff9b2cb6c0c264bfed7de9c0cbad259e4a2dfd7b71c092a03"
       },
       "source_bracket": 3,
       "sha256": "3de3f5879e33227b666f7b6c5c6701da5a962aa73df76c80ac051409e27ba500",
@@ -2173,7 +2257,10 @@
         "guide_count": 20,
         "distinct_count": 99,
         "collection_role": "opponent_reference",
-        "publication": "authorized_anonymized"
+        "publication": "authorized_anonymized",
+        "list_fingerprint": "88a7870df86419a28da2dfca7a3765a3d9ca6473e0a8f8d178eb3c5a6c23f5bb",
+        "composition_fingerprint": "7ab3aa65c608c53a603908d54b3f83bd9e41485723269b690d68954ecd260cb7",
+        "commander_fingerprint": "b3bcdec63e09735a43927c485ff1dddcc76e5382ab1939a31f9a7471fd526d73"
       },
       "source_bracket": 3,
       "sha256": "52242b18eca71f8367d2866c5e02adba5a6bc67cc2a312eb4940df15d5725948",
@@ -2313,10 +2400,13 @@
       "source_date": "2026-12-23",
       "source_filters": {
         "import_batch": "2026-12-23",
-        "guide_count": 22,
+        "guide_count": 20,
         "distinct_count": 75,
         "collection_role": "opponent_reference",
-        "publication": "authorized_anonymized"
+        "publication": "authorized_anonymized",
+        "list_fingerprint": "98a9e6a84f084d710010b7ef353b81a920ee1fe52866fd325566b2e177f3ecbf",
+        "composition_fingerprint": "ecfb5530e0d11cb129b871fb71bfc73b6c89c84e8cf835e415f98e49236f026f",
+        "commander_fingerprint": "9d4fcffdd249bbc1ae66aae8af3d3d1e073f8a3562feec97944239c6c452c6e2"
       },
       "source_bracket": 3,
       "sha256": "1d6dc30906e3281ec79ac4b8d352dbfcfe6e12dddc6c1213a43f7581ce7d4457",
@@ -2441,10 +2531,13 @@
       "source_date": "2026-12-23",
       "source_filters": {
         "import_batch": "2026-12-23",
-        "guide_count": 20,
+        "guide_count": 22,
         "distinct_count": 93,
         "collection_role": "opponent_reference",
-        "publication": "authorized_anonymized"
+        "publication": "authorized_anonymized",
+        "list_fingerprint": "e2afe9251d8fc26a4d1201a909cdb9649f1dd91f75e4df309efdcbe8af09343a",
+        "composition_fingerprint": "a466da6f2a806ab0a4e560f23c11a6c00f5fad3866c24844b90a99540818b303",
+        "commander_fingerprint": "4005dd5c3f326cfbe13398d45c9425cb9e22cdba39dfd029d1415b850e861320"
       },
       "source_bracket": null,
       "sha256": "c6dd5f77714ac2f039b90c644c588e1836546b50a30f03cef98729e23306f03e",
@@ -2587,7 +2680,1709 @@
           "Leonardo permite identidade de cinco cores e Partner — Character select. Ver notas oficiais TMNT: https://media.wizards.com/2026/downloads/TMT_Release_Notes_eM8Yplm3UV/u17aHk8iV1_EN_MTGTMT_ReleaseNotes_20251001.pdf#page=6. Metadados completos ainda pendentes."
         ]
       }
+    },
+    {
+      "id": "avengers",
+      "version": "precon-original",
+      "name": "Avengers Assemble",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Captain America, Team Leader"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://edhrec.com/precons/avengers-assemble",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "d131cb182b9bbbf8e86dcd3ccbd0d8121a007ab0815b171a77e31c58665ba3fb",
+        "composition_fingerprint": "44997570b23ef62bf08ece71728fae4a7d0a54b0af0ba7da0ba3fc8bd0f094cf",
+        "commander_fingerprint": "e3132c2e99dd16a3794021870ed5b60628e60843aaf13dcc0c48d0bb6c14823d",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "precon",
+        "edhrec_slug": "avengers-assemble",
+        "guide_count": 10,
+        "distinct_count": 87,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "edhrec_card_aliases": {
+          "Raise Repulsor Shields": "Raise the Palisade",
+          "Avengers Monitoring Station": "Herald's Horn",
+          "S.H.I.E.L.D. Spy Satellite": "Fellwar Stone"
+        },
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": null,
+      "sha256": "3a95cd2e794b3cd4216de3cbfc382b3923c02fd790e6231189168e265a589220",
+      "colors": [
+        "W",
+        "U",
+        "R"
+      ],
+      "themes": [
+        "Marvel"
+      ],
+      "primary_style": "aggro",
+      "secondary_styles": [
+        "midrange"
+      ],
+      "tags": [
+        "tribal",
+        "legends",
+        "counters",
+        "artifacts"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista de precon publicada no EDHREC. Desenvolva Heróis para acumular marcadores e atacar rapidamente, aproveitando equipamentos e proteção. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/avengers/precon-original/deck.txt",
+      "manifest_json": "decks/avengers/precon-original/deck.json",
+      "guide_md": "decks/avengers/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/precons/avengers-assemble; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Desenvolva Heróis para acumular marcadores e atacar rapidamente, aproveitando equipamentos e proteção.",
+          "Nomes Oracle confirmados para aliases impressos e nomes de primeira face: Raise Repulsor Shields → Raise the Palisade; Avengers Monitoring Station → Herald's Horn; S.H.I.E.L.D. Spy Satellite → Fellwar Stone",
+          "Precon original conforme decklist publicada pelo EDHREC; comparação independente com exportação oficial Wizards pendente.",
+          "Mesmo comandante, composição diferente: nova variante na mesma família, sem substituir lista jogada.",
+          "10/87 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "tidus",
+      "version": "precon-original",
+      "name": "Tidus — Counter Blitz",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Tidus, Yuna's Guardian"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://edhrec.com/precons/counter-blitz",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "d65929019ddc014d506e96a74fddbe740922b2c5101c2b1ec444819bd61d94a9",
+        "composition_fingerprint": "e3b650a603ce4b7219100cea40ef84ed9349c57d04e0ebef4c01d0cf4e776e51",
+        "commander_fingerprint": "b3bcdec63e09735a43927c485ff1dddcc76e5382ab1939a31f9a7471fd526d73",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "precon",
+        "edhrec_slug": "counter-blitz",
+        "guide_count": 13,
+        "distinct_count": 94,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": null,
+      "sha256": "7d54dd6d6a799f69f5491f69ffed38d9242e58167ab4cfd5cd1ff006e3f13524",
+      "colors": [
+        "W",
+        "U",
+        "G"
+      ],
+      "themes": [
+        "Final Fantasy X"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "counters",
+        "tokens"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Farewell": [
+            "disruption"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista de precon publicada no EDHREC. Distribua marcadores antes de combater; acertar o jogador com criaturas marcadas permite compra e proliferação. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/tidus/precon-original/deck.txt",
+      "manifest_json": "decks/tidus/precon-original/deck.json",
+      "guide_md": "decks/tidus/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/precons/counter-blitz; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Distribua marcadores antes de combater; acertar o jogador com criaturas marcadas permite compra e proliferação.",
+          "Precon original conforme decklist publicada pelo EDHREC; comparação independente com exportação oficial Wizards pendente.",
+          "Mesmo comandante, composição diferente: nova variante na mesma família, sem substituir lista jogada.",
+          "13/94 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "doom-prevails",
+      "version": "precon-original",
+      "name": "Doom Prevails",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Doctor Doom, King of Latveria"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://edhrec.com/precons/doom-prevails",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "7ac1083e5430f0a2465c9c7c72db352f3e4476900774f24c4b7a43d000da0599",
+        "composition_fingerprint": "c91b5fa694ecd214d4cef246e232667823b1240374731ab739dca71e072cd165",
+        "commander_fingerprint": "5ad4a4b97c290a979c7612e7ad760808d203d9b0fc3bb641d5ed083bbf80eb6f",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "precon",
+        "edhrec_slug": "doom-prevails",
+        "guide_count": 13,
+        "distinct_count": 88,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "edhrec_card_aliases": {
+          "Awesome Android": "Containment Construct",
+          "Lady Loki's Manifestation": "Titan of Littjara",
+          "Loki's Double": "Spark Double"
+        },
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": null,
+      "sha256": "74551da869b31fc3f769313e6281083c40a71b68027604bbd13844d90e5a9bd5",
+      "colors": [
+        "U",
+        "B",
+        "R"
+      ],
+      "themes": [
+        "Marvel"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "control"
+      ],
+      "tags": [
+        "tribal",
+        "discard",
+        "graveyard",
+        "burn"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "drain",
+        "value",
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista de precon publicada no EDHREC. Use descarte de terrenos para drenar adversários, desenvolver Vilões e selecionar cartas com connive. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/doom-prevails/precon-original/deck.txt",
+      "manifest_json": "decks/doom-prevails/precon-original/deck.json",
+      "guide_md": "decks/doom-prevails/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/precons/doom-prevails; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Use descarte de terrenos para drenar adversários, desenvolver Vilões e selecionar cartas com connive.",
+          "Nomes Oracle confirmados para aliases impressos e nomes de primeira face: Awesome Android → Containment Construct; Lady Loki's Manifestation → Titan of Littjara; Loki's Double → Spark Double",
+          "Precon original conforme decklist publicada pelo EDHREC; comparação independente com exportação oficial Wizards pendente.",
+          "13/88 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "heavenly-inferno",
+      "version": "precon-original",
+      "name": "Heavenly Inferno",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Kaalia of the Vast"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://edhrec.com/precons/heavenly-inferno",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "705663a03187a4be74476401fc3ef3423a3721759d3543c6ea8071bb8e3eca76",
+        "composition_fingerprint": "86b4d2b5e5bcb315eef3ffe2c8836d125338c10e082a93f77ff1c30f99b6b4df",
+        "commander_fingerprint": "bc8fa763b45ce96b44f6ab48ad9973283de78586ef07c0ba226f47ad21770757",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "precon",
+        "edhrec_slug": "heavenly-inferno",
+        "guide_count": 10,
+        "distinct_count": 79,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": null,
+      "sha256": "1b75ecb762afe8bf6de67ffdd63eac88c6b51cd59da184de1d3fe050fadf1010",
+      "colors": [
+        "W",
+        "B",
+        "R"
+      ],
+      "themes": [
+        "Commander 2011"
+      ],
+      "primary_style": "aggro",
+      "secondary_styles": [
+        "midrange",
+        "ramp"
+      ],
+      "tags": [
+        "tribal",
+        "stompy"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista de precon publicada no EDHREC. Proteja Kaalia para atacar e colocar Anjos, Demônios ou Dragões da mão já atacando. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/heavenly-inferno/precon-original/deck.txt",
+      "manifest_json": "decks/heavenly-inferno/precon-original/deck.json",
+      "guide_md": "decks/heavenly-inferno/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/precons/heavenly-inferno; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Proteja Kaalia para atacar e colocar Anjos, Demônios ou Dragões da mão já atacando.",
+          "Precon original conforme decklist publicada pelo EDHREC; comparação independente com exportação oficial Wizards pendente.",
+          "10/79 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "lorehold-spirit",
+      "version": "precon-original",
+      "name": "Lorehold Spirit",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Quintorius, History Chaser"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://edhrec.com/precons/lorehold-spirit",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "b902714bc00605b05e8d9ef406e36c4d9dee46e43bd1eb8639b4b6b6359d7b19",
+        "composition_fingerprint": "e14a7069f4dc1b4bfc04fae8a1f57b7ed67a197109ff7d2daf990d191f98bcfd",
+        "commander_fingerprint": "a656c4f487d927139f22566c0b7ff84050ca615ff16f0627e8ef4eebe92cc910",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "precon",
+        "edhrec_slug": "lorehold-spirit",
+        "guide_count": 9,
+        "distinct_count": 85,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "edhrec_card_aliases": {
+          "Kirol, History Buff": "Kirol, History Buff // Pack a Punch",
+          "Lorehold Archivist": "Lorehold Archivist // Restore Relic",
+          "Naktamun Lorespinner": "Naktamun Lorespinner // Wheel of Fortune"
+        },
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": null,
+      "sha256": "6f702dbe90e071da61af02e5d2c3314a1e97fe2337fade55564f2754067289ae",
+      "colors": [
+        "W",
+        "R"
+      ],
+      "themes": [
+        "Secrets of Strixhaven"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "graveyard",
+        "tokens",
+        "reanimator",
+        "tribal"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista de precon publicada no EDHREC. Faça cartas saírem do cemitério para criar Espíritos; use o ataque coletivo e habilidades de Quintorius. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lorehold-spirit/precon-original/deck.txt",
+      "manifest_json": "decks/lorehold-spirit/precon-original/deck.json",
+      "guide_md": "decks/lorehold-spirit/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/precons/lorehold-spirit; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Faça cartas saírem do cemitério para criar Espíritos; use o ataque coletivo e habilidades de Quintorius.",
+          "Nomes Oracle confirmados para aliases impressos e nomes de primeira face: Kirol, History Buff → Kirol, History Buff // Pack a Punch; Lorehold Archivist → Lorehold Archivist // Restore Relic; Naktamun Lorespinner → Naktamun Lorespinner // Wheel of Fortune",
+          "Precon original conforme decklist publicada pelo EDHREC; comparação independente com exportação oficial Wizards pendente.",
+          "9/85 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "mirror-mastery",
+      "version": "precon-original",
+      "name": "Mirror Mastery",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Riku of Two Reflections"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://edhrec.com/precons/mirror-mastery",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "7c4b52f19f5342c815ab39d02f3e166ad5ab9a878c36462a7366a521ff52d0eb",
+        "composition_fingerprint": "f4082c1e88260af6f7578282917b5a11f0e94e0fa253b2e4fa0ca0b800011994",
+        "commander_fingerprint": "648c35d84d49ca796a7888223e26b4af58fa7ac6185979203e7cc426bdc56ab8",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "precon",
+        "edhrec_slug": "mirror-mastery",
+        "guide_count": 10,
+        "distinct_count": 75,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": null,
+      "sha256": "07a69ebc505c70fd8e700933aa1a88d28797cc7b0bfccc14d3f37d79df12ced1",
+      "colors": [
+        "U",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Commander 2011"
+      ],
+      "primary_style": "ramp",
+      "secondary_styles": [
+        "midrange",
+        "combo"
+      ],
+      "tags": [
+        "clones",
+        "spellslinger",
+        "tokens",
+        "big_mana"
+      ],
+      "pace": "long",
+      "win_conditions": [
+        "value",
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista de precon publicada no EDHREC. Acelere recursos e pague as habilidades de Riku para copiar mágicas e criaturas. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/mirror-mastery/precon-original/deck.txt",
+      "manifest_json": "decks/mirror-mastery/precon-original/deck.json",
+      "guide_md": "decks/mirror-mastery/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/precons/mirror-mastery; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Acelere recursos e pague as habilidades de Riku para copiar mágicas e criaturas.",
+          "Precon original conforme decklist publicada pelo EDHREC; comparação independente com exportação oficial Wizards pendente.",
+          "10/75 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "multiverse-reforged",
+      "version": "precon-original",
+      "name": "Multiverse Reforged",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Jace, Multiverse Architect"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://edhrec.com/precons/multiverse-reforged",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "d13d05adafc5c5358959aa9618949629d1b6eb033edf57de4b6ae5b77525d348",
+        "composition_fingerprint": "66e86f59691696fb55725cba1cb3446a1472e322a3c7c8d123946444ea319090",
+        "commander_fingerprint": "1847fdb2edec31aeca87b2bef48d1a718b223dfc9366b40da322242d4519292a",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "precon",
+        "edhrec_slug": "multiverse-reforged",
+        "guide_count": 12,
+        "distinct_count": 93,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": null,
+      "sha256": "ea307c68206831121e4185a4986f823821105fe43e9944c5e3942d525e16b5ca",
+      "colors": [
+        "W",
+        "U",
+        "B",
+        "R"
+      ],
+      "themes": [
+        "Reality Fracture"
+      ],
+      "primary_style": "control",
+      "secondary_styles": [
+        "midrange"
+      ],
+      "tags": [
+        "legends",
+        "blink",
+        "superfriends"
+      ],
+      "pace": "long",
+      "win_conditions": [
+        "value",
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista de precon publicada no EDHREC. Use Jace para selecionar cartas, proteger planeswalkers e trocar suas criaturas/planeswalkers por novas ameaças do grimório. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/multiverse-reforged/precon-original/deck.txt",
+      "manifest_json": "decks/multiverse-reforged/precon-original/deck.json",
+      "guide_md": "decks/multiverse-reforged/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/precons/multiverse-reforged; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Use Jace para selecionar cartas, proteger planeswalkers e trocar suas criaturas/planeswalkers por novas ameaças do grimório.",
+          "Precon original conforme decklist publicada pelo EDHREC; comparação independente com exportação oficial Wizards pendente.",
+          "12/93 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "prismari-artistry",
+      "version": "precon-original",
+      "name": "Prismari Artistry",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Rootha, Mastering the Moment"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://edhrec.com/precons/prismari-artistry",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "f97a4844470e60c5119e1bcadb313ae3454314c9ead3299155735eb0de3a5918",
+        "composition_fingerprint": "ce294aec80c75b9876a12d424af7aef74199e2cdbbc78be0153ca7044f70e154",
+        "commander_fingerprint": "8d9277dea6eec5fde2eed5850eb88c0713abffc34fbe4948b2fc5307ed3cc0d6",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "precon",
+        "edhrec_slug": "prismari-artistry",
+        "guide_count": 10,
+        "distinct_count": 87,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "edhrec_card_aliases": {
+          "Brazen Borrower": "Brazen Borrower // Petty Theft",
+          "Dirgur Focusmage": "Dirgur Focusmage // Braingeyser",
+          "Inspired Skypainter": "Inspired Skypainter // Maestro's Gift"
+        },
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": null,
+      "sha256": "368b82d8c32090481a1a75e882267fb556b922d955174e99d6b8349f0168eb81",
+      "colors": [
+        "U",
+        "R"
+      ],
+      "themes": [
+        "Secrets of Strixhaven"
+      ],
+      "primary_style": "control",
+      "secondary_styles": [
+        "tempo",
+        "midrange"
+      ],
+      "tags": [
+        "spellslinger",
+        "tokens",
+        "burn"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "burn",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista de precon publicada no EDHREC. Conjure instantâneas e feitiços antes do combate para produzir Elementais com voar e ímpeto; mantenha interação. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/prismari-artistry/precon-original/deck.txt",
+      "manifest_json": "decks/prismari-artistry/precon-original/deck.json",
+      "guide_md": "decks/prismari-artistry/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/precons/prismari-artistry; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Conjure instantâneas e feitiços antes do combate para produzir Elementais com voar e ímpeto; mantenha interação.",
+          "Nomes Oracle confirmados para aliases impressos e nomes de primeira face: Brazen Borrower → Brazen Borrower // Petty Theft; Dirgur Focusmage → Dirgur Focusmage // Braingeyser; Inspired Skypainter → Inspired Skypainter // Maestro's Gift",
+          "Precon original conforme decklist publicada pelo EDHREC; comparação independente com exportação oficial Wizards pendente.",
+          "10/87 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "quandrix-unlimited",
+      "version": "precon-original",
+      "name": "Quandrix Unlimited",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Zimone, Infinite Analyst"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://edhrec.com/precons/quandrix-unlimited",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "66921be58462c77ea3a434a8b5bd2f92231c48a3ed75d81d9566b4d1a0b72968",
+        "composition_fingerprint": "1ac98ebcd85cd3ed9e83733f0c763d1a2148a2d28359adf2c38982966f156ee6",
+        "commander_fingerprint": "041c75dbbb2563eb7e25e90bd6d36d896a4039f159f02647c4634ab014912419",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "precon",
+        "edhrec_slug": "quandrix-unlimited",
+        "guide_count": 10,
+        "distinct_count": 89,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "edhrec_card_aliases": {
+          "Elusive Otter": "Elusive Otter // Grove's Bounty",
+          "Striding Shotcaller": "Striding Shotcaller // Run the Play",
+          "Yavimaya Bloomsage": "Yavimaya Bloomsage // Channel"
+        },
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": null,
+      "sha256": "4a663f94d2691d20b1e22952ce42f1ad9d77f243220f19e9b8d82490771d6ab6",
+      "colors": [
+        "U",
+        "G"
+      ],
+      "themes": [
+        "Secrets of Strixhaven"
+      ],
+      "primary_style": "ramp",
+      "secondary_styles": [
+        "midrange"
+      ],
+      "tags": [
+        "counters",
+        "big_mana",
+        "tokens",
+        "spellslinger"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista de precon publicada no EDHREC. Use Zimone e marcadores para reduzir o custo de mágicas com X e crescer exponencialmente. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/quandrix-unlimited/precon-original/deck.txt",
+      "manifest_json": "decks/quandrix-unlimited/precon-original/deck.json",
+      "guide_md": "decks/quandrix-unlimited/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/precons/quandrix-unlimited; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Use Zimone e marcadores para reduzir o custo de mágicas com X e crescer exponencialmente.",
+          "Nomes Oracle confirmados para aliases impressos e nomes de primeira face: Elusive Otter → Elusive Otter // Grove's Bounty; Striding Shotcaller → Striding Shotcaller // Run the Play; Yavimaya Bloomsage → Yavimaya Bloomsage // Channel",
+          "Precon original conforme decklist publicada pelo EDHREC; comparação independente com exportação oficial Wizards pendente.",
+          "10/89 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "scions-spellcraft",
+      "version": "precon-original",
+      "name": "Scions & Spellcraft",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Y'shtola, Night's Blessed"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://edhrec.com/precons/scions-spellcraft",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "70cba63f2fc42b8935978c382a3951c6861f0968aa5c1d42971bb2c72809628c",
+        "composition_fingerprint": "c35369bc08c60240b09275cfd94291291ee3b8f88a5b87e035b76c3495b361f3",
+        "commander_fingerprint": "e1ab98c2fcd232760d431dbb19c4532efec692aea5442108562c32882ece7c57",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "precon",
+        "edhrec_slug": "scions-spellcraft",
+        "guide_count": 11,
+        "distinct_count": 92,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "edhrec_card_aliases": {
+          "Hildibrand Manderville": "Hildibrand Manderville // Gentleman's Rise",
+          "Hypnotic Sprite": "Hypnotic Sprite // Mesmeric Glare",
+          "Murderous Rider": "Murderous Rider // Swift End"
+        },
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": null,
+      "sha256": "8ee3b3aab21713862e15a34d86c385c1cfe8cdeb153fa2097e0ceac9dec33c39",
+      "colors": [
+        "W",
+        "U",
+        "B"
+      ],
+      "themes": [
+        "Final Fantasy XIV"
+      ],
+      "primary_style": "control",
+      "secondary_styles": [
+        "midrange"
+      ],
+      "tags": [
+        "spellslinger",
+        "lifegain",
+        "group_slug"
+      ],
+      "pace": "long",
+      "win_conditions": [
+        "drain",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista de precon publicada no EDHREC. Conjure mágicas não criatura de valor 3+, cause dano a todos os oponentes e ganhe vida; use as compras extras para controlar a mesa. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/scions-spellcraft/precon-original/deck.txt",
+      "manifest_json": "decks/scions-spellcraft/precon-original/deck.json",
+      "guide_md": "decks/scions-spellcraft/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/precons/scions-spellcraft; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Conjure mágicas não criatura de valor 3+, cause dano a todos os oponentes e ganhe vida; use as compras extras para controlar a mesa.",
+          "Nomes Oracle confirmados para aliases impressos e nomes de primeira face: Hildibrand Manderville → Hildibrand Manderville // Gentleman's Rise; Hypnotic Sprite → Hypnotic Sprite // Mesmeric Glare; Murderous Rider → Murderous Rider // Swift End",
+          "Precon original conforme decklist publicada pelo EDHREC; comparação independente com exportação oficial Wizards pendente.",
+          "11/92 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "token-triumph",
+      "version": "precon-original",
+      "name": "Token Triumph",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Emmara, Soul of the Accord"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://edhrec.com/precons/token-triumph",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "857b05a0407ddcf155d24c79c15d91754384c6ca280070d5af0937b1d7918cb9",
+        "composition_fingerprint": "29407e9cab52e0bedd741f07bb2ceae506804e1af49e7336e76e6818d8e7c69a",
+        "commander_fingerprint": "9d31976e63a816a8ae3a4ed6937728c875267232b342ad12e115828ab08d1de3",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "precon",
+        "edhrec_slug": "token-triumph",
+        "guide_count": 11,
+        "distinct_count": 73,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": null,
+      "sha256": "428146311a05dd6ba37429a5c39a6e3bd20b7f16d8274f13c1bc7d63da575366",
+      "colors": [
+        "W",
+        "G"
+      ],
+      "themes": [
+        "Magic"
+      ],
+      "primary_style": "aggro",
+      "secondary_styles": [
+        "midrange"
+      ],
+      "tags": [
+        "tokens",
+        "lifegain"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista de precon publicada no EDHREC. Vire Emmara para gerar Soldados com vínculo com a vida e amplie o exército. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/token-triumph/precon-original/deck.txt",
+      "manifest_json": "decks/token-triumph/precon-original/deck.json",
+      "guide_md": "decks/token-triumph/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/precons/token-triumph; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Vire Emmara para gerar Soldados com vínculo com a vida e amplie o exército.",
+          "Precon original conforme decklist publicada pelo EDHREC; comparação independente com exportação oficial Wizards pendente.",
+          "11/73 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "ghalta",
+      "version": "precon-original",
+      "name": "Ghalta — Tramplesaurus Rex",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Ghalta, Primal Hunger"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://edhrec.com/precons/tramplesaurus-rex",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "b38ee60a9c7bcc4d18f3219ba24a65c0aaf0e5492d08b4cc7761801491430b92",
+        "composition_fingerprint": "899e66c387d73894836aef8add610cec2e020abcb6a8300e2d812711ac37cb3c",
+        "commander_fingerprint": "9d4fcffdd249bbc1ae66aae8af3d3d1e073f8a3562feec97944239c6c452c6e2",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "precon",
+        "edhrec_slug": "tramplesaurus-rex",
+        "guide_count": 12,
+        "distinct_count": 69,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": null,
+      "sha256": "8640bf9587dd997ab4d434c1111ae47a4598bb8add9656e4688a37afbeb06725",
+      "colors": [
+        "G"
+      ],
+      "themes": [
+        "Ixalan"
+      ],
+      "primary_style": "ramp",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "stompy",
+        "big_mana"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "commander_damage"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista de precon publicada no EDHREC. Acelere mana e criaturas de poder alto para conjurar Ghalta com desconto e atacar com atropelar. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/ghalta/precon-original/deck.txt",
+      "manifest_json": "decks/ghalta/precon-original/deck.json",
+      "guide_md": "decks/ghalta/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/precons/tramplesaurus-rex; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Acelere mana e criaturas de poder alto para conjurar Ghalta com desconto e atacar com atropelar.",
+          "Precon original conforme decklist publicada pelo EDHREC; comparação independente com exportação oficial Wizards pendente.",
+          "Mesmo comandante, composição diferente: nova variante na mesma família, sem substituir lista jogada.",
+          "12/69 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "turtle-power",
+      "version": "precon-original",
+      "name": "Turtle Power!",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Heroes in a Half Shell"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://edhrec.com/precons/turtle-power",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "87b97eb10d1c1e4f49e1b45df4b163f637a20a03f68f4b94d36e14e57f02a8c5",
+        "composition_fingerprint": "c3878c8e7bea1a125ced1fbc3e6b957d1ba6e32a9bd28fd78bda7025f08532f1",
+        "commander_fingerprint": "504b05a1676db1907943316e4448da65bffba148e216ff86659dc786a3dcb0fa",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "precon",
+        "edhrec_slug": "turtle-power",
+        "guide_count": 15,
+        "distinct_count": 93,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "edhrec_card_aliases": {
+          "Aggro Amalgam": "Voracious Hydra",
+          "Heralds of the Shredder": "Vigor",
+          "Humongous Fungus": "Corpsejack Menace",
+          "Marauding Mutagen": "Acidic Slime",
+          "Slash Clone": "Steelbane Hydra"
+        },
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": null,
+      "sha256": "2e60e72edd80941f7b5f6a38181886bab80375140e6b34e805b00525faf37e64",
+      "colors": [
+        "W",
+        "U",
+        "B",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "TMNT"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "tribal",
+        "counters",
+        "tokens",
+        "artifacts"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista de precon publicada no EDHREC. Ponha Mutantes, Ninjas e Tartarugas em campo; acerte jogadores para acumular marcadores e comprar cartas. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/turtle-power/precon-original/deck.txt",
+      "manifest_json": "decks/turtle-power/precon-original/deck.json",
+      "guide_md": "decks/turtle-power/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/precons/turtle-power; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Ponha Mutantes, Ninjas e Tartarugas em campo; acerte jogadores para acumular marcadores e comprar cartas.",
+          "Nomes Oracle confirmados para aliases impressos e nomes de primeira face: Aggro Amalgam → Voracious Hydra; Heralds of the Shredder → Vigor; Humongous Fungus → Corpsejack Menace; Marauding Mutagen → Acidic Slime; Slash Clone → Steelbane Hydra",
+          "Precon original conforme decklist publicada pelo EDHREC; comparação independente com exportação oficial Wizards pendente.",
+          "15/93 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "wakanda-forever",
+      "version": "precon-original",
+      "name": "Wakanda Forever",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "T'Challa, the Black Panther"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://edhrec.com/precons/wakanda-forever",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "8c4aeb3cb8f84358b78fcc35516f4b64c22f9d9be7a4ce201c54bf408716bbd8",
+        "composition_fingerprint": "b7f848f06a153e20a8fa83bf01b3cc8fa59b160692b2538ec95b88beb03fac26",
+        "commander_fingerprint": "a8065c9de26659c995dbc7237893fb25e69fbc984751dc94bb45d17843eeccbf",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "precon",
+        "edhrec_slug": "wakanda-forever",
+        "guide_count": 13,
+        "distinct_count": 78,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "edhrec_card_aliases": {
+          "Wakandan War Panther": "Fleecemane Lion",
+          "Black Panther's Claws": "Hammer of Nazahn",
+          "Orbital Vibranium Bomb": "Scourglass",
+          "Panther Idol": "Mind's Eye",
+          "Skybreaker, Sword of Bashenga": "Sword of the Animist",
+          "Vibranium Dynamo": "Thran Dynamo"
+        },
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": null,
+      "sha256": "5db1792620f13d70cfd51faa65bfeb35bbfc728e55258db7eea4795e122babf0",
+      "colors": [
+        "W",
+        "G"
+      ],
+      "themes": [
+        "Marvel"
+      ],
+      "primary_style": "ramp",
+      "secondary_styles": [
+        "midrange"
+      ],
+      "tags": [
+        "artifacts",
+        "counters",
+        "tokens",
+        "big_mana"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista de precon publicada no EDHREC. Crie Vibranium para acelerar artefatos e faça T’Challa crescer conjurando artefatos caros. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/wakanda-forever/precon-original/deck.txt",
+      "manifest_json": "decks/wakanda-forever/precon-original/deck.json",
+      "guide_md": "decks/wakanda-forever/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/precons/wakanda-forever; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Crie Vibranium para acelerar artefatos e faça T’Challa crescer conjurando artefatos caros.",
+          "Nomes Oracle confirmados para aliases impressos e nomes de primeira face: Wakandan War Panther → Fleecemane Lion; Black Panther's Claws → Hammer of Nazahn; Orbital Vibranium Bomb → Scourglass; Panther Idol → Mind's Eye; Skybreaker, Sword of Bashenga → Sword of the Animist; Vibranium Dynamo → Thran Dynamo",
+          "Precon original conforme decklist publicada pelo EDHREC; comparação independente com exportação oficial Wizards pendente.",
+          "13/78 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "cosmic-spider-man",
+      "version": "edhrec-average-b3",
+      "name": "Cosmic Spider-Man",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Cosmic Spider-Man"
+      ],
+      "origin_type": "edhrec_average",
+      "source_type": "edhrec_average",
+      "source_url": "https://edhrec.com/commanders/cosmic-spider-man/bracket-3/average-deck",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "7bd865ae9c96f2173d046eaa8c6fe7b910801fc39970b15e39a4c4b73c7dadf1",
+        "composition_fingerprint": "1fd64e3a22fd8d908cf2989449e1141ff66129c9a64f58c53b1ffa670499a21e",
+        "commander_fingerprint": "315a5057ab6745262e8ed4a288aa43b3b04c340070becf00e37bae0be2e1558c",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "average",
+        "edhrec_slug": "cosmic-spider-man",
+        "guide_count": 21,
+        "distinct_count": 92,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "edhrec_card_aliases": {
+          "Gwen Stacy": "Gwen Stacy // Ghost-Spider",
+          "Miles Morales": "Miles Morales // Ultimate Spider-Man",
+          "Peter Parker": "Peter Parker // Amazing Spider-Man"
+        },
+        "bracket": 3
+      },
+      "source_bracket": 3,
+      "sha256": "bbe111015433a0469e833ab4be0738d15c6da342e45779264e16ced6b3cd5adb",
+      "colors": [
+        "W",
+        "U",
+        "B",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Marvel Spider-Man"
+      ],
+      "primary_style": "aggro",
+      "secondary_styles": [
+        "midrange"
+      ],
+      "tags": [
+        "tribal",
+        "lifegain",
+        "legends"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista Average Deck EDHREC filtrada em B3. Desenvolva Aranhas e ataque com as habilidades de combate concedidas pelo comandante. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/cosmic-spider-man/edhrec-average-b3/deck.txt",
+      "manifest_json": "decks/cosmic-spider-man/edhrec-average-b3/deck.json",
+      "guide_md": "decks/cosmic-spider-man/edhrec-average-b3/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/commanders/cosmic-spider-man/bracket-3/average-deck; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Desenvolva Aranhas e ataque com as habilidades de combate concedidas pelo comandante.",
+          "Nomes Oracle confirmados para aliases impressos e nomes de primeira face: Gwen Stacy → Gwen Stacy // Ghost-Spider; Miles Morales → Miles Morales // Ultimate Spider-Man; Peter Parker → Peter Parker // Amazing Spider-Man",
+          "Average Deck obtido com filtro Bracket 3; não equivale a avaliação independente confirmada.",
+          "21/92 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "edward-kenway",
+      "version": "edhrec-average-b3",
+      "name": "Edward Kenway",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Edward Kenway"
+      ],
+      "origin_type": "edhrec_average",
+      "source_type": "edhrec_average",
+      "source_url": "https://edhrec.com/commanders/edward-kenway/bracket-3/average-deck",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "f60fe6fc34d7bc1531417e8819785a4293737bf60c01538d3ae13aa9018be176",
+        "composition_fingerprint": "bc702695e69de32677e01618e2870433aa351aede9a7b42fb0fe5e0f97e7d0e6",
+        "commander_fingerprint": "8b4a880611712a746cc5f2780b7cb9fc8986b0f1506dca3115e5905ac0f55434",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "average",
+        "edhrec_slug": "edward-kenway",
+        "guide_count": 12,
+        "distinct_count": 88,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "edhrec_card_aliases": {
+          "Cosima, God of the Voyage": "Cosima, God of the Voyage // The Omenkeel"
+        },
+        "bracket": 3
+      },
+      "source_bracket": 3,
+      "sha256": "73730d4d2c57a618cd9ddab9269628f3db393a1b34014c9a16824b0a8d5eba8c",
+      "colors": [
+        "U",
+        "B",
+        "R"
+      ],
+      "themes": [
+        "Assassin’s Creed"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "vehicles",
+        "treasure",
+        "artifacts",
+        "tribal"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Cyclonic Rift": [
+            "disruption"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista Average Deck EDHREC filtrada em B3. Vire Assassinos, Piratas e Veículos para criar Tesouros ao fim do turno; acerte com Veículos para jogar cartas exiladas dos oponentes. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/edward-kenway/edhrec-average-b3/deck.txt",
+      "manifest_json": "decks/edward-kenway/edhrec-average-b3/deck.json",
+      "guide_md": "decks/edward-kenway/edhrec-average-b3/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/commanders/edward-kenway/bracket-3/average-deck; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Vire Assassinos, Piratas e Veículos para criar Tesouros ao fim do turno; acerte com Veículos para jogar cartas exiladas dos oponentes.",
+          "Nomes Oracle confirmados para aliases impressos e nomes de primeira face: Cosima, God of the Voyage → Cosima, God of the Voyage // The Omenkeel",
+          "Average Deck obtido com filtro Bracket 3; não equivale a avaliação independente confirmada.",
+          "12/88 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "turtle-power",
+      "version": "edhrec-average-b3",
+      "name": "Turtle Power!",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Heroes in a Half Shell"
+      ],
+      "origin_type": "edhrec_average",
+      "source_type": "edhrec_average",
+      "source_url": "https://edhrec.com/commanders/heroes-in-a-half-shell/bracket-3/average-deck",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "0628c61e627510664b4a6703b62d0c2002f5b95eeca70d6cbff01b9f4564fd4a",
+        "composition_fingerprint": "580770b3567cd21a1c7945c31f35f9c3acd6f05764fece05f4e808eb8d559657",
+        "commander_fingerprint": "504b05a1676db1907943316e4448da65bffba148e216ff86659dc786a3dcb0fa",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "average",
+        "edhrec_slug": "heroes-in-a-half-shell",
+        "guide_count": 22,
+        "distinct_count": 93,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "bracket": 3
+      },
+      "source_bracket": 3,
+      "sha256": "1e47e32d440f92e7c72648d60a15e72bc14dff47f2b33b007f4d6825d7ff5d13",
+      "colors": [
+        "W",
+        "U",
+        "B",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "TMNT"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "tribal",
+        "counters",
+        "tokens"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Teferi's Protection": [
+            "disruption"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista Average Deck EDHREC filtrada em B3. Desenvolva ameaças dos tipos certos e faça dano de combate ao jogador para crescer e comprar. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/turtle-power/edhrec-average-b3/deck.txt",
+      "manifest_json": "decks/turtle-power/edhrec-average-b3/deck.json",
+      "guide_md": "decks/turtle-power/edhrec-average-b3/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/commanders/heroes-in-a-half-shell/bracket-3/average-deck; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Desenvolva ameaças dos tipos certos e faça dano de combate ao jogador para crescer e comprar.",
+          "Average Deck obtido com filtro Bracket 3; não equivale a avaliação independente confirmada.",
+          "Mesmo comandante, composição diferente: nova variante na mesma família, sem substituir lista jogada.",
+          "22/93 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "leonardo",
+      "version": "edhrec-average-b3",
+      "name": "Leonardo & Michelangelo",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Leonardo, the Balance",
+        "Michelangelo, the Heart"
+      ],
+      "origin_type": "edhrec_average",
+      "source_type": "edhrec_average",
+      "source_url": "https://edhrec.com/commanders/leonardo-the-balance-michelangelo-the-heart/bracket-3/average-deck",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "list_fingerprint": "2bb93c14bdd5ceac2402f281e1b0139e3470123a5239d1077971ccb422a2dd67",
+        "composition_fingerprint": "54babd4262b40a4840e956db3eb57ea4ec1e4c00fd27b69304cc4d97f2adc928",
+        "commander_fingerprint": "4005dd5c3f326cfbe13398d45c9425cb9e22cdba39dfd029d1415b850e861320",
+        "import_batch": "2026-12-23",
+        "edhrec_kind": "average",
+        "edhrec_slug": "leonardo-the-balance-michelangelo-the-heart",
+        "guide_count": 22,
+        "distinct_count": 94,
+        "collection_role": "training_library",
+        "matchmaking_preferred": true,
+        "decklist_source": "EDHREC",
+        "bracket": 3
+      },
+      "source_bracket": 3,
+      "sha256": "709cbcc477470b31ed7f78136caf230e2ec3448b70a767bd7622fb1b14530523",
+      "colors": [
+        "W",
+        "U",
+        "B",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "TMNT"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "tribal",
+        "counters",
+        "tokens"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Smothering Tithe": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista Average Deck EDHREC filtrada em B3. Produza fichas em turnos diferentes para distribuir marcadores com Leonardo e use Michelangelo para gerar Comida e marcadores após atacar. Revisão de intenção, combos e velocidade pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/leonardo/edhrec-average-b3/deck.txt",
+      "manifest_json": "decks/leonardo/edhrec-average-b3/deck.json",
+      "guide_md": "decks/leonardo/edhrec-average-b3/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Fonte EDHREC: https://edhrec.com/commanders/leonardo-the-balance-michelangelo-the-heart/bracket-3/average-deck; captura 2026-12-23; 100 cartas e comandantes preservados, sem aplicar recomendações de upgrades.",
+          "Produza fichas em turnos diferentes para distribuir marcadores com Leonardo e use Michelangelo para gerar Comida e marcadores após atacar.",
+          "Average Deck obtido com filtro Bracket 3; não equivale a avaliação independente confirmada.",
+          "Mesmo comandante, composição diferente: nova variante na mesma família, sem substituir lista jogada.",
+          "22/94 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
     }
   ],
-  "status": "Importação de 27 listas versionadas, 13 famílias. Versões preferenciais identificadas; guias PT-BR e classificação estratégica pendentes. Sem sorteio normal antes de verified."
+  "status": "45 listas de 100 cartas, 26 famílias. Importação EDHREC: 18 novas versões e 2 correspondências exatas reutilizadas. Brackets e guias preliminares, sorteio normal somente verified."
 }

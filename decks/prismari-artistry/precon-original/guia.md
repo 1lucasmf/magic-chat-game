@@ -1,0 +1,93 @@
+# Prismari Artistry — precon-original
+
+Conjure instantâneas e feitiços antes do combate para produzir Elementais com voar e ímpeto; mantenha interação.
+
+Fonte: [lista integral EDHREC](https://edhrec.com/precons/prismari-artistry). 100 cartas. Guia inicial; fichas com descrição pendente precisam de consulta ao Oracle e explicação em português antes de uso.
+
+- 1 × [Rootha, Mastering the Moment](../../cartas/edhrec-parte-06.md#8838ca9a85df48)
+- 1 × [Archmage Emeritus](../../cartas/edhrec-parte-01.md#a0f0f465c2ae36) — PT-BR pendente
+- 1 × [Brazen Borrower // Petty Theft](../../cartas/edhrec-parte-01.md#9e34e062edb5dc) (EDHREC: Brazen Borrower) — PT-BR pendente
+- 1 × [Brudiclad, Telchor Engineer](../../cartas/edhrec-parte-01.md#7b712f04014496) — PT-BR pendente
+- 1 × [Curiosity Crafter](../../cartas/edhrec-parte-02.md#72fea1c9e79aa8) — PT-BR pendente
+- 1 × [Dirgur Focusmage // Braingeyser](../../cartas/edhrec-parte-02.md#eff6c41fe02621) (EDHREC: Dirgur Focusmage) — PT-BR pendente
+- 1 × [Faerie Mastermind](../../cartas/edhrec-parte-03.md#c28a4f3d5243fd) — PT-BR pendente
+- 1 × [Galazeth Prismari](../../cartas/edhrec-parte-03.md#e8e614bf1a9ecd) — PT-BR pendente
+- 1 × [Goldspan Dragon](../../cartas/parte-04.md#c12db436fa5254) — PT-BR pendente
+- 1 × [Harmonic Prodigy](../../cartas/edhrec-parte-03.md#df1165c6f7c356) — PT-BR pendente
+- 1 × [Inspired Skypainter // Maestro's Gift](../../cartas/edhrec-parte-04.md#6e1bb9f703126c) (EDHREC: Inspired Skypainter) — PT-BR pendente
+- 1 × [Leitmotif Composer](../../cartas/edhrec-parte-04.md#bf5d52269059b8) — PT-BR pendente
+- 1 × [Manaform Hellkite](../../cartas/edhrec-parte-04.md#61f3a91e818af2) — PT-BR pendente
+- 1 × [Mirrorwing Dragon](../../cartas/edhrec-parte-04.md#fabb66b15011a8) — PT-BR pendente
+- 1 × [Muddle, the Ever-Changing](../../cartas/edhrec-parte-05.md#b1f2c0260b98ff) — PT-BR pendente
+- 1 × [Plargg and Nassari](../../cartas/edhrec-parte-05.md#65ba92292e1478) — PT-BR pendente
+- 1 × [Prismari Pianist](../../cartas/edhrec-parte-05.md#d2bd66473c4e64) — PT-BR pendente
+- 1 × [Redoubled Stormsinger](../../cartas/edhrec-parte-06.md#a78276b7962c2c) — PT-BR pendente
+- 1 × [Renegade Bull](../../cartas/edhrec-parte-06.md#bcb2cfd81d34fb) — PT-BR pendente
+- 1 × [Rionya, Fire Dancer](../../cartas/edhrec-parte-06.md#38b63fc9612b4a) — PT-BR pendente
+- 1 × [Rootha, Mercurial Artist](../../cartas/edhrec-parte-06.md#1e20adaa86a05d) — PT-BR pendente
+- 1 × [Solemn Simulacrum](../../cartas/parte-07.md#d7dc7bca4209a2) — PT-BR pendente
+- 1 × [Storm-Kiln Artist](../../cartas/edhrec-parte-07.md#23e78aeb87eda6) — PT-BR pendente
+- 1 × [Stormcatch Mentor](../../cartas/edhrec-parte-07.md#ad7b9efc85581f) — PT-BR pendente
+- 1 × [Thunderclap Drake](../../cartas/edhrec-parte-07.md#73a4f170f397ed) — PT-BR pendente
+- 1 × [Veyran, Voice of Duality](../../cartas/edhrec-parte-08.md#c42ae0d3ef5f0b) — PT-BR pendente
+- 1 × [Abrade](../../cartas/parte-01.md#32fcfa8bf9037b) — PT-BR pendente
+- 1 × [Arcane Denial](../../cartas/parte-01.md#e65b04879a7761) — PT-BR pendente
+- 1 × [Big Score](../../cartas/parte-01.md#895f015448b8ac) — PT-BR pendente
+- 1 × [Chaos Warp](../../cartas/parte-02.md#2806231c46f3e3)
+- 1 × [Dig Through Time](../../cartas/edhrec-parte-02.md#248c2b38494595) — PT-BR pendente
+- 1 × [Magma Opus](../../cartas/edhrec-parte-04.md#5994626993a110) — PT-BR pendente
+- 1 × [Prismari Charm](../../cartas/edhrec-parte-05.md#1f9267178a99ee) — PT-BR pendente
+- 1 × [Prismari Command](../../cartas/edhrec-parte-05.md#ccf8cafa95659d) — PT-BR pendente
+- 1 × [Reality Shift](../../cartas/edhrec-parte-06.md#3a26cd180398dc) — PT-BR pendente
+- 1 × [Resculpt](../../cartas/parte-06.md#b6e679a037a54f) — PT-BR pendente
+- 1 × [Abstract Performance](../../cartas/edhrec-parte-01.md#5910b7f14befb0) — PT-BR pendente
+- 1 × [Aether Gale](../../cartas/edhrec-parte-01.md#eefee47fee84b1) — PT-BR pendente
+- 1 × [Blasphemous Act](../../cartas/parte-01.md#cb16016941adee)
+- 1 × [Chain Reaction](../../cartas/parte-02.md#fee822a775ca40) — PT-BR pendente
+- 1 × [Creative Technique](../../cartas/edhrec-parte-02.md#24a198cd8658bc) — PT-BR pendente
+- 1 × [Dance with Calamity](../../cartas/edhrec-parte-02.md#ed8a0eaff0779e) — PT-BR pendente
+- 1 × [Deep Analysis](../../cartas/edhrec-parte-02.md#1e2e0f2960ff5a) — PT-BR pendente
+- 1 × [Expressive Iteration](../../cartas/edhrec-parte-03.md#f10d2abd95d90b) — PT-BR pendente
+- 1 × [Furygale Flocking](../../cartas/edhrec-parte-03.md#f28b990202b028) — PT-BR pendente
+- 1 × [Mana Geyser](../../cartas/parte-05.md#65b10b5e46c175) — PT-BR pendente
+- 1 × [Replication Technique](../../cartas/edhrec-parte-06.md#9bb8df2e49ed70) — PT-BR pendente
+- 1 × [Rite of Replication](../../cartas/edhrec-parte-06.md#c0c03d4430a3a1) — PT-BR pendente
+- 1 × [Rousing Refrain](../../cartas/edhrec-parte-06.md#358e0105400c3a) — PT-BR pendente
+- 1 × [Surge to Victory](../../cartas/edhrec-parte-07.md#81283d40d84c1b) — PT-BR pendente
+- 1 × [Throes of Chaos](../../cartas/edhrec-parte-07.md#c0eb62e57a8689) — PT-BR pendente
+- 1 × [Treasure Cruise](../../cartas/edhrec-parte-07.md#0aca15f73fe63e) — PT-BR pendente
+- 1 × [Twinflame](../../cartas/edhrec-parte-07.md#090523ade1ec58) — PT-BR pendente
+- 1 × [Volcanic Salvo](../../cartas/edhrec-parte-08.md#b750d6a9adddd4) — PT-BR pendente
+- 1 × [Volcanic Torrent](../../cartas/edhrec-parte-08.md#16271c64ba5cee) — PT-BR pendente
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Cursed Mirror](../../cartas/edhrec-parte-02.md#ff5273de1ebffa) — PT-BR pendente
+- 1 × [Fellwar Stone](../../cartas/parte-03.md#908e97702a9a61) — PT-BR pendente
+- 1 × [Lightning Greaves](../../cartas/parte-05.md#540d3bc44c567c)
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Talisman of Creativity](../../cartas/parte-08.md#f4cfcbba554ec2) — PT-BR pendente
+- 1 × [Determined Iteration](../../cartas/edhrec-parte-02.md#a2ea4f9a428538) — PT-BR pendente
+- 1 × [Cascade Bluffs](../../cartas/edhrec-parte-01.md#9e63dd3ffbb586) — PT-BR pendente
+- 1 × [Coastal Peak](../../cartas/parte-02.md#360f2d0301a625) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 1 × [Fabled Passage](../../cartas/parte-03.md#55aaa0a80e18ad) — PT-BR pendente
+- 1 × [Ferrous Lake](../../cartas/edhrec-parte-03.md#934c60760f6172) — PT-BR pendente
+- 1 × [Frostboil Snarl](../../cartas/parte-04.md#2b586106720149) — PT-BR pendente
+- 1 × [Hall of Oracles](../../cartas/edhrec-parte-03.md#1480dcd8f0d1e0) — PT-BR pendente
+- 8 × [Island](../../cartas/parte-05.md#730f5017a47fd1)
+- 1 × [Molten Tributary](../../cartas/edhrec-parte-05.md#c4cca798d12100) — PT-BR pendente
+- 7 × [Mountain](../../cartas/parte-06.md#156193387bc71c)
+- 1 × [Mystic Sanctuary](../../cartas/edhrec-parte-05.md#0ecc2a6aa566c8) — PT-BR pendente
+- 1 × [Path of Ancestry](../../cartas/parte-06.md#3fdf7423976593) — PT-BR pendente
+- 1 × [Prismari Campus](../../cartas/edhrec-parte-05.md#af04724e8e2a74) — PT-BR pendente
+- 1 × [Reliquary Tower](../../cartas/parte-06.md#64cb7a875ce0e9) — PT-BR pendente
+- 1 × [Restless Spire](../../cartas/edhrec-parte-06.md#201c98c53dd540) — PT-BR pendente
+- 1 × [Scorched Geyser](../../cartas/parte-07.md#b51eaac94f8564) — PT-BR pendente
+- 1 × [Shivan Reef](../../cartas/parte-07.md#170b1c90274ef4) — PT-BR pendente
+- 1 × [Spectacle Summit](../../cartas/edhrec-parte-06.md#a311f086ea9fb2) — PT-BR pendente
+- 1 × [Study Hall](../../cartas/edhrec-parte-07.md#aa357ae1116ef4) — PT-BR pendente
+- 1 × [Sulfur Falls](../../cartas/parte-08.md#afbe41651f53ef) — PT-BR pendente
+- 1 × [Temple of Epiphany](../../cartas/edhrec-parte-07.md#ef2f8698a8f31c) — PT-BR pendente
+- 1 × [Temple of the False God](../../cartas/edhrec-parte-07.md#1808fe866fbc97) — PT-BR pendente
+- 1 × [Terramorphic Expanse](../../cartas/parte-08.md#388053997c1c0f) — PT-BR pendente
+- 1 × [Turbulent Springs](../../cartas/edhrec-parte-07.md#a77dca96fe75d3) — PT-BR pendente

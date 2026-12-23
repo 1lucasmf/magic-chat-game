@@ -1,0 +1,91 @@
+# Lorehold Spirit — precon-original
+
+Faça cartas saírem do cemitério para criar Espíritos; use o ataque coletivo e habilidades de Quintorius.
+
+Fonte: [lista integral EDHREC](https://edhrec.com/precons/lorehold-spirit). 100 cartas. Guia inicial; fichas com descrição pendente precisam de consulta ao Oracle e explicação em português antes de uso.
+
+- 1 × [Quintorius, History Chaser](../../cartas/edhrec-parte-05.md#acaa67dbf0932d)
+- 1 × [Angel of Indemnity](../../cartas/edhrec-parte-01.md#9935eeb7754f7c) — PT-BR pendente
+- 1 × [Anger](../../cartas/parte-01.md#0988f0dc024389) — PT-BR pendente
+- 1 × [Ao, the Dawn Sky](../../cartas/edhrec-parte-01.md#df25cd097bde0e) — PT-BR pendente
+- 1 × [Atsushi, the Blazing Sky](../../cartas/edhrec-parte-01.md#44ce0d5e4c8cbf) — PT-BR pendente
+- 1 × [Augusta, Order Returned](../../cartas/edhrec-parte-01.md#ab68636db79bcb) — PT-BR pendente
+- 1 × [Balefire Liege](../../cartas/edhrec-parte-01.md#e21d984a9d6465) — PT-BR pendente
+- 1 × [Claim Jumper](../../cartas/edhrec-parte-02.md#991cf03514b727) — PT-BR pendente
+- 1 × [Conspiracy Theorist](../../cartas/edhrec-parte-02.md#6c92cdfadcda1d) — PT-BR pendente
+- 1 × [Containment Construct](../../cartas/edhrec-parte-02.md#bd06cdbf62d072) — PT-BR pendente
+- 1 × [Drumbellower](../../cartas/edhrec-parte-02.md#e653b63e991fe8) — PT-BR pendente
+- 1 × [Excava, the Risen Past](../../cartas/edhrec-parte-03.md#7fca167aa6598b) — PT-BR pendente
+- 1 × [Guardian Scalelord](../../cartas/edhrec-parte-03.md#2c1583bf1df3aa) — PT-BR pendente
+- 1 × [Guardian of Faith](../../cartas/edhrec-parte-03.md#3e408c91d74cb9) — PT-BR pendente
+- 1 × [Hofri Ghostforge](../../cartas/edhrec-parte-03.md#cba2e9ec26c3bd) — PT-BR pendente
+- 1 × [Kami of Ancient Law](../../cartas/edhrec-parte-04.md#26ea643176bc60) — PT-BR pendente
+- 1 × [Karmic Guide](../../cartas/parte-05.md#86bdd952c4fbb3) — PT-BR pendente
+- 1 × [Kirol, History Buff // Pack a Punch](../../cartas/edhrec-parte-04.md#89b769bf6aa976) (EDHREC: Kirol, History Buff) — PT-BR pendente
+- 1 × [Laelia, the Blade Reforged](../../cartas/edhrec-parte-04.md#32846c700ea983) — PT-BR pendente
+- 1 × [Lorehold Archivist // Restore Relic](../../cartas/edhrec-parte-04.md#49ba14b051b2c8) (EDHREC: Lorehold Archivist) — PT-BR pendente
+- 1 × [Millikin](../../cartas/parte-05.md#8a9a0e66f6263c) — PT-BR pendente
+- 1 × [Moonshaker Cavalry](../../cartas/edhrec-parte-05.md#64125f9eaf3d45) — PT-BR pendente
+- 1 × [Naktamun Lorespinner // Wheel of Fortune](../../cartas/edhrec-parte-05.md#dc3592977c4558) (EDHREC: Naktamun Lorespinner) — PT-BR pendente
+- 1 × [Quintorius, Field Historian](../../cartas/edhrec-parte-05.md#c12efbf889d40d) — PT-BR pendente
+- 1 × [Quintorius, Loremaster](../../cartas/edhrec-parte-05.md#b90773b4e26511) — PT-BR pendente
+- 1 × [Relic Retriever](../../cartas/edhrec-parte-06.md#b9881f41f7c2d2) — PT-BR pendente
+- 1 × [Remorseful Cleric](../../cartas/edhrec-parte-06.md#3639e7d7e99785) — PT-BR pendente
+- 1 × [Selfless Spirit](../../cartas/edhrec-parte-06.md#6d22215cfa28f6) — PT-BR pendente
+- 1 × [Serra Paragon](../../cartas/edhrec-parte-06.md#ebc44218399867) — PT-BR pendente
+- 1 × [Skyclave Apparition](../../cartas/edhrec-parte-06.md#eca244a9a27dfd) — PT-BR pendente
+- 1 × [Spirit of Resilience](../../cartas/edhrec-parte-06.md#94724b5f3cd48c) — PT-BR pendente
+- 1 × [Squee, Goblin Nabob](../../cartas/edhrec-parte-06.md#45874e625a14e6) — PT-BR pendente
+- 1 × [Sun Titan](../../cartas/parte-08.md#8b81939f2e18ee) — PT-BR pendente
+- 1 × [Teshar, Ancestor's Apostle](../../cartas/edhrec-parte-07.md#144f47c9199f3b) — PT-BR pendente
+- 1 × [Vanguard of the Restless](../../cartas/edhrec-parte-08.md#c299e7eb2a715b) — PT-BR pendente
+- 1 × [Venerable Warsinger](../../cartas/edhrec-parte-08.md#b5cf13fee777e1) — PT-BR pendente
+- 1 × [White Orchid Phantom](../../cartas/edhrec-parte-08.md#4b5f4ea019a38e) — PT-BR pendente
+- 1 × [Lorehold Charm](../../cartas/edhrec-parte-04.md#6e708b6d8c3d57) — PT-BR pendente
+- 1 × [Path to Exile](../../cartas/parte-06.md#65ca43b75cb533)
+- 1 × [Swords to Plowshares](../../cartas/parte-08.md#d31e09c5f0b75a)
+- 1 × [Ceaseless Conflict](../../cartas/edhrec-parte-01.md#c501d8f38cfe55) — PT-BR pendente
+- 1 × [Faithless Looting](../../cartas/parte-03.md#510223aaf4f38a) — PT-BR pendente
+- 1 × [Fateful Tempest](../../cartas/edhrec-parte-03.md#8283231ade5b7e) — PT-BR pendente
+- 1 × [Rip Apart](../../cartas/parte-07.md#e21cc4410175cf) — PT-BR pendente
+- 1 × [Secret Rendezvous](../../cartas/parte-07.md#f5d72d0caf71b2) — PT-BR pendente
+- 1 × [Seize the Spoils](../../cartas/edhrec-parte-06.md#f4479e1736cad6) — PT-BR pendente
+- 1 × [Sevinne's Reclamation](../../cartas/parte-07.md#1c2234678be4dc) — PT-BR pendente
+- 1 × [Tragic Arrogance](../../cartas/parte-08.md#79e50841f8c50e) — PT-BR pendente
+- 1 × [Wave of Reckoning](../../cartas/edhrec-parte-08.md#1b0ef7014fe9da) — PT-BR pendente
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Archaeomancer's Map](../../cartas/edhrec-parte-01.md#73a377906fc94e) — PT-BR pendente
+- 1 × [Bitterthorn, Nissa's Animus](../../cartas/edhrec-parte-01.md#12b479861c44fa) — PT-BR pendente
+- 1 × [Currency Converter](../../cartas/edhrec-parte-02.md#424dc8eb6258f1) — PT-BR pendente
+- 1 × [Fellwar Stone](../../cartas/parte-03.md#908e97702a9a61) — PT-BR pendente
+- 1 × [Mind Stone](../../cartas/parte-05.md#64dacd443316ba) — PT-BR pendente
+- 1 × [Patchwork Banner](../../cartas/edhrec-parte-05.md#f3b2a8922d7b78) — PT-BR pendente
+- 1 × [Perpetual Timepiece](../../cartas/edhrec-parte-05.md#8cfb4fea415d0c) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Staff of the Storyteller](../../cartas/edhrec-parte-06.md#ea4e2a2c2cec61) — PT-BR pendente
+- 1 × [Advanced Reconstruction](../../cartas/edhrec-parte-01.md#dc94e962cace42) — PT-BR pendente
+- 1 × [Monologue Tax](../../cartas/edhrec-parte-05.md#eb882df6f54370) — PT-BR pendente
+- 1 × [Primary Research](../../cartas/edhrec-parte-05.md#39714f6ab719db) — PT-BR pendente
+- 1 × [Tocasia's Welcome](../../cartas/parte-08.md#486798148a1871) — PT-BR pendente
+- 1 × [Battlefield Forge](../../cartas/parte-01.md#dc891ad7260f15) — PT-BR pendente
+- 1 × [Clifftop Retreat](../../cartas/parte-02.md#885a21157733b9) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Emeria, the Sky Ruin](../../cartas/edhrec-parte-03.md#4588de67a77611) — PT-BR pendente
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 1 × [Fabled Passage](../../cartas/parte-03.md#55aaa0a80e18ad) — PT-BR pendente
+- 1 × [Fields of Strife](../../cartas/edhrec-parte-03.md#a664e824c6f9ac) — PT-BR pendente
+- 1 × [Furycalm Snarl](../../cartas/parte-04.md#4577a9dbd013eb) — PT-BR pendente
+- 1 × [Glittering Massif](../../cartas/parte-04.md#5fc04dbd240a39) — PT-BR pendente
+- 1 × [Lorehold Campus](../../cartas/edhrec-parte-04.md#67ae52545ee082) — PT-BR pendente
+- 1 × [Lotus Field](../../cartas/edhrec-parte-04.md#e02942f746b2b7) — PT-BR pendente
+- 1 × [Mistveil Plains](../../cartas/edhrec-parte-04.md#2921e04d9094cb) — PT-BR pendente
+- 6 × [Mountain](../../cartas/parte-06.md#156193387bc71c)
+- 11 × [Plains](../../cartas/parte-06.md#2f14fd616ff990)
+- 1 × [Radiant Summit](../../cartas/parte-06.md#836e4b753bfe29) — PT-BR pendente
+- 1 × [Rugged Prairie](../../cartas/parte-07.md#e1fb3609063a33) — PT-BR pendente
+- 1 × [Sacred Peaks](../../cartas/parte-07.md#ec317873943c50) — PT-BR pendente
+- 1 × [Study Hall](../../cartas/edhrec-parte-07.md#aa357ae1116ef4) — PT-BR pendente
+- 1 × [Sunscorched Divide](../../cartas/parte-08.md#194bd5a5769de0) — PT-BR pendente
+- 1 × [Temple of Triumph](../../cartas/edhrec-parte-07.md#4442078fd1a4dd) — PT-BR pendente
+- 1 × [Terramorphic Expanse](../../cartas/parte-08.md#388053997c1c0f) — PT-BR pendente
+- 1 × [Turbulent Steppe](../../cartas/edhrec-parte-07.md#50fc2ce93a9ad5) — PT-BR pendente

@@ -1,0 +1,93 @@
+# Avengers Assemble — precon-original
+
+Desenvolva Heróis para acumular marcadores e atacar rapidamente, aproveitando equipamentos e proteção.
+
+Fonte: [lista integral EDHREC](https://edhrec.com/precons/avengers-assemble). 100 cartas. Guia inicial; fichas com descrição pendente precisam de consulta ao Oracle e explicação em português antes de uso.
+
+- 1 × [Captain America, Team Leader](../../cartas/parte-02.md#c111c2cdbb28a3)
+- 1 × [Ant-Man, Elusive Avenger](../../cartas/parte-01.md#a8d36fea9fe586) — PT-BR pendente
+- 1 × [Bastion Protector](../../cartas/parte-01.md#6eb0840488828c) — PT-BR pendente
+- 1 × [Black Widow, Agile Avenger](../../cartas/parte-01.md#e79a04fc9b9bfb) — PT-BR pendente
+- 1 × [Captain America, Living Legend](../../cartas/parte-02.md#bc0946c99b5101) — PT-BR pendente
+- 1 × [Captain Mar-Vell, Space-Born](../../cartas/parte-02.md#32db343aac405e) — PT-BR pendente
+- 1 × [Captain Marvel, Apex Avenger](../../cartas/parte-02.md#74a633b1e9d001) — PT-BR pendente
+- 1 × [Director Nick Fury](../../cartas/parte-02.md#85ca1a000f599c) — PT-BR pendente
+- 1 × [Falcon and Redwing](../../cartas/parte-03.md#971e003cc6a467) — PT-BR pendente
+- 1 × [Firebird, Blazing Ranger](../../cartas/parte-03.md#1c2b3e62bae433) — PT-BR pendente
+- 1 × [Hawkeye, Avenging Archer](../../cartas/parte-04.md#06fdeab199d03a) — PT-BR pendente
+- 1 × [Hercules, Olympian Hero](../../cartas/parte-04.md#3dd797d6c97c7e) — PT-BR pendente
+- 1 × [Iron Man, Armored Avenger](../../cartas/parte-05.md#e1d93236427c32) — PT-BR pendente
+- 1 × [Jarvis, Earth's Mightiest Butler](../../cartas/parte-05.md#96f41b88a52fff) — PT-BR pendente
+- 1 × [Jocasta, Automaton Avenger](../../cartas/parte-05.md#4a48d91a9b3668) — PT-BR pendente
+- 1 × [Metallic Mimic](../../cartas/edhrec-parte-04.md#663fc43b30a13c) — PT-BR pendente
+- 1 × [Patriot, Shield Wielder](../../cartas/parte-06.md#d379e0cfa3c1af) — PT-BR pendente
+- 1 × [Photon, Mighty Marvel](../../cartas/parte-06.md#a125313ca879b2) — PT-BR pendente
+- 1 × [Professor Hulk](../../cartas/parte-06.md#b848af235fb738) — PT-BR pendente
+- 1 × [Quicksilver, Speedster](../../cartas/parte-06.md#9329fe02173974) — PT-BR pendente
+- 1 × [Rescue, Pepper Potts](../../cartas/parte-06.md#4b093e625debd2) — PT-BR pendente
+- 1 × [Scarlet Witch, Chaotic Avenger](../../cartas/parte-07.md#e9d1aef4ca54ec) — PT-BR pendente
+- 1 × [Shang-Chi and the Ten Rings](../../cartas/parte-07.md#0139e4f13c0a8d) — PT-BR pendente
+- 1 × [She-Hulk, Wallbreaker](../../cartas/parte-07.md#a9e7e05d4988cc) — PT-BR pendente
+- 1 × [Speed, Young Avenger](../../cartas/parte-07.md#1e9ecb2b9bacf1) — PT-BR pendente
+- 1 × [The Wasp, Winsome Avenger](../../cartas/parte-08.md#00dc82f20ecec4) — PT-BR pendente
+- 1 × [Thor, Asgard's Avenger](../../cartas/parte-08.md#f19a1f5aa013f7) — PT-BR pendente
+- 1 × [Vision, Synthezoid Avenger](../../cartas/parte-09.md#c79d449426cb16) — PT-BR pendente
+- 1 × [War Machine, Avenging Arsenal](../../cartas/parte-09.md#47525d92947c02) — PT-BR pendente
+- 1 × [Winter Soldier, Reborn Avenger](../../cartas/parte-09.md#1abcb6a0cc141e) — PT-BR pendente
+- 1 × [Arcane Denial](../../cartas/parte-01.md#e65b04879a7761) — PT-BR pendente
+- 1 × [Destroy Evil](../../cartas/edhrec-parte-02.md#b74a9345e35521) — PT-BR pendente
+- 1 × [Heroic Return](../../cartas/parte-04.md#82b63961df0e46) — PT-BR pendente
+- 1 × [Heroic Sacrifice](../../cartas/parte-04.md#8ad0dd62048ba6) — PT-BR pendente
+- 1 × [Make Your Move](../../cartas/edhrec-parte-04.md#70c306c079830e) — PT-BR pendente
+- 1 × [Methods of the Mighty](../../cartas/parte-05.md#32bae69aa16d02) — PT-BR pendente
+- 1 × [Swords to Plowshares](../../cartas/parte-08.md#d31e09c5f0b75a)
+- 1 × [Austere Command](../../cartas/parte-01.md#3ca59b8921eb5d) — PT-BR pendente
+- 1 × [Avenge](../../cartas/parte-01.md#b4631d938f754f) — PT-BR pendente
+- 1 × [Dismantling Wave](../../cartas/edhrec-parte-02.md#f3a8f94d135205) — PT-BR pendente
+- 1 × [Raise the Palisade](../../cartas/parte-06.md#015b5ca504c259) (EDHREC: Raise Repulsor Shields) — PT-BR pendente
+- 1 × [Rip Apart](../../cartas/parte-07.md#e21cc4410175cf) — PT-BR pendente
+- 1 × [West Coast Expansion](../../cartas/parte-09.md#f03fe2f36099a0) — PT-BR pendente
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Herald's Horn](../../cartas/parte-04.md#47512cb4423698) (EDHREC: Avengers Monitoring Station) — PT-BR pendente
+- 1 × [Avengers Quinjet](../../cartas/parte-01.md#a177a71090d97a) — PT-BR pendente
+- 1 × [Door of Destinies](../../cartas/parte-03.md#70a09336ee1585) — PT-BR pendente
+- 1 × [Hero's Blade](../../cartas/parte-04.md#c7843b706d3d6c) — PT-BR pendente
+- 1 × [Hulkbuster Armor](../../cartas/edhrec-parte-03.md#0bd449e643f528) — PT-BR pendente
+- 1 × [Relic of Legends](../../cartas/parte-06.md#156601bf637e88)
+- 1 × [Fellwar Stone](../../cartas/parte-03.md#908e97702a9a61) (EDHREC: S.H.I.E.L.D. Spy Satellite) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Talisman of Conviction](../../cartas/parte-08.md#0ee67a0d037616) — PT-BR pendente
+- 1 × [Talisman of Creativity](../../cartas/parte-08.md#f4cfcbba554ec2) — PT-BR pendente
+- 1 × [Talisman of Progress](../../cartas/parte-08.md#8a25d03a46e2e7) — PT-BR pendente
+- 1 × [Thought Vessel](../../cartas/parte-08.md#3ef009394f6b5b) — PT-BR pendente
+- 1 × [Tome of Legends](../../cartas/edhrec-parte-07.md#3495a155f649ca) — PT-BR pendente
+- 1 × [Folk Hero](../../cartas/parte-03.md#b3ccf87dfa2534) — PT-BR pendente
+- 1 × [Gift of Immortality](../../cartas/edhrec-parte-03.md#88d73edf6d6fee) — PT-BR pendente
+- 1 × [Kindred Discovery](../../cartas/parte-05.md#8985974541a79e) — PT-BR pendente
+- 1 × [Love on the Battlefield](../../cartas/parte-05.md#60c282a3e96d63) — PT-BR pendente
+- 1 × [Reconnaissance Mission](../../cartas/parte-06.md#3f6ae32dd8cb1b) — PT-BR pendente
+- 1 × [Avengers Tower](../../cartas/parte-01.md#92d10cc0104588) — PT-BR pendente
+- 1 × [Clifftop Retreat](../../cartas/parte-02.md#885a21157733b9) — PT-BR pendente
+- 1 × [Coastal Peak](../../cartas/parte-02.md#360f2d0301a625) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 1 × [Frostboil Snarl](../../cartas/parte-04.md#2b586106720149) — PT-BR pendente
+- 1 × [Furycalm Snarl](../../cartas/parte-04.md#4577a9dbd013eb) — PT-BR pendente
+- 1 × [Glacial Fortress](../../cartas/parte-04.md#749ba952afeef3) — PT-BR pendente
+- 1 × [Glittering Massif](../../cartas/parte-04.md#5fc04dbd240a39) — PT-BR pendente
+- 1 × [Irrigated Farmland](../../cartas/parte-05.md#391eb98d32c2f6) — PT-BR pendente
+- 5 × [Island](../../cartas/parte-05.md#730f5017a47fd1)
+- 5 × [Mountain](../../cartas/parte-06.md#156193387bc71c)
+- 1 × [Mystic Monastery](../../cartas/parte-06.md#c005d62ed5ec1e) — PT-BR pendente
+- 1 × [Path of Ancestry](../../cartas/parte-06.md#3fdf7423976593) — PT-BR pendente
+- 6 × [Plains](../../cartas/parte-06.md#2f14fd616ff990)
+- 1 × [Plaza of Heroes](../../cartas/parte-06.md#3d90af2d09d59e) — PT-BR pendente
+- 1 × [Port Town](../../cartas/parte-06.md#7af6c0531a82c1) — PT-BR pendente
+- 1 × [Prairie Stream](../../cartas/parte-06.md#d2229eb0cb1c53) — PT-BR pendente
+- 1 × [Radiant Summit](../../cartas/parte-06.md#836e4b753bfe29) — PT-BR pendente
+- 1 × [Scavenger Grounds](../../cartas/parte-07.md#c44bf6c31cc1fc) — PT-BR pendente
+- 1 × [Scorched Geyser](../../cartas/parte-07.md#b51eaac94f8564) — PT-BR pendente
+- 1 × [Secluded Courtyard](../../cartas/parte-07.md#3fb4935586fa35) — PT-BR pendente
+- 1 × [Spectator Seating](../../cartas/parte-07.md#2fad7d8c80a4fc) — PT-BR pendente
+- 1 × [Sulfur Falls](../../cartas/parte-08.md#afbe41651f53ef) — PT-BR pendente
+- 1 × [Unclaimed Territory](../../cartas/parte-09.md#210492794a67df) — PT-BR pendente

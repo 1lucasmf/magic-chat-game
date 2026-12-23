@@ -1,0 +1,94 @@
+# Edward Kenway — edhrec-average-b3
+
+Vire Assassinos, Piratas e Veículos para criar Tesouros ao fim do turno; acerte com Veículos para jogar cartas exiladas dos oponentes.
+
+Fonte: [lista integral EDHREC](https://edhrec.com/commanders/edward-kenway/bracket-3/average-deck). 100 cartas. Guia inicial; fichas com descrição pendente precisam de consulta ao Oracle e explicação em português antes de uso.
+
+- 1 × [Edward Kenway](../../cartas/edhrec-parte-02.md#a09c9b009e8914)
+- 1 × [Adrestia](../../cartas/edhrec-parte-01.md#cd333006e30c57) — PT-BR pendente
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Fell Flagship](../../cartas/edhrec-parte-03.md#d371a001a9f2b9) — PT-BR pendente
+- 1 × [Hoard Hauler](../../cartas/edhrec-parte-03.md#c7d6d5ac494a68) — PT-BR pendente
+- 1 × [Imposter Mech](../../cartas/edhrec-parte-03.md#fef3e887f1b87f) — PT-BR pendente
+- 1 × [Jackdaw](../../cartas/edhrec-parte-04.md#3da7d8412f24c0) — PT-BR pendente
+- 1 × [Lifecraft Engine](../../cartas/edhrec-parte-04.md#1251ad3069e464) — PT-BR pendente
+- 1 × [Magmatic Galleon](../../cartas/edhrec-parte-04.md#7eeaa9e68554ed) — PT-BR pendente
+- 1 × [Nautiloid Ship](../../cartas/edhrec-parte-05.md#a380b5f46e5964) — PT-BR pendente
+- 1 × [RMS Titanic](../../cartas/edhrec-parte-06.md#c176d61aad9a4b) — PT-BR pendente
+- 1 × [Skysovereign, Consul Flagship](../../cartas/edhrec-parte-06.md#030251dadcc284) — PT-BR pendente
+- 1 × [Smuggler's Copter](../../cartas/edhrec-parte-06.md#825411078d5e3a) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Subterranean Schooner](../../cartas/edhrec-parte-07.md#781f4a7de47de5) — PT-BR pendente
+- 1 × [Talisman of Creativity](../../cartas/parte-08.md#f4cfcbba554ec2) — PT-BR pendente
+- 1 × [Talisman of Dominance](../../cartas/edhrec-parte-07.md#61e4f5a1495245) — PT-BR pendente
+- 1 × [The Belligerent](../../cartas/edhrec-parte-07.md#9b930eb2baff37) — PT-BR pendente
+- 1 × [The Indomitable](../../cartas/edhrec-parte-07.md#912330aa12779c) — PT-BR pendente
+- 1 × [Time Sieve](../../cartas/edhrec-parte-07.md#04f001a53cc82c) — PT-BR pendente
+- 1 × [Weatherlight](../../cartas/edhrec-parte-08.md#b4dcbef7e5a938) — PT-BR pendente
+- 1 × [Blood Crypt](../../cartas/parte-01.md#bbc364e7f6126f) — PT-BR pendente
+- 1 × [Bloodstained Mire](../../cartas/parte-01.md#91f6240e145c26) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Crumbling Necropolis](../../cartas/edhrec-parte-02.md#35eaff76195867) — PT-BR pendente
+- 1 × [Dragonskull Summit](../../cartas/parte-03.md#a0569e101edc2f) — PT-BR pendente
+- 1 × [Drowned Catacomb](../../cartas/edhrec-parte-02.md#86ef052fef89a4) — PT-BR pendente
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 7 × [Island](../../cartas/parte-05.md#730f5017a47fd1)
+- 1 × [Luxury Suite](../../cartas/parte-05.md#b39fecd02c0510) — PT-BR pendente
+- 1 × [Morphic Pool](../../cartas/edhrec-parte-05.md#5cd7846694bba1) — PT-BR pendente
+- 4 × [Mountain](../../cartas/parte-06.md#156193387bc71c)
+- 1 × [Path of Ancestry](../../cartas/parte-06.md#3fdf7423976593) — PT-BR pendente
+- 1 × [Polluted Delta](../../cartas/parte-06.md#773781aec29225) — PT-BR pendente
+- 1 × [Reliquary Tower](../../cartas/parte-06.md#64cb7a875ce0e9) — PT-BR pendente
+- 1 × [Rogue's Passage](../../cartas/parte-07.md#db9491b16d0583) — PT-BR pendente
+- 1 × [Smoldering Marsh](../../cartas/parte-07.md#76e7913ef9dd12) — PT-BR pendente
+- 1 × [Steam Vents](../../cartas/parte-07.md#dccb9b41935151) — PT-BR pendente
+- 1 × [Stormcarved Coast](../../cartas/edhrec-parte-07.md#314bdee1e49931) — PT-BR pendente
+- 1 × [Sulfur Falls](../../cartas/parte-08.md#afbe41651f53ef) — PT-BR pendente
+- 1 × [Sunken Hollow](../../cartas/edhrec-parte-07.md#f8cad3b8c4c6f0) — PT-BR pendente
+- 4 × [Swamp](../../cartas/parte-08.md#0410aab66e3f48)
+- 1 × [Training Center](../../cartas/parte-08.md#f2ae1e9928d05f) — PT-BR pendente
+- 1 × [Watery Grave](../../cartas/edhrec-parte-08.md#4b12a9c3e9dff9) — PT-BR pendente
+- 1 × [Xander's Lounge](../../cartas/edhrec-parte-08.md#9fef870b9a783c) — PT-BR pendente
+- 1 × [Admiral Beckett Brass](../../cartas/edhrec-parte-01.md#63f94fa2b9c997) — PT-BR pendente
+- 1 × [Admiral Brass, Unsinkable](../../cartas/edhrec-parte-01.md#c4c4dcfd3ca4fe) — PT-BR pendente
+- 1 × [Adéwalé, Breaker of Chains](../../cartas/edhrec-parte-01.md#73757c1574cec7) — PT-BR pendente
+- 1 × [Basim Ibn Ishaq](../../cartas/edhrec-parte-01.md#869054482b7e23) — PT-BR pendente
+- 1 × [Breeches, Brazen Plunderer](../../cartas/edhrec-parte-01.md#fb1b6c460ac011) — PT-BR pendente
+- 1 × [Breeches, Eager Pillager](../../cartas/edhrec-parte-01.md#cd363f146106ca) — PT-BR pendente
+- 1 × [Captain Lannery Storm](../../cartas/edhrec-parte-01.md#9e0adecfd9e082) — PT-BR pendente
+- 1 × [Captain Storm, Cosmium Raider](../../cartas/edhrec-parte-01.md#ba0dd11a721e3d) — PT-BR pendente
+- 1 × [Coercive Recruiter](../../cartas/edhrec-parte-02.md#8afb8af778a98e) — PT-BR pendente
+- 1 × [Corsair Captain](../../cartas/edhrec-parte-02.md#d9bcb19f4891b7) — PT-BR pendente
+- 1 × [Cosima, God of the Voyage // The Omenkeel](../../cartas/edhrec-parte-02.md#c806d0559b0a1a) (EDHREC: Cosima, God of the Voyage) — PT-BR pendente
+- 1 × [Deadeye Quartermaster](../../cartas/edhrec-parte-02.md#17f3a5cbb0d245) — PT-BR pendente
+- 1 × [Don Andres, the Renegade](../../cartas/edhrec-parte-02.md#5d74f32d5dc0ad) — PT-BR pendente
+- 1 × [Fearless Swashbuckler](../../cartas/edhrec-parte-03.md#8d183a0c3200b1) — PT-BR pendente
+- 1 × [Forerunner of the Coalition](../../cartas/edhrec-parte-03.md#1fab8869138b6b) — PT-BR pendente
+- 1 × [Gemcutter Buccaneer](../../cartas/edhrec-parte-03.md#abd3c10dd2a5aa) — PT-BR pendente
+- 1 × [Hostage Taker](../../cartas/edhrec-parte-03.md#9b170c9936f439) — PT-BR pendente
+- 1 × [Kitesail Larcenist](../../cartas/edhrec-parte-04.md#88e23bc5cc8ec1) — PT-BR pendente
+- 1 × [Malcolm, Alluring Scoundrel](../../cartas/edhrec-parte-04.md#a9dc32995a416d) — PT-BR pendente
+- 1 × [Malcolm, Keen-Eyed Navigator](../../cartas/edhrec-parte-04.md#4ddcafe25a8a19) — PT-BR pendente
+- 1 × [Mary Read and Anne Bonny](../../cartas/edhrec-parte-04.md#88226751d1b083) — PT-BR pendente
+- 1 × [Port Razer](../../cartas/edhrec-parte-05.md#b40f6a128c3b22) — PT-BR pendente
+- 1 × [Ragavan, Nimble Pilferer](../../cartas/edhrec-parte-05.md#99d7edc5d4e768) — PT-BR pendente
+- 1 × [Ramirez DePietro, Pillager](../../cartas/edhrec-parte-05.md#67c3a8794d7ef5) — PT-BR pendente
+- 1 × [Siren Stormtamer](../../cartas/edhrec-parte-06.md#dba1c14786da92) — PT-BR pendente
+- 1 × [Black Market Connections](../../cartas/parte-01.md#811d3f27dda06a) — PT-BR pendente
+- 1 × [Coastal Piracy](../../cartas/edhrec-parte-02.md#493b6c631be0c7) — PT-BR pendente
+- 1 × [Cover of Darkness](../../cartas/edhrec-parte-02.md#cabe455edc5290) — PT-BR pendente
+- 1 × [Double Down](../../cartas/edhrec-parte-02.md#c02b010671a26e) — PT-BR pendente
+- 1 × [Revel in Riches](../../cartas/parte-07.md#c43b31647423c6) — PT-BR pendente
+- 1 × [An Offer You Can't Refuse](../../cartas/parte-01.md#dec87fe514b314) — PT-BR pendente
+- 1 × [Arcane Denial](../../cartas/parte-01.md#e65b04879a7761) — PT-BR pendente
+- 1 × [Chaos Warp](../../cartas/parte-02.md#2806231c46f3e3)
+- 1 × [Counterspell](../../cartas/parte-02.md#8cf3154ed50fbd)
+- 1 × [Cyclonic Rift](../../cartas/parte-02.md#c560fa3006abcf)
+- 1 × [Deadly Dispute](../../cartas/parte-02.md#5736a0d885fa0f) — PT-BR pendente
+- 1 × [Desynchronization](../../cartas/edhrec-parte-02.md#daf622a5782288) — PT-BR pendente
+- 1 × [Terminate](../../cartas/edhrec-parte-07.md#f913f09210e8cb) — PT-BR pendente
+- 1 × [Back in Town](../../cartas/edhrec-parte-01.md#4abfa54bce9362) — PT-BR pendente
+- 1 × [Blasphemous Act](../../cartas/parte-01.md#cb16016941adee)
+- 1 × [Blood Money](../../cartas/edhrec-parte-01.md#7551ce962903e7) — PT-BR pendente
+- 1 × [Feed the Swarm](../../cartas/parte-03.md#ce7aebea83226b) — PT-BR pendente
+- 1 × [March of the Drowned](../../cartas/edhrec-parte-04.md#c224eb0792ee1a) — PT-BR pendente

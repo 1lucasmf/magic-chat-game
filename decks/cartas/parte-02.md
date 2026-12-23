@@ -97,8 +97,8 @@ Tem gatilho a revisar; palavras-chave: vigilância. Descrição integral em port
 
 <a id="c111c2cdbb28a3"></a>
 ### [Captain America, Team Leader](https://scryfall.com/card/lmar/6/captain-america-team-leader?utm_source=api)
-{R}{W}{U} · Lendário Criatura — Human Soldier Hero · 3/3
-Quando outro Herói seu entra, ele ganha vigilância e ímpeto até o fim do turno; coloca um marcador +1/+1 no Herói e um no Capitão.
+{R}{W}{U} · Legendary Creature — Human Soldier Hero · 3/3
+Quando outro Herói seu entra, ele recebe vigilância e ímpeto até fim do turno; coloca um marcador +1/+1 no Herói e outro no Capitão.
 
 <a id="32db343aac405e"></a>
 ### [Captain Mar-Vell, Space-Born](https://scryfall.com/card/msh/12/captain-mar-vell-space-born?utm_source=api)
@@ -232,8 +232,8 @@ Descrição integral em português pendente; consulte o original.
 
 <a id="47ac728d664d9b"></a>
 ### [Cloud, Ex-SOLDIER](https://scryfall.com/card/fic/2/cloud-ex-soldier?utm_source=api)
-{2}{R}{G}{W} · Lendário Criatura — Human Soldier Mercenary · 4/4
-Tem ímpeto. Ao entrar, pode anexar até um equipamento seu ao próprio Cloud. Ao atacar, compra uma carta por atacante equipado que você controla; se o poder de Cloud for 7 ou mais, cria dois Tesouros.
+{2}{R}{G}{W} · Legendary Creature — Human Soldier Mercenary · 4/4
+Ímpeto. Ao entrar, pode anexar até um equipamento seu alvo nele. Ao atacar, compra uma carta por atacante equipado seu; se Cloud tem poder 7+, cria dois Tesouros.
 
 <a id="25b9ede5607bd8"></a>
 ### [Cloud, Midgar Mercenary](https://scryfall.com/card/fin/10/cloud-midgar-mercenary?utm_source=api)

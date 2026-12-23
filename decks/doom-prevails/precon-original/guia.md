@@ -1,0 +1,94 @@
+# Doom Prevails — precon-original
+
+Use descarte de terrenos para drenar adversários, desenvolver Vilões e selecionar cartas com connive.
+
+Fonte: [lista integral EDHREC](https://edhrec.com/precons/doom-prevails). 100 cartas. Guia inicial; fichas com descrição pendente precisam de consulta ao Oracle e explicação em português antes de uso.
+
+- 1 × [Doctor Doom, King of Latveria](../../cartas/edhrec-parte-02.md#9224e3d61fd178)
+- 1 × [Abomination, World Ravager](../../cartas/edhrec-parte-01.md#3a96d5ba359a19) — PT-BR pendente
+- 1 × [Containment Construct](../../cartas/edhrec-parte-02.md#bd06cdbf62d072) (EDHREC: Awesome Android) — PT-BR pendente
+- 1 × [Baron Strucker, HYDRA Overlord](../../cartas/edhrec-parte-01.md#8688e7b12ec58d) — PT-BR pendente
+- 1 × [Batroc the Leaper](../../cartas/edhrec-parte-01.md#346d294ebd6306) — PT-BR pendente
+- 1 × [Chameleon, Master of Disguise](../../cartas/edhrec-parte-01.md#708057c1b3cfd3) — PT-BR pendente
+- 1 × [Helmut Zemo, Mastermind](../../cartas/edhrec-parte-03.md#f2e30b4510f073) — PT-BR pendente
+- 1 × [Iron Monger, Sadistic Tycoon](../../cartas/edhrec-parte-04.md#754f627dbd4f5f) — PT-BR pendente
+- 1 × [Kang Prime](../../cartas/edhrec-parte-04.md#edd3d1ddd9a8d2) — PT-BR pendente
+- 1 × [Kang, Temporal Tyrant](../../cartas/edhrec-parte-04.md#17a4251c7d94d8) — PT-BR pendente
+- 1 × [Killmonger, Ruthless Usurper](../../cartas/edhrec-parte-04.md#ca49e928f3e274) — PT-BR pendente
+- 1 × [Klaw, Master of Sound](../../cartas/edhrec-parte-04.md#0aa739ea26ea75) — PT-BR pendente
+- 1 × [Titan of Littjara](../../cartas/edhrec-parte-07.md#28eb50d2124e68) (EDHREC: Lady Loki's Manifestation) — PT-BR pendente
+- 1 × [Lady Loki, Agent of Chaos](../../cartas/edhrec-parte-04.md#3b71a2a5bfe7ec) — PT-BR pendente
+- 1 × [Living Laser](../../cartas/edhrec-parte-04.md#edbfaddaca25d4) — PT-BR pendente
+- 1 × [Spark Double](../../cartas/edhrec-parte-06.md#6c6905709f6be7) (EDHREC: Loki's Double) — PT-BR pendente
+- 1 × [Loki, the Deceiver](../../cartas/edhrec-parte-04.md#1b0691e0d90e82) — PT-BR pendente
+- 1 × [Madame Hydra](../../cartas/edhrec-parte-04.md#15aab24459bd11) — PT-BR pendente
+- 1 × [Molecule Man](../../cartas/edhrec-parte-04.md#cda2ffb57c6103) — PT-BR pendente
+- 1 × [Moonstone, Harsh Mistress](../../cartas/edhrec-parte-05.md#031b705901dfa5) — PT-BR pendente
+- 1 × [Prowler, Clawed Thief](../../cartas/edhrec-parte-05.md#cc81ef2e917ed1) — PT-BR pendente
+- 1 × [Puppet Master, String Puller](../../cartas/edhrec-parte-05.md#4ec8b5c023a7b5) — PT-BR pendente
+- 1 × [Red Ghost, Intangible Genius](../../cartas/edhrec-parte-06.md#b34ec10e1cc14e) — PT-BR pendente
+- 1 × [Stilt-Man, Towering Terror](../../cartas/edhrec-parte-06.md#c352aecff39e83) — PT-BR pendente
+- 1 × [Superior Foes of Spider-Man](../../cartas/edhrec-parte-07.md#327e6a9ab389c7) — PT-BR pendente
+- 1 × [The Frightful Four](../../cartas/edhrec-parte-07.md#496d403a047882) — PT-BR pendente
+- 1 × [The Squadron Sinister](../../cartas/edhrec-parte-07.md#5ca407c5131919) — PT-BR pendente
+- 1 × [Titania, Proud Pummeler](../../cartas/edhrec-parte-07.md#3675abdb9ac7fc) — PT-BR pendente
+- 1 × [Tombstone, Career Criminal](../../cartas/edhrec-parte-07.md#62005530c57739) — PT-BR pendente
+- 1 × [Tri-Sentinel, Act of Vengeance](../../cartas/edhrec-parte-07.md#e809a730dd4816) — PT-BR pendente
+- 1 × [Typhoid Mary, Fractured](../../cartas/edhrec-parte-07.md#e7de6b081e73b0) — PT-BR pendente
+- 1 × [Ultron, Unlimited](../../cartas/edhrec-parte-08.md#df0d20dd2f28a3) — PT-BR pendente
+- 1 × [Bedevil](../../cartas/parte-01.md#ae356212b1c2d3) — PT-BR pendente
+- 1 × [Chaos Warp](../../cartas/parte-02.md#2806231c46f3e3)
+- 1 × [Lethal Scheme](../../cartas/edhrec-parte-04.md#a824f363b57459) — PT-BR pendente
+- 1 × [Terminate](../../cartas/edhrec-parte-07.md#f913f09210e8cb) — PT-BR pendente
+- 1 × [Withering Torment](../../cartas/edhrec-parte-08.md#bf203d059a6d5e) — PT-BR pendente
+- 1 × [Blasphemous Act](../../cartas/parte-01.md#cb16016941adee)
+- 1 × [Endless Ranks of HYDRA](../../cartas/edhrec-parte-03.md#cd3187a22e0b41) — PT-BR pendente
+- 1 × [Extract Power](../../cartas/edhrec-parte-03.md#541a231f74467d) — PT-BR pendente
+- 1 × [Kindred Dominance](../../cartas/edhrec-parte-04.md#94405b34863ba0) — PT-BR pendente
+- 1 × [Night's Whisper](../../cartas/parte-06.md#f49058c630b16b) — PT-BR pendente
+- 1 × [Syphon Mind](../../cartas/edhrec-parte-07.md#c29ec1b2eb6789) — PT-BR pendente
+- 1 × [Toxic Deluge](../../cartas/parte-08.md#7ea486ccfa41a8) — PT-BR pendente
+- 1 × [Vandalblast](../../cartas/parte-09.md#14fb04bcad4b5f)
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Currency Converter](../../cartas/edhrec-parte-02.md#424dc8eb6258f1) — PT-BR pendente
+- 1 × [Damocles Base, Sword of Kang](../../cartas/edhrec-parte-02.md#8aebd847b69e74) — PT-BR pendente
+- 1 × [Doom's Time Platform](../../cartas/edhrec-parte-02.md#859d9f36addbf2) — PT-BR pendente
+- 1 × [Loki's Scepter](../../cartas/edhrec-parte-04.md#ff0861e1a2c0d3) — PT-BR pendente
+- 1 × [Patchwork Banner](../../cartas/edhrec-parte-05.md#f3b2a8922d7b78) — PT-BR pendente
+- 1 × [Progenitor's Icon](../../cartas/edhrec-parte-05.md#af8237c8898c9f) — PT-BR pendente
+- 1 × [Skullclamp](../../cartas/parte-07.md#6f37e8c24bae83)
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Swiftfoot Boots](../../cartas/parte-08.md#09c37b804fa55b)
+- 1 × [Talisman of Dominance](../../cartas/edhrec-parte-07.md#61e4f5a1495245) — PT-BR pendente
+- 1 × [Talisman of Indulgence](../../cartas/parte-08.md#eec07922b4497a) — PT-BR pendente
+- 1 × [Age of Ultron](../../cartas/edhrec-parte-01.md#4e942cc97f53e4) — PT-BR pendente
+- 1 × [Archnemesis](../../cartas/edhrec-parte-01.md#365c6e53636713) — PT-BR pendente
+- 1 × [Black Market Connections](../../cartas/parte-01.md#811d3f27dda06a) — PT-BR pendente
+- 1 × [Glorious Purpose](../../cartas/edhrec-parte-03.md#91c12c6d371b15) — PT-BR pendente
+- 1 × [Kang Dynasty](../../cartas/edhrec-parte-04.md#2483a98db665ec) — PT-BR pendente
+- 1 × [Propaganda](../../cartas/edhrec-parte-05.md#134cdbf9805804) — PT-BR pendente
+- 1 × [Canyon Slough](../../cartas/edhrec-parte-01.md#667e4566e4a00d) — PT-BR pendente
+- 1 × [Choked Estuary](../../cartas/edhrec-parte-02.md#73f4d69f3a55dd) — PT-BR pendente
+- 1 × [Coastal Peak](../../cartas/parte-02.md#360f2d0301a625) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Crumbling Necropolis](../../cartas/edhrec-parte-02.md#35eaff76195867) — PT-BR pendente
+- 1 × [Dragonskull Summit](../../cartas/parte-03.md#a0569e101edc2f) — PT-BR pendente
+- 1 × [Drowned Catacomb](../../cartas/edhrec-parte-02.md#86ef052fef89a4) — PT-BR pendente
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 1 × [Fetid Pools](../../cartas/edhrec-parte-03.md#2e26334ca49d95) — PT-BR pendente
+- 1 × [Foreboding Ruins](../../cartas/parte-03.md#fe20ddea860f73) — PT-BR pendente
+- 1 × [Frostboil Snarl](../../cartas/parte-04.md#2b586106720149) — PT-BR pendente
+- 4 × [Island](../../cartas/parte-05.md#730f5017a47fd1)
+- 1 × [Luxury Suite](../../cartas/parte-05.md#b39fecd02c0510) — PT-BR pendente
+- 5 × [Mountain](../../cartas/parte-06.md#156193387bc71c)
+- 1 × [Path of Ancestry](../../cartas/parte-06.md#3fdf7423976593) — PT-BR pendente
+- 1 × [Scavenger Grounds](../../cartas/parte-07.md#c44bf6c31cc1fc) — PT-BR pendente
+- 1 × [Scorched Geyser](../../cartas/parte-07.md#b51eaac94f8564) — PT-BR pendente
+- 1 × [Secluded Courtyard](../../cartas/parte-07.md#3fb4935586fa35) — PT-BR pendente
+- 1 × [Smoldering Marsh](../../cartas/parte-07.md#76e7913ef9dd12) — PT-BR pendente
+- 1 × [Sulfur Falls](../../cartas/parte-08.md#afbe41651f53ef) — PT-BR pendente
+- 1 × [Sunken Hollow](../../cartas/edhrec-parte-07.md#f8cad3b8c4c6f0) — PT-BR pendente
+- 6 × [Swamp](../../cartas/parte-08.md#0410aab66e3f48)
+- 1 × [Terramorphic Expanse](../../cartas/parte-08.md#388053997c1c0f) — PT-BR pendente
+- 1 × [Unclaimed Territory](../../cartas/parte-09.md#210492794a67df) — PT-BR pendente
+- 1 × [Villainous Hideout](../../cartas/edhrec-parte-08.md#922db78a0e5bd4) — PT-BR pendente

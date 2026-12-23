@@ -1,0 +1,79 @@
+# Token Triumph — precon-original
+
+Vire Emmara para gerar Soldados com vínculo com a vida e amplie o exército.
+
+Fonte: [lista integral EDHREC](https://edhrec.com/precons/token-triumph). 100 cartas. Guia inicial; fichas com descrição pendente precisam de consulta ao Oracle e explicação em português antes de uso.
+
+- 1 × [Emmara, Soul of the Accord](../../cartas/edhrec-parte-03.md#1ee42cb91d5273)
+- 1 × [Avacyn's Pilgrim](../../cartas/parte-01.md#fe94544e094094)
+- 1 × [Champion of Lambholt](../../cartas/parte-02.md#7809f1d46c2c81) — PT-BR pendente
+- 1 × [Citanul Hierophants](../../cartas/edhrec-parte-02.md#63a4cda87d6ec0) — PT-BR pendente
+- 1 × [Dauntless Escort](../../cartas/edhrec-parte-02.md#d72ce483fecb67) — PT-BR pendente
+- 1 × [Eternal Witness](../../cartas/parte-03.md#91520e91c76d4a) — PT-BR pendente
+- 1 × [Farhaven Elf](../../cartas/parte-03.md#8df4d416700abf) — PT-BR pendente
+- 1 × [Great Oak Guardian](../../cartas/parte-04.md#385ea7353cdb1d) — PT-BR pendente
+- 1 × [Hornet Nest](../../cartas/edhrec-parte-03.md#3fa29edb2a4cd5) — PT-BR pendente
+- 1 × [Hornet Queen](../../cartas/parte-04.md#de3f97d5d9358a)
+- 1 × [Jade Mage](../../cartas/edhrec-parte-04.md#9e1650ad4c96a2) — PT-BR pendente
+- 1 × [Jaspera Sentinel](../../cartas/edhrec-parte-04.md#ddf0481d6589ad) — PT-BR pendente
+- 1 × [Leafkin Druid](../../cartas/edhrec-parte-04.md#090caf52c292ab) — PT-BR pendente
+- 1 × [Loyal Guardian](../../cartas/edhrec-parte-04.md#26ad75250a1142) — PT-BR pendente
+- 1 × [Maja, Bretagard Protector](../../cartas/edhrec-parte-04.md#ac4cf4a2aa1824) — PT-BR pendente
+- 1 × [Mentor of the Meek](../../cartas/edhrec-parte-04.md#b2081f39b18916) — PT-BR pendente
+- 1 × [Nullmage Shepherd](../../cartas/edhrec-parte-05.md#9c7c0bd18906d0) — PT-BR pendente
+- 1 × [Reclamation Sage](../../cartas/parte-06.md#7dc4c23e727d9d)
+- 1 × [Rishkar, Peema Renegade](../../cartas/parte-07.md#859fe6c8222d05) — PT-BR pendente
+- 1 × [Scavenging Ooze](../../cartas/parte-07.md#27e4248ccc3eed) — PT-BR pendente
+- 1 × [Selesnya Evangel](../../cartas/edhrec-parte-06.md#47b494871814a0) — PT-BR pendente
+- 1 × [Selesnya Guildmage](../../cartas/edhrec-parte-06.md#7db8274f59727c) — PT-BR pendente
+- 1 × [Sporemound](../../cartas/edhrec-parte-06.md#73e09bd5879b4b) — PT-BR pendente
+- 1 × [Thunderfoot Baloth](../../cartas/edhrec-parte-07.md#f452e96d8e9179) — PT-BR pendente
+- 1 × [Trostani Discordant](../../cartas/edhrec-parte-07.md#c550b0f658f14c) — PT-BR pendente
+- 1 × [Verdant Force](../../cartas/edhrec-parte-08.md#8ea58c4cd54f5e) — PT-BR pendente
+- 1 × [Voice of Many](../../cartas/edhrec-parte-08.md#f6c3371ae70a2f) — PT-BR pendente
+- 1 × [Aura Mutation](../../cartas/edhrec-parte-01.md#c0db5c81d968c5) — PT-BR pendente
+- 1 × [Devouring Light](../../cartas/edhrec-parte-02.md#d207b515316ddc) — PT-BR pendente
+- 1 × [March of the Multitudes](../../cartas/edhrec-parte-04.md#bd7337ca9a0116) — PT-BR pendente
+- 1 × [Path to Exile](../../cartas/parte-06.md#65ca43b75cb533)
+- 1 × [Rootborn Defenses](../../cartas/edhrec-parte-06.md#677fdbcfcb8642) — PT-BR pendente
+- 1 × [Scatter the Seeds](../../cartas/edhrec-parte-06.md#60b43cdbcdd00b) — PT-BR pendente
+- 1 × [Sylvan Reclamation](../../cartas/edhrec-parte-07.md#8b55251e73eb1d) — PT-BR pendente
+- 1 × [White Sun's Zenith](../../cartas/edhrec-parte-08.md#b0da769d9e3e98) — PT-BR pendente
+- 1 × [Camaraderie](../../cartas/edhrec-parte-01.md#2ed7daffe52af7) — PT-BR pendente
+- 1 × [Citywide Bust](../../cartas/edhrec-parte-02.md#61fadd64414cf2) — PT-BR pendente
+- 1 × [Collective Unconscious](../../cartas/edhrec-parte-02.md#a0ea6e458ec988) — PT-BR pendente
+- 1 × [Harmonize](../../cartas/parte-04.md#5d815169fcad49) — PT-BR pendente
+- 1 × [Harvest Season](../../cartas/edhrec-parte-03.md#8e35764978432f) — PT-BR pendente
+- 1 × [Hour of Reckoning](../../cartas/edhrec-parte-03.md#34296b9e53f5ec) — PT-BR pendente
+- 1 × [Nissa's Expedition](../../cartas/edhrec-parte-05.md#297285c3a541a8) — PT-BR pendente
+- 1 × [Overrun](../../cartas/edhrec-parte-05.md#e5e16e6e2e66ee) — PT-BR pendente
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Commander's Sphere](../../cartas/parte-02.md#b6d1b7775e8491) — PT-BR pendente
+- 1 × [Idol of Oblivion](../../cartas/parte-04.md#5a83ca5b220a04)
+- 1 × [Slate of Ancestry](../../cartas/edhrec-parte-06.md#17c8580f20ad8f) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Talisman of Unity](../../cartas/parte-08.md#ef204cdef43572) — PT-BR pendente
+- 1 × [Collective Blessing](../../cartas/edhrec-parte-02.md#3537185606a676) — PT-BR pendente
+- 1 × [Commander's Insignia](../../cartas/edhrec-parte-02.md#c027ad21560985) — PT-BR pendente
+- 1 × [Conclave Tribunal](../../cartas/edhrec-parte-02.md#fc477835e23b7f) — PT-BR pendente
+- 1 × [Curse of Bounty](../../cartas/edhrec-parte-02.md#088a9afc1250c6) — PT-BR pendente
+- 1 × [Dawn of Hope](../../cartas/edhrec-parte-02.md#8dddc92661fc76) — PT-BR pendente
+- 1 × [Dictate of Heliod](../../cartas/edhrec-parte-02.md#c66f68bed43ece) — PT-BR pendente
+- 1 × [Felidar Retreat](../../cartas/parte-03.md#61b01de47672e8) — PT-BR pendente
+- 1 × [Karametra's Favor](../../cartas/edhrec-parte-04.md#7d7747e48ca07c) — PT-BR pendente
+- 1 × [Overwhelming Instinct](../../cartas/edhrec-parte-05.md#0d81d1932ae91c) — PT-BR pendente
+- 1 × [Presence of Gond](../../cartas/edhrec-parte-05.md#bba5aa6c49c8fa) — PT-BR pendente
+- 1 × [Valor in Akros](../../cartas/edhrec-parte-08.md#84615484a020f9) — PT-BR pendente
+- 1 × [Ajani, Caller of the Pride](../../cartas/edhrec-parte-01.md#6e388357a5555d) — PT-BR pendente
+- 1 × [Blossoming Sands](../../cartas/edhrec-parte-01.md#3394d1b58296d4) — PT-BR pendente
+- 1 × [Canopy Vista](../../cartas/parte-02.md#d9ffe68c1131ed) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Elfhame Palace](../../cartas/edhrec-parte-02.md#3bc288d53de8ce) — PT-BR pendente
+- 15 × [Forest](../../cartas/parte-03.md#eed88b3afe90b7)
+- 1 × [Fortified Village](../../cartas/parte-03.md#f4e4a2ce0eb40f) — PT-BR pendente
+- 1 × [Graypelt Refuge](../../cartas/edhrec-parte-03.md#1541e73dca43a1) — PT-BR pendente
+- 1 × [Holdout Settlement](../../cartas/edhrec-parte-03.md#881dcd3f40a21c) — PT-BR pendente
+- 14 × [Plains](../../cartas/parte-06.md#2f14fd616ff990)
+- 1 × [Temple of Plenty](../../cartas/edhrec-parte-07.md#5cfdbfb3923375) — PT-BR pendente
+- 1 × [Tranquil Expanse](../../cartas/edhrec-parte-07.md#488fd0b4b4ce3a) — PT-BR pendente
+- 1 × [Vitu-Ghazi, the City-Tree](../../cartas/edhrec-parte-08.md#79343f9fc09375) — PT-BR pendente

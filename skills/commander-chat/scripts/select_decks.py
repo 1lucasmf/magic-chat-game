@@ -10,7 +10,10 @@ def filt(entries, *, bracket=None, origin=None, style=None, tags=(), colors=(), 
     for e in entries:
         b=e.get("bracket_assessment",{})
         # Eligibility requires validated list, reviewed bracket and one explicitly preferred version.
-        if e.get("status")!="verified" or not e.get("active") or b.get("status")!="confirmed":continue
+        if e.get("status")!="verified" or b.get("status")!="confirmed":continue
+        # An explicit origin/Bracket filter may select a curated non-default version.
+        curated=e.get("source_filters",{}).get("matchmaking_preferred") is True
+        if not e.get("active") and not (curated and (origin is not None or bracket is not None)):continue
         if e["id"] in ex or (rules_version and b.get("rule_snapshot")!=rules_version):continue
         if bracket is not None and b.get("estimated_bracket")!=bracket:continue
         if origin and e.get("origin_type")!=origin:continue
@@ -20,9 +23,20 @@ def filt(entries, *, bracket=None, origin=None, style=None, tags=(), colors=(), 
         if theme and theme.casefold() not in [t.casefold() for t in e.get("themes",[])]:continue
         if commander and commander.casefold() not in [c.casefold() for c in e.get("commanders",[])]:continue
         out.append(e)
-    ids=[e["id"] for e in out]
-    if len(ids)!=len(set(ids)):
-        return {"status":"catalog_error","reason":"Mais de uma versão ativa para mesmo deck","eligible":len(out),"selected":[]}
+    # Group by family before the random draw; multiple versions never add weight.
+    groups={}
+    for e in out:groups.setdefault(e["id"],[]).append(e)
+    unique=[]
+    for family, versions in groups.items():
+        active=[e for e in versions if e.get("active")]
+        if len(active)>1:
+            return {"status":"catalog_error","reason":"Mais de uma versão ativa para mesmo deck","eligible":len(groups),"selected":[]}
+        if active:unique.append(active[0])
+        elif len(versions)==1:unique.append(versions[0])
+        else:
+            # Multiple curated variants: uniformly select one version *inside* family, not as independent decks.
+            unique.append(secrets.SystemRandom().choice(versions) if random_choice else sorted(versions,key=lambda e:e["version"])[0])
+    out=unique
     if len(out)<count:return {"status":"insufficient","eligible":len(out),"requested":count,"selected":[]}
     selected=secrets.SystemRandom().sample(out,count) if random_choice else out
     return {"status":"ok","eligible":len(out),"requested":count,"selected":selected}

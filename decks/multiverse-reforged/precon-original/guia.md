@@ -1,0 +1,99 @@
+# Multiverse Reforged — precon-original
+
+Use Jace para selecionar cartas, proteger planeswalkers e trocar suas criaturas/planeswalkers por novas ameaças do grimório.
+
+Fonte: [lista integral EDHREC](https://edhrec.com/precons/multiverse-reforged). 100 cartas. Guia inicial; fichas com descrição pendente precisam de consulta ao Oracle e explicação em português antes de uso.
+
+- 1 × [Jace, Multiverse Architect](../../cartas/edhrec-parte-04.md#b6a812a6167ef9)
+- 1 × [Akroma, Angel of Fury](../../cartas/edhrec-parte-01.md#a67eff6b0da90c) — PT-BR pendente
+- 1 × [Archfiend of Despair](../../cartas/edhrec-parte-01.md#62434074304536) — PT-BR pendente
+- 1 × [Archon of Cruelty](../../cartas/edhrec-parte-01.md#251fec65d0cf7d) — PT-BR pendente
+- 1 × [Avacyn, Angel of Horror](../../cartas/edhrec-parte-01.md#de73c010cd6c45) — PT-BR pendente
+- 1 × [Dack Fayden, Helping Hand](../../cartas/edhrec-parte-02.md#cf65a2d4e43e39) — PT-BR pendente
+- 1 × [Darksteel Angel](../../cartas/edhrec-parte-02.md#f3ad840f16a10a) — PT-BR pendente
+- 1 × [Ginger, Queen of Sweets](../../cartas/edhrec-parte-03.md#eb6aef4bb0ac2d) — PT-BR pendente
+- 1 × [Jhoira, Weatherlight Corsair](../../cartas/edhrec-parte-04.md#a11f4ae46649ba) — PT-BR pendente
+- 1 × [Memnarch, the Warden](../../cartas/edhrec-parte-04.md#467003d7db08aa) — PT-BR pendente
+- 1 × [Nissa, Leyline Tamer](../../cartas/edhrec-parte-05.md#09ad3c320f5ff5) — PT-BR pendente
+- 1 × [Niv-Mizzet, Ghost Counsel](../../cartas/edhrec-parte-05.md#d939fd2320af40) — PT-BR pendente
+- 1 × [Ob Nixilis, the Ascended](../../cartas/edhrec-parte-05.md#a568d6990ce9c2) — PT-BR pendente
+- 1 × [Omnath, Locus of the Void](../../cartas/edhrec-parte-05.md#545e67e99591fd) — PT-BR pendente
+- 1 × [Overlord of the Mistmoors](../../cartas/edhrec-parte-05.md#df5e78281624b0) — PT-BR pendente
+- 1 × [Serra's Emissary](../../cartas/edhrec-parte-06.md#e81d6d9e8f4c4c) — PT-BR pendente
+- 1 × [Tamiyo, Upriser Crowned](../../cartas/edhrec-parte-07.md#df36555995a308) — PT-BR pendente
+- 1 × [The Ur-Sphinx](../../cartas/edhrec-parte-07.md#a05afcbb746577) — PT-BR pendente
+- 1 × [Venser, Fervent Forger](../../cartas/edhrec-parte-08.md#f74c5c40351861) — PT-BR pendente
+- 1 × [Brainstorm](../../cartas/edhrec-parte-01.md#914af5cb1d8bc7) — PT-BR pendente
+- 1 × [Brainsurge](../../cartas/edhrec-parte-01.md#8c3ab762cb028d) — PT-BR pendente
+- 1 × [Despark](../../cartas/edhrec-parte-02.md#eb3bef4ada5fc1) — PT-BR pendente
+- 1 × [Fact or Fiction](../../cartas/edhrec-parte-03.md#c4f9088fb160f6) — PT-BR pendente
+- 1 × [Fatehold Charm](../../cartas/edhrec-parte-03.md#ac1dfb3225d36c) — PT-BR pendente
+- 1 × [Flawless Maneuver](../../cartas/parte-03.md#d6d7af327c34c1)
+- 1 × [Grand Crescendo](../../cartas/edhrec-parte-03.md#732227cf20a3ff) — PT-BR pendente
+- 1 × [Occult Epiphany](../../cartas/edhrec-parte-05.md#281c151ae9c02d) — PT-BR pendente
+- 1 × [Path to Exile](../../cartas/parte-06.md#65ca43b75cb533)
+- 1 × [Secure the Wastes](../../cartas/edhrec-parte-06.md#d7995514342df5) — PT-BR pendente
+- 1 × [Stroke of Midnight](../../cartas/edhrec-parte-07.md#7d7293e601c5e9) — PT-BR pendente
+- 1 × [Swords to Plowshares](../../cartas/parte-08.md#d31e09c5f0b75a)
+- 1 × [Synthetic Destiny](../../cartas/edhrec-parte-07.md#65a03bf6731932) — PT-BR pendente
+- 1 × [Teferi's Reproach](../../cartas/edhrec-parte-07.md#2a3a110ad27822) — PT-BR pendente
+- 1 × [Lingering Souls](../../cartas/edhrec-parte-04.md#b81bf24e3b26ed) — PT-BR pendente
+- 1 × [Martial Coup](../../cartas/edhrec-parte-04.md#fe0542c2935bcb) — PT-BR pendente
+- 1 × [Mass Polymorph](../../cartas/edhrec-parte-04.md#2f28904badc1a2) — PT-BR pendente
+- 1 × [Sunfall](../../cartas/edhrec-parte-07.md#be0abceb3ba827) — PT-BR pendente
+- 1 × [White Sun's Twilight](../../cartas/edhrec-parte-08.md#d50061d7a5e7e3) — PT-BR pendente
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Azorius Signet](../../cartas/edhrec-parte-01.md#4ce3f6153e3b52) — PT-BR pendente
+- 1 × [Chromatic Lantern](../../cartas/parte-02.md#aab7131272c3d8) — PT-BR pendente
+- 1 × [Currency Converter](../../cartas/edhrec-parte-02.md#424dc8eb6258f1) — PT-BR pendente
+- 1 × [Cursed Mirror](../../cartas/edhrec-parte-02.md#ff5273de1ebffa) — PT-BR pendente
+- 1 × [Dimir Signet](../../cartas/edhrec-parte-02.md#92d77a46883d2c) — PT-BR pendente
+- 1 × [Fellwar Stone](../../cartas/parte-03.md#908e97702a9a61) — PT-BR pendente
+- 1 × [Izzet Signet](../../cartas/edhrec-parte-04.md#f2405b3e60de9f) — PT-BR pendente
+- 1 × [Proteus Staff](../../cartas/edhrec-parte-05.md#c9075b230620fe) — PT-BR pendente
+- 1 × [Rakdos Signet](../../cartas/parte-06.md#cca9760bbbd03a) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Staff of the Storyteller](../../cartas/edhrec-parte-06.md#ea4e2a2c2cec61) — PT-BR pendente
+- 1 × [Talisman of Creativity](../../cartas/parte-08.md#f4cfcbba554ec2) — PT-BR pendente
+- 1 × [Talisman of Dominance](../../cartas/edhrec-parte-07.md#61e4f5a1495245) — PT-BR pendente
+- 1 × [Talisman of Indulgence](../../cartas/parte-08.md#eec07922b4497a) — PT-BR pendente
+- 1 × [Talisman of Progress](../../cartas/parte-08.md#8a25d03a46e2e7) — PT-BR pendente
+- 1 × [Dreadhorde Invasion](../../cartas/edhrec-parte-02.md#79ca0c1affe17e) — PT-BR pendente
+- 1 × [Plan for All Outcomes](../../cartas/edhrec-parte-05.md#399554c510402d) — PT-BR pendente
+- 1 × [Shark Typhoon](../../cartas/edhrec-parte-06.md#59d69490d493db) — PT-BR pendente
+- 1 × [Skrelv's Hive](../../cartas/edhrec-parte-06.md#cc80b6dcbd13ae) — PT-BR pendente
+- 1 × [Whirlwind of Thought](../../cartas/edhrec-parte-08.md#5c7829bc1b648c) — PT-BR pendente
+- 1 × [Windcrag Siege](../../cartas/edhrec-parte-08.md#715933f9c2e77d) — PT-BR pendente
+- 1 × [Elspeth, Sun's Champion](../../cartas/edhrec-parte-02.md#18c15fe34ad2d4) — PT-BR pendente
+- 1 × [Battlefield Forge](../../cartas/parte-01.md#dc891ad7260f15) — PT-BR pendente
+- 1 × [Caves of Koilos](../../cartas/edhrec-parte-01.md#2115bb6067ebe5) — PT-BR pendente
+- 1 × [Clifftop Retreat](../../cartas/parte-02.md#885a21157733b9) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Contaminated Landscape](../../cartas/edhrec-parte-02.md#aaca37e57bcc78) — PT-BR pendente
+- 1 × [Drowned Catacomb](../../cartas/edhrec-parte-02.md#86ef052fef89a4) — PT-BR pendente
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 1 × [Fabled Passage](../../cartas/parte-03.md#55aaa0a80e18ad) — PT-BR pendente
+- 1 × [Fetid Heath](../../cartas/parte-03.md#87610c7cd85037) — PT-BR pendente
+- 1 × [Glacial Fortress](../../cartas/parte-04.md#749ba952afeef3) — PT-BR pendente
+- 3 × [Island](../../cartas/parte-05.md#730f5017a47fd1)
+- 1 × [Isolated Chapel](../../cartas/parte-05.md#98b6435bfe39d6) — PT-BR pendente
+- 1 × [Kher Keep](../../cartas/edhrec-parte-04.md#55675dd85af0a3) — PT-BR pendente
+- 2 × [Mountain](../../cartas/parte-06.md#156193387bc71c)
+- 1 × [Mystic Gate](../../cartas/edhrec-parte-05.md#4beccda90e4e41) — PT-BR pendente
+- 1 × [Path of Ancestry](../../cartas/parte-06.md#3fdf7423976593) — PT-BR pendente
+- 1 × [Perilous Landscape](../../cartas/edhrec-parte-05.md#730ced8f99daf1) — PT-BR pendente
+- 4 × [Plains](../../cartas/parte-06.md#2f14fd616ff990)
+- 1 × [Prairie Stream](../../cartas/parte-06.md#d2229eb0cb1c53) — PT-BR pendente
+- 1 × [Radiant Summit](../../cartas/parte-06.md#836e4b753bfe29) — PT-BR pendente
+- 1 × [Reflecting Pool](../../cartas/parte-06.md#df17b77efd4755) — PT-BR pendente
+- 1 × [Restless Anchorage](../../cartas/edhrec-parte-06.md#01518749d050af) — PT-BR pendente
+- 1 × [Restless Spire](../../cartas/edhrec-parte-06.md#201c98c53dd540) — PT-BR pendente
+- 1 × [Shivan Reef](../../cartas/parte-07.md#170b1c90274ef4) — PT-BR pendente
+- 1 × [Sulfur Falls](../../cartas/parte-08.md#afbe41651f53ef) — PT-BR pendente
+- 1 × [Sulfurous Springs](../../cartas/parte-08.md#c8d81e1625dd91) — PT-BR pendente
+- 1 × [Sunken Ruins](../../cartas/edhrec-parte-07.md#0c4e8f8de289a6) — PT-BR pendente
+- 2 × [Swamp](../../cartas/parte-08.md#0410aab66e3f48)
+- 1 × [Turbulent Crater](../../cartas/edhrec-parte-07.md#2483a99d071364) — PT-BR pendente
+- 1 × [Turbulent Shore](../../cartas/edhrec-parte-07.md#35e638ea366660) — PT-BR pendente
+- 1 × [Turbulent Wetlands](../../cartas/edhrec-parte-07.md#a26c86b3528978) — PT-BR pendente
+- 1 × [Underground River](../../cartas/edhrec-parte-08.md#15554ee4709f5c) — PT-BR pendente

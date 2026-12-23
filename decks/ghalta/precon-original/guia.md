@@ -1,0 +1,75 @@
+# Ghalta — Tramplesaurus Rex — precon-original
+
+Acelere mana e criaturas de poder alto para conjurar Ghalta com desconto e atacar com atropelar.
+
+Fonte: [lista integral EDHREC](https://edhrec.com/precons/tramplesaurus-rex). 100 cartas. Guia inicial; fichas com descrição pendente precisam de consulta ao Oracle e explicação em português antes de uso.
+
+- 1 × [Ghalta, Primal Hunger](../../cartas/parte-04.md#dadd43767377a9)
+- 1 × [Arasta of the Endless Web](../../cartas/edhrec-parte-01.md#2791f257d02ef3) — PT-BR pendente
+- 1 × [Beast Whisperer](../../cartas/parte-01.md#75f2c088bf7599) — PT-BR pendente
+- 1 × [Birds of Paradise](../../cartas/parte-01.md#def916d3d653a2)
+- 1 × [Carnage Tyrant](../../cartas/edhrec-parte-01.md#8ef8138a73e173) — PT-BR pendente
+- 1 × [Challenger Troll](../../cartas/edhrec-parte-01.md#b07a34947aaba9) — PT-BR pendente
+- 1 × [Clifftop Lookout](../../cartas/edhrec-parte-02.md#395d1ffd561bf8) — PT-BR pendente
+- 1 × [Curious Altisaur](../../cartas/edhrec-parte-02.md#fb80c83c685bce) — PT-BR pendente
+- 1 × [Dungrove Elder](../../cartas/edhrec-parte-02.md#ee64299093f773) — PT-BR pendente
+- 1 × [Elder Gargaroth](../../cartas/parte-03.md#622d469742d8f7)
+- 1 × [Elvish Mystic](../../cartas/parte-03.md#f403e088703dec)
+- 1 × [Fyndhorn Elves](../../cartas/parte-04.md#38295b1fca589a) — PT-BR pendente
+- 1 × [Garruk's Packleader](../../cartas/edhrec-parte-03.md#483b8095d82fc1) — PT-BR pendente
+- 1 × [Gigantosaurus](../../cartas/edhrec-parte-03.md#6c59e928b7fc30) — PT-BR pendente
+- 1 × [Goreclaw, Terror of Qal Sisma](../../cartas/parte-04.md#6dc68e265e196b) — PT-BR pendente
+- 1 × [Hulking Raptor](../../cartas/edhrec-parte-03.md#660d018a12a557) — PT-BR pendente
+- 1 × [Ilysian Caryatid](../../cartas/edhrec-parte-03.md#8f49045a2d87a7) — PT-BR pendente
+- 1 × [Llanowar Elves](../../cartas/parte-05.md#d82a41f206ded7)
+- 1 × [Llanowar Tribe](../../cartas/parte-05.md#029400609bf422) — PT-BR pendente
+- 1 × [Loot, Exuberant Explorer](../../cartas/edhrec-parte-04.md#68378a0a265040) — PT-BR pendente
+- 1 × [Managorger Hydra](../../cartas/parte-05.md#452e00ff9762d2) — PT-BR pendente
+- 1 × [Paradise Druid](../../cartas/parte-06.md#16373a2ac998a0) — PT-BR pendente
+- 1 × [Pugnacious Hammerskull](../../cartas/parte-06.md#8a29bc6a859063) — PT-BR pendente
+- 1 × [Regal Imperiosaur](../../cartas/parte-06.md#459e5546bc644b) — PT-BR pendente
+- 1 × [Rhonas the Indomitable](../../cartas/parte-07.md#528ced6aa9012b) — PT-BR pendente
+- 1 × [Ripjaw Raptor](../../cartas/parte-07.md#bffc5b659b458a) — PT-BR pendente
+- 1 × [Rishkar, Peema Renegade](../../cartas/parte-07.md#859fe6c8222d05) — PT-BR pendente
+- 1 × [Scavenging Ooze](../../cartas/parte-07.md#27e4248ccc3eed) — PT-BR pendente
+- 1 × [Scrapshooter](../../cartas/edhrec-parte-06.md#f7eb0582a4421c) — PT-BR pendente
+- 1 × [Steel Leaf Champion](../../cartas/parte-07.md#5621da8ba8b077) — PT-BR pendente
+- 1 × [Surrak and Goreclaw](../../cartas/parte-08.md#6513c057c9fb4b) — PT-BR pendente
+- 1 × [Surrak, the Hunt Caller](../../cartas/parte-08.md#ab071ddc642f68) — PT-BR pendente
+- 1 × [Terrian, World Tyrant](../../cartas/edhrec-parte-07.md#32cb8006fb1b8b) — PT-BR pendente
+- 1 × [Thrashing Brontodon](../../cartas/parte-08.md#62e7f466e4ea0d) — PT-BR pendente
+- 1 × [Verdant Sun's Avatar](../../cartas/edhrec-parte-08.md#d306158357681b) — PT-BR pendente
+- 1 × [Whiptongue Hydra](../../cartas/edhrec-parte-08.md#afec8fd4e68e03) — PT-BR pendente
+- 1 × [Whisperer of the Wilds](../../cartas/edhrec-parte-08.md#87864b6424f527) — PT-BR pendente
+- 1 × [Yeva, Nature's Herald](../../cartas/edhrec-parte-08.md#fd09ca33b21926) — PT-BR pendente
+- 1 × [Arachnogenesis](../../cartas/edhrec-parte-01.md#b1718917987357) — PT-BR pendente
+- 1 × [Beast Within](../../cartas/parte-01.md#44681e1384584e)
+- 1 × [Bite Down](../../cartas/parte-01.md#52cca2ece443cf) — PT-BR pendente
+- 1 × [Collective Resistance](../../cartas/edhrec-parte-02.md#648d5383398dd7) — PT-BR pendente
+- 1 × [Ram Through](../../cartas/parte-06.md#0b63c7fac628c6) — PT-BR pendente
+- 1 × [Tamiyo's Safekeeping](../../cartas/parte-08.md#1747431874c1a5) — PT-BR pendente
+- 1 × [Ezuri's Predation](../../cartas/edhrec-parte-03.md#8ed4831f921ca1) — PT-BR pendente
+- 1 × [Harmonize](../../cartas/parte-04.md#5d815169fcad49) — PT-BR pendente
+- 1 × [Monstrous Onslaught](../../cartas/edhrec-parte-05.md#7e33c638174357) — PT-BR pendente
+- 1 × [Overwhelming Stampede](../../cartas/parte-06.md#5c1872e7d06f48)
+- 1 × [Rishkar's Expertise](../../cartas/parte-07.md#c812804d6531fb) — PT-BR pendente
+- 1 × [Shamanic Revelation](../../cartas/edhrec-parte-06.md#af5d089c207bee) — PT-BR pendente
+- 1 × [Commander's Sphere](../../cartas/parte-02.md#b6d1b7775e8491) — PT-BR pendente
+- 1 × [Rhonas's Monument](../../cartas/edhrec-parte-06.md#a30dd9c532c24a) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Swiftfoot Boots](../../cartas/parte-08.md#09c37b804fa55b)
+- 1 × [Tangleweave Armor](../../cartas/parte-08.md#4c62a00dbd91dc) — PT-BR pendente
+- 1 × [Colossal Majesty](../../cartas/edhrec-parte-02.md#9fd51e6288a241) — PT-BR pendente
+- 1 × [Elemental Bond](../../cartas/parte-03.md#28313b87ce26f6)
+- 1 × [Garruk's Uprising](../../cartas/parte-04.md#a4322b5ca73016)
+- 1 × [Kenrith's Transformation](../../cartas/edhrec-parte-04.md#dfb91184e10f11) — PT-BR pendente
+- 1 × [Thickest in the Thicket](../../cartas/edhrec-parte-07.md#c025bc9d10be3b) — PT-BR pendente
+- 1 × [Unnatural Growth](../../cartas/parte-09.md#7fd90206bcfd03) — PT-BR pendente
+- 1 × [Bonders' Enclave](../../cartas/parte-01.md#cc20a045205c2b) — PT-BR pendente
+- 32 × [Forest](../../cartas/parte-03.md#eed88b3afe90b7)
+- 1 × [Mosswort Bridge](../../cartas/parte-06.md#2452a0cce10753) — PT-BR pendente
+- 1 × [Rogue's Passage](../../cartas/parte-07.md#db9491b16d0583) — PT-BR pendente
+- 1 × [Scavenger Grounds](../../cartas/parte-07.md#c44bf6c31cc1fc) — PT-BR pendente
+- 1 × [Tranquil Thicket](../../cartas/edhrec-parte-07.md#e48ec87e9d415b) — PT-BR pendente
+- 1 × [War Room](../../cartas/parte-09.md#69d2909fc5e905) — PT-BR pendente
+- 1 × [Witch's Clinic](../../cartas/edhrec-parte-08.md#3ec6d3cf890de0) — PT-BR pendente

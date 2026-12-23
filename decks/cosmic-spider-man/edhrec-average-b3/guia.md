@@ -1,0 +1,98 @@
+# Cosmic Spider-Man — edhrec-average-b3
+
+Desenvolva Aranhas e ataque com as habilidades de combate concedidas pelo comandante.
+
+Fonte: [lista integral EDHREC](https://edhrec.com/commanders/cosmic-spider-man/bracket-3/average-deck). 100 cartas. Guia inicial; fichas com descrição pendente precisam de consulta ao Oracle e explicação em português antes de uso.
+
+- 1 × [Cosmic Spider-Man](../../cartas/edhrec-parte-02.md#f82c3915894a2e)
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Chromatic Lantern](../../cartas/parte-02.md#aab7131272c3d8) — PT-BR pendente
+- 1 × [Fellwar Stone](../../cartas/parte-03.md#908e97702a9a61) — PT-BR pendente
+- 1 × [Herald's Horn](../../cartas/parte-04.md#47512cb4423698) — PT-BR pendente
+- 1 × [Lightning Greaves](../../cartas/parte-05.md#540d3bc44c567c)
+- 1 × [Patchwork Banner](../../cartas/edhrec-parte-05.md#f3b2a8922d7b78) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Urza's Incubator](../../cartas/edhrec-parte-08.md#ce05b0c53a57ed) — PT-BR pendente
+- 1 × [Blood Crypt](../../cartas/parte-01.md#bbc364e7f6126f) — PT-BR pendente
+- 1 × [Breeding Pool](../../cartas/parte-02.md#5040c1ea9eeecb) — PT-BR pendente
+- 1 × [Cavern of Souls](../../cartas/parte-02.md#b1fe81644aaf3a) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Daily Bugle Building](../../cartas/edhrec-parte-02.md#78b91b586087b2) — PT-BR pendente
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 3 × [Forest](../../cartas/parte-03.md#eed88b3afe90b7)
+- 1 × [Godless Shrine](../../cartas/edhrec-parte-03.md#012a1e293de44a) — PT-BR pendente
+- 1 × [Hallowed Fountain](../../cartas/parte-04.md#77cefb2936a8f8) — PT-BR pendente
+- 3 × [Island](../../cartas/parte-05.md#730f5017a47fd1)
+- 2 × [Mountain](../../cartas/parte-06.md#156193387bc71c)
+- 1 × [Multiversal Passage](../../cartas/edhrec-parte-05.md#bcc09cb8eb96b1) — PT-BR pendente
+- 1 × [Oscorp Industries](../../cartas/edhrec-parte-05.md#707189bf318a1d) — PT-BR pendente
+- 1 × [Overgrown Tomb](../../cartas/parte-06.md#65f798ce32761e) — PT-BR pendente
+- 1 × [Path of Ancestry](../../cartas/parte-06.md#3fdf7423976593) — PT-BR pendente
+- 3 × [Plains](../../cartas/parte-06.md#2f14fd616ff990)
+- 1 × [Sacred Foundry](../../cartas/parte-07.md#24d8ebb99ebf00) — PT-BR pendente
+- 1 × [Secluded Courtyard](../../cartas/parte-07.md#3fb4935586fa35) — PT-BR pendente
+- 1 × [Steam Vents](../../cartas/parte-07.md#dccb9b41935151) — PT-BR pendente
+- 1 × [Stomping Ground](../../cartas/parte-08.md#817ff6c9aa7f52) — PT-BR pendente
+- 2 × [Swamp](../../cartas/parte-08.md#0410aab66e3f48)
+- 1 × [Swarmyard](../../cartas/edhrec-parte-07.md#7c03f091652e78) — PT-BR pendente
+- 1 × [Temple Garden](../../cartas/parte-08.md#8fbf782091a5b5) — PT-BR pendente
+- 1 × [Unclaimed Territory](../../cartas/parte-09.md#210492794a67df) — PT-BR pendente
+- 1 × [Urban Retreat](../../cartas/edhrec-parte-08.md#cbcc0905b73cc6) — PT-BR pendente
+- 1 × [Vibrant Cityscape](../../cartas/parte-09.md#9732a1824818e0) — PT-BR pendente
+- 1 × [Watery Grave](../../cartas/edhrec-parte-08.md#4b12a9c3e9dff9) — PT-BR pendente
+- 1 × [Windswept Heath](../../cartas/parte-09.md#b9023cd491942e) — PT-BR pendente
+- 1 × [Arasta of the Endless Web](../../cartas/edhrec-parte-01.md#2791f257d02ef3) — PT-BR pendente
+- 1 × [Araña, Heart of the Spider](../../cartas/edhrec-parte-01.md#2b55926b48b3b0) — PT-BR pendente
+- 1 × [Aunt May](../../cartas/edhrec-parte-01.md#9fd9a72bb51acb) — PT-BR pendente
+- 1 × [Ghost-Spider, Gwen Stacy](../../cartas/edhrec-parte-03.md#d642266111aff6) — PT-BR pendente
+- 1 × [Gwen Stacy // Ghost-Spider](../../cartas/edhrec-parte-03.md#89ab26ecea782f) (EDHREC: Gwen Stacy) — PT-BR pendente
+- 1 × [Gwenom, Remorseless](../../cartas/edhrec-parte-03.md#3617ab5bacded2) — PT-BR pendente
+- 1 × [Mary Jane Watson](../../cartas/edhrec-parte-04.md#7797897751e335) — PT-BR pendente
+- 1 × [Miles Morales // Ultimate Spider-Man](../../cartas/edhrec-parte-04.md#54d40d110a7dc5) (EDHREC: Miles Morales) — PT-BR pendente
+- 1 × [Peter Parker // Amazing Spider-Man](../../cartas/edhrec-parte-05.md#cd60fba7fbfb9c) (EDHREC: Peter Parker) — PT-BR pendente
+- 1 × [Radioactive Spider](../../cartas/edhrec-parte-05.md#826d08ecf4e0b3) — PT-BR pendente
+- 1 × [SP//dr, Piloted by Peni](../../cartas/edhrec-parte-06.md#2f6fcff5907207) — PT-BR pendente
+- 1 × [Scarlet Spider, Ben Reilly](../../cartas/edhrec-parte-06.md#fc6478a605ef29) — PT-BR pendente
+- 1 × [Sensational Spider-Man](../../cartas/edhrec-parte-06.md#0947bc3a785800) — PT-BR pendente
+- 1 × [Shelob, Child of Ungoliant](../../cartas/edhrec-parte-06.md#8ebec4b4dc134f) — PT-BR pendente
+- 1 × [Silk, Web Weaver](../../cartas/edhrec-parte-06.md#aa4a4d9e7dc9c9) — PT-BR pendente
+- 1 × [Spectacular Spider-Man](../../cartas/edhrec-parte-06.md#1c6e30f0a798dc) — PT-BR pendente
+- 1 × [Spider Manifestation](../../cartas/edhrec-parte-06.md#7981b1a1ecae46) — PT-BR pendente
+- 1 × [Spider-Byte, Web Warden](../../cartas/edhrec-parte-06.md#38225071545248) — PT-BR pendente
+- 1 × [Spider-Ham, Peter Porker](../../cartas/edhrec-parte-06.md#f10dcc4216dbf3) — PT-BR pendente
+- 1 × [Spider-Man 2099](../../cartas/edhrec-parte-06.md#6abf319db9d1c8) — PT-BR pendente
+- 1 × [Spider-Man 2099, Miguel O'Hara](../../cartas/edhrec-parte-06.md#3c031767fe9d24) — PT-BR pendente
+- 1 × [Spider-Man India](../../cartas/edhrec-parte-06.md#653d06aaa7dac5) — PT-BR pendente
+- 1 × [Spider-Man, Brooklyn Visionary](../../cartas/edhrec-parte-06.md#d409319afa15d8) — PT-BR pendente
+- 1 × [Spider-Man, Miles Morales](../../cartas/edhrec-parte-06.md#a81b9160ede4e1) — PT-BR pendente
+- 1 × [Spider-Punk](../../cartas/edhrec-parte-06.md#e4db5a2c379121) — PT-BR pendente
+- 1 × [Spider-Woman, Stunning Savior](../../cartas/edhrec-parte-06.md#50b7de8486555e) — PT-BR pendente
+- 1 × [Spinneret and Spiderling](../../cartas/edhrec-parte-06.md#7ec7f7e9e5c3e4) — PT-BR pendente
+- 1 × [Superior Spider-Man](../../cartas/edhrec-parte-07.md#cf8814d1638028) — PT-BR pendente
+- 1 × [Symbiote Spider-Man](../../cartas/edhrec-parte-07.md#41775333040bd0) — PT-BR pendente
+- 1 × [Twitching Doll](../../cartas/edhrec-parte-07.md#7693d6ef2a5dfe) — PT-BR pendente
+- 1 × [Web-Warriors](../../cartas/edhrec-parte-08.md#521c15d9b8ea7a) — PT-BR pendente
+- 1 × [Impostor Syndrome](../../cartas/edhrec-parte-04.md#cac51f9143cae6) — PT-BR pendente
+- 1 × [Kindred Discovery](../../cartas/parte-05.md#8985974541a79e) — PT-BR pendente
+- 1 × [Origin of Spider-Man](../../cartas/edhrec-parte-05.md#475fcaaad2e8e8) — PT-BR pendente
+- 1 × [Spider-Man No More](../../cartas/edhrec-parte-06.md#7a36366f56b2fc) — PT-BR pendente
+- 1 × [Spider-Verse](../../cartas/edhrec-parte-06.md#5c8991488f2977) — PT-BR pendente
+- 1 × [Wall Crawl](../../cartas/edhrec-parte-08.md#2099f4b11605f8) — PT-BR pendente
+- 1 × [Web of Life and Destiny](../../cartas/edhrec-parte-08.md#31c475c0cad35c) — PT-BR pendente
+- 1 × [Amazing Acrobatics](../../cartas/edhrec-parte-01.md#d311b94835faf1) — PT-BR pendente
+- 1 × [Arachnogenesis](../../cartas/edhrec-parte-01.md#b1718917987357) — PT-BR pendente
+- 1 × [Beast Within](../../cartas/parte-01.md#44681e1384584e)
+- 1 × [Counterspell](../../cartas/parte-02.md#8cf3154ed50fbd)
+- 1 × [Heroic Intervention](../../cartas/parte-04.md#00e8ef64e1e4c6)
+- 1 × [Path to Exile](../../cartas/parte-06.md#65ca43b75cb533)
+- 1 × [Spider-Sense](../../cartas/edhrec-parte-06.md#3bcb1f662e6947) — PT-BR pendente
+- 1 × [Strength of Will](../../cartas/edhrec-parte-07.md#9756402758aaab) — PT-BR pendente
+- 1 × [Swords to Plowshares](../../cartas/parte-08.md#d31e09c5f0b75a)
+- 1 × [Tangle](../../cartas/edhrec-parte-07.md#0c12daf3fc929e) — PT-BR pendente
+- 1 × [Blasphemous Act](../../cartas/parte-01.md#cb16016941adee)
+- 1 × [Cultivate](../../cartas/parte-02.md#63c35d567c2776)
+- 1 × [Farseek](../../cartas/parte-03.md#80df97d3f9858d)
+- 1 × [Kindred Dominance](../../cartas/edhrec-parte-04.md#94405b34863ba0) — PT-BR pendente
+- 1 × [Kodama's Reach](../../cartas/parte-05.md#27b7d818b241da) — PT-BR pendente
+- 1 × [Nature's Lore](../../cartas/parte-06.md#c68918ff5ddda6)
+- 1 × [Three Visits](../../cartas/parte-08.md#1a3c3fd4578e98)

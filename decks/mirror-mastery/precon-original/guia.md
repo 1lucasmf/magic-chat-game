@@ -1,0 +1,81 @@
+# Mirror Mastery — precon-original
+
+Acelere recursos e pague as habilidades de Riku para copiar mágicas e criaturas.
+
+Fonte: [lista integral EDHREC](https://edhrec.com/precons/mirror-mastery). 100 cartas. Guia inicial; fichas com descrição pendente precisam de consulta ao Oracle e explicação em português antes de uso.
+
+- 1 × [Riku of Two Reflections](../../cartas/edhrec-parte-06.md#b9ff38210ce590)
+- 1 × [Aethersnipe](../../cartas/edhrec-parte-01.md#c660760613609d) — PT-BR pendente
+- 1 × [Animar, Soul of Elements](../../cartas/edhrec-parte-01.md#69b3b5f7aabe6d) — PT-BR pendente
+- 1 × [Artisan of Kozilek](../../cartas/edhrec-parte-01.md#06981466acfd1f) — PT-BR pendente
+- 1 × [Avatar of Fury](../../cartas/edhrec-parte-01.md#54ada8bf059ed3) — PT-BR pendente
+- 1 × [Baloth Woodcrasher](../../cartas/edhrec-parte-01.md#d6d58f94b9efd2) — PT-BR pendente
+- 1 × [Chartooth Cougar](../../cartas/edhrec-parte-02.md#87946c2b283876) — PT-BR pendente
+- 1 × [Conundrum Sphinx](../../cartas/edhrec-parte-02.md#f74d24e30e46c8) — PT-BR pendente
+- 1 × [Deadwood Treefolk](../../cartas/edhrec-parte-02.md#f4e77ced365a00) — PT-BR pendente
+- 1 × [Edric, Spymaster of Trest](../../cartas/edhrec-parte-02.md#ae750fd3e62179) — PT-BR pendente
+- 1 × [Elvish Aberration](../../cartas/edhrec-parte-03.md#5222c2ba43ddf3) — PT-BR pendente
+- 1 × [Faultgrinder](../../cartas/edhrec-parte-03.md#da2fb3960c08c4) — PT-BR pendente
+- 1 × [Fierce Empath](../../cartas/edhrec-parte-03.md#fc41c3f0a32e74) — PT-BR pendente
+- 1 × [Hydra Omnivore](../../cartas/edhrec-parte-03.md#8d6401be3c5e95) — PT-BR pendente
+- 1 × [Intet, the Dreamer](../../cartas/edhrec-parte-04.md#db1495d620fa72) — PT-BR pendente
+- 1 × [Krosan Tusker](../../cartas/edhrec-parte-04.md#7e9dc7ff7ec07e) — PT-BR pendente
+- 1 × [Magmatic Force](../../cartas/edhrec-parte-04.md#2f249879dc4be1) — PT-BR pendente
+- 1 × [Magus of the Vineyard](../../cartas/edhrec-parte-04.md#e314c92beaca1f) — PT-BR pendente
+- 1 × [Nucklavee](../../cartas/edhrec-parte-05.md#89a68ae1fd5c99) — PT-BR pendente
+- 1 × [Rapacious One](../../cartas/edhrec-parte-05.md#0f4b9c591c05ee) — PT-BR pendente
+- 1 × [Simic Sky Swallower](../../cartas/edhrec-parte-06.md#f85415b1e2acf3) — PT-BR pendente
+- 1 × [Spitebellows](../../cartas/edhrec-parte-06.md#af3323428dbb1b) — PT-BR pendente
+- 1 × [Trench Gorger](../../cartas/edhrec-parte-07.md#e1c2a028a90e40) — PT-BR pendente
+- 1 × [Valley Rannet](../../cartas/edhrec-parte-08.md#93e8fe373d80ac) — PT-BR pendente
+- 1 × [Veteran Explorer](../../cartas/edhrec-parte-08.md#068cadefecb6c0) — PT-BR pendente
+- 1 × [Brainstorm](../../cartas/edhrec-parte-01.md#914af5cb1d8bc7) — PT-BR pendente
+- 1 × [Colossal Might](../../cartas/edhrec-parte-02.md#9424752994cf99) — PT-BR pendente
+- 1 × [Electrolyze](../../cartas/edhrec-parte-02.md#4a035a67bfab65) — PT-BR pendente
+- 1 × [Fire // Ice](../../cartas/edhrec-parte-03.md#7a320876e9eb0a) — PT-BR pendente
+- 1 × [Hunting Pack](../../cartas/edhrec-parte-03.md#9c2b0722380189) — PT-BR pendente
+- 1 × [Invigorate](../../cartas/edhrec-parte-04.md#8e7f96d0764ed0) — PT-BR pendente
+- 1 × [Prophetic Bolt](../../cartas/edhrec-parte-05.md#c633606f0ffd9f) — PT-BR pendente
+- 1 × [Ray of Command](../../cartas/edhrec-parte-06.md#d5272dce743ad5) — PT-BR pendente
+- 1 × [Spell Crumple](../../cartas/edhrec-parte-06.md#dfe28a9a12a351) — PT-BR pendente
+- 1 × [Tribute to the Wild](../../cartas/edhrec-parte-07.md#e626517db0e3d3) — PT-BR pendente
+- 1 × [Call the Skybreaker](../../cartas/edhrec-parte-01.md#c21935b059f7d4) — PT-BR pendente
+- 1 × [Chain Reaction](../../cartas/parte-02.md#fee822a775ca40) — PT-BR pendente
+- 1 × [Collective Voyage](../../cartas/edhrec-parte-02.md#a2ca702b31a127) — PT-BR pendente
+- 1 × [Cultivate](../../cartas/parte-02.md#63c35d567c2776)
+- 1 × [Death by Dragons](../../cartas/edhrec-parte-02.md#a2e0b3d11e6d19) — PT-BR pendente
+- 1 × [Disaster Radius](../../cartas/edhrec-parte-02.md#5916a1850df055) — PT-BR pendente
+- 1 × [Explosive Vegetation](../../cartas/edhrec-parte-03.md#b3286ca7511d1b) — PT-BR pendente
+- 1 × [Firespout](../../cartas/edhrec-parte-03.md#a0e2c91f8d3ca0) — PT-BR pendente
+- 1 × [Hull Breach](../../cartas/edhrec-parte-03.md#24880cb06d928e) — PT-BR pendente
+- 1 × [Kodama's Reach](../../cartas/parte-05.md#27b7d818b241da) — PT-BR pendente
+- 1 × [Ruination](../../cartas/edhrec-parte-06.md#8cabc8c114b9aa) — PT-BR pendente
+- 1 × [Savage Twister](../../cartas/edhrec-parte-06.md#4867453ba751f3) — PT-BR pendente
+- 1 × [Vengeful Rebirth](../../cartas/edhrec-parte-08.md#fcf73b0cfe4328) — PT-BR pendente
+- 1 × [Armillary Sphere](../../cartas/edhrec-parte-01.md#dfacb5e2313d0e) — PT-BR pendente
+- 1 × [Gruul Signet](../../cartas/edhrec-parte-03.md#525db188ca63f3) — PT-BR pendente
+- 1 × [Izzet Signet](../../cartas/edhrec-parte-04.md#f2405b3e60de9f) — PT-BR pendente
+- 1 × [Lightning Greaves](../../cartas/parte-05.md#540d3bc44c567c)
+- 1 × [Prophetic Prism](../../cartas/edhrec-parte-05.md#ef76e8ff3910d2) — PT-BR pendente
+- 1 × [Simic Signet](../../cartas/edhrec-parte-06.md#e1fb74ff40acea) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Vow of Flight](../../cartas/edhrec-parte-08.md#c79987e7673803) — PT-BR pendente
+- 1 × [Vow of Lightning](../../cartas/edhrec-parte-08.md#ff864f00687af1) — PT-BR pendente
+- 1 × [Vow of Wildness](../../cartas/edhrec-parte-08.md#257207040a5d80) — PT-BR pendente
+- 1 × [Garruk Wildspeaker](../../cartas/edhrec-parte-03.md#364f78330649b6) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Evolving Wilds](../../cartas/parte-03.md#49c1e20252b0a0)
+- 13 × [Forest](../../cartas/parte-03.md#eed88b3afe90b7)
+- 1 × [Fungal Reaches](../../cartas/edhrec-parte-03.md#a00afc7715c51f) — PT-BR pendente
+- 1 × [Gruul Turf](../../cartas/edhrec-parte-03.md#9527153e40d0d7) — PT-BR pendente
+- 1 × [Homeward Path](../../cartas/parte-04.md#c9f0e0bdc26e33)
+- 7 × [Island](../../cartas/parte-05.md#730f5017a47fd1)
+- 1 × [Izzet Boilerworks](../../cartas/edhrec-parte-04.md#e2875c78bab3cc) — PT-BR pendente
+- 1 × [Kazandu Refuge](../../cartas/edhrec-parte-04.md#5e6a826a91a012) — PT-BR pendente
+- 8 × [Mountain](../../cartas/parte-06.md#156193387bc71c)
+- 1 × [Rupture Spire](../../cartas/edhrec-parte-06.md#b3297a47c11fd9) — PT-BR pendente
+- 1 × [Simic Growth Chamber](../../cartas/edhrec-parte-06.md#600060edf7eccd) — PT-BR pendente
+- 1 × [Temple of the False God](../../cartas/edhrec-parte-07.md#1808fe866fbc97) — PT-BR pendente
+- 1 × [Vivid Crag](../../cartas/edhrec-parte-08.md#23e9387d7756cc) — PT-BR pendente
+- 1 × [Vivid Creek](../../cartas/edhrec-parte-08.md#321b9310406df2) — PT-BR pendente
+- 1 × [Vivid Grove](../../cartas/edhrec-parte-08.md#082a483d15986b) — PT-BR pendente

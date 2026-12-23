@@ -1,4 +1,11 @@
 # Changelog
+## 0.4.3 – 2026-12-23
+- 20 fontes EDHREC processadas: 18 versões novas (14 precons e 4 Average Decks B3), 2 duplicatas exatas reutilizadas. Total de 45 listas em 26 famílias, 16 precons.
+- Normalização de aliases impressos e cartas de múltiplas faces por Oracle, mantendo a composição e os nomes EDHREC registrados.
+- Deduplicação permanente por composição e comandantes: fingerprint independente da ordem do TXT; comparar antes de cadastrar.
+- Matchmaking de variantes curadas por origem/Bracket sem aumentar peso de sorteio de uma família; status verified permanece obrigatório.
+- Guias PT-BR e classificação estratégica ainda pendentes.
+
 ## 0.4.2 – 2026-12-23
 - EDHPlay como referência das listas jogadas, EDHREC como fonte prioritária de Average Deck, sinergias e propostas de upgrades; preservar composição e acompanhar versões sem sincronização presumida.
 - Sem alteração das listas existentes ou reclassificação automática de origem/Bracket.

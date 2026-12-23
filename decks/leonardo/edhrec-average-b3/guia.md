@@ -1,0 +1,100 @@
+# Leonardo & Michelangelo — edhrec-average-b3
+
+Produza fichas em turnos diferentes para distribuir marcadores com Leonardo e use Michelangelo para gerar Comida e marcadores após atacar.
+
+Fonte: [lista integral EDHREC](https://edhrec.com/commanders/leonardo-the-balance-michelangelo-the-heart/bracket-3/average-deck). 100 cartas. Guia inicial; fichas com descrição pendente precisam de consulta ao Oracle e explicação em português antes de uso.
+
+- 1 × [Leonardo, the Balance](../../cartas/parte-05.md#46096ad912026f)
+- 1 × [Michelangelo, the Heart](../../cartas/parte-05.md#cd41ff190c5e8f)
+- 1 × [Arcade Cabinet](../../cartas/edhrec-parte-01.md#fc9a76c09c1e01) — PT-BR pendente
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Chromatic Lantern](../../cartas/parte-02.md#aab7131272c3d8) — PT-BR pendente
+- 1 × [Coin of Mastery](../../cartas/edhrec-parte-02.md#d34936bd0e52a9) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [The Ooze](../../cartas/edhrec-parte-07.md#ec9405e8e1bca0) — PT-BR pendente
+- 1 × [The Ozolith](../../cartas/parte-08.md#e20995d34d4724) — PT-BR pendente
+- 1 × [Big Apple, 3 a.m.](../../cartas/parte-01.md#f9148a3128a58a) — PT-BR pendente
+- 1 × [Breeding Pool](../../cartas/parte-02.md#5040c1ea9eeecb) — PT-BR pendente
+- 1 × [Cinder Glade](../../cartas/parte-02.md#2eb829ba1293a3) — PT-BR pendente
+- 1 × [City of Brass](../../cartas/parte-02.md#153a2f7d95b9f9) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Dragonskull Summit](../../cartas/parte-03.md#a0569e101edc2f) — PT-BR pendente
+- 1 × [Evolving Wilds](../../cartas/parte-03.md#49c1e20252b0a0)
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 1 × [Fabled Passage](../../cartas/parte-03.md#55aaa0a80e18ad) — PT-BR pendente
+- 4 × [Forest](../../cartas/parte-03.md#eed88b3afe90b7)
+- 1 × [Grand Coliseum](../../cartas/parte-04.md#e6d35f1c2e8c5d) — PT-BR pendente
+- 1 × [Hidden Hideout](../../cartas/parte-04.md#1e49d50a90e23f) — PT-BR pendente
+- 1 × [Hinterland Harbor](../../cartas/parte-04.md#33e69e3a83a759) — PT-BR pendente
+- 2 × [Island](../../cartas/parte-05.md#730f5017a47fd1)
+- 1 × [Mountain](../../cartas/parte-06.md#156193387bc71c)
+- 1 × [Overgrown Tomb](../../cartas/parte-06.md#65f798ce32761e) — PT-BR pendente
+- 1 × [Path of Ancestry](../../cartas/parte-06.md#3fdf7423976593) — PT-BR pendente
+- 3 × [Plains](../../cartas/parte-06.md#2f14fd616ff990)
+- 1 × [Rain-Slicked Copse](../../cartas/edhrec-parte-05.md#968baf2ab1383b) — PT-BR pendente
+- 1 × [Rootbound Crag](../../cartas/parte-07.md#59fdc8e96b5da6) — PT-BR pendente
+- 1 × [Smoldering Marsh](../../cartas/parte-07.md#76e7913ef9dd12) — PT-BR pendente
+- 1 × [Sodden Verdure](../../cartas/edhrec-parte-06.md#28d45ffb78e7c4) — PT-BR pendente
+- 1 × [Spire Garden](../../cartas/parte-07.md#14556acca585ca) — PT-BR pendente
+- 1 × [Stomping Ground](../../cartas/parte-08.md#817ff6c9aa7f52) — PT-BR pendente
+- 1 × [Sunken Hollow](../../cartas/edhrec-parte-07.md#f8cad3b8c4c6f0) — PT-BR pendente
+- 1 × [Swamp](../../cartas/parte-08.md#0410aab66e3f48)
+- 1 × [Temple Garden](../../cartas/parte-08.md#8fbf782091a5b5) — PT-BR pendente
+- 1 × [Turtle Lair](../../cartas/parte-09.md#11b48c29761e97) — PT-BR pendente
+- 1 × [Undergrowth Stadium](../../cartas/parte-09.md#f35f581eee7282) — PT-BR pendente
+- 1 × [Vernal Fen](../../cartas/edhrec-parte-08.md#8f70853827e243) — PT-BR pendente
+- 1 × [Vibrant Cityscape](../../cartas/parte-09.md#9732a1824818e0) — PT-BR pendente
+- 1 × [Academy Manufactor](../../cartas/parte-01.md#37d0382102c862)
+- 1 × [April O'Neil, Live on the Scene](../../cartas/edhrec-parte-01.md#23cd5a1ca22cfc) — PT-BR pendente
+- 1 × [Baxter, Fly in the Ointment](../../cartas/edhrec-parte-01.md#9cf157abd25753) — PT-BR pendente
+- 1 × [Bebop, Skull & Crossbones](../../cartas/edhrec-parte-01.md#e842b6e37c477b) — PT-BR pendente
+- 1 × [Big Mother Mouser](../../cartas/edhrec-parte-01.md#c26eafa0d4e73e) — PT-BR pendente
+- 1 × [Birds of Paradise](../../cartas/parte-01.md#def916d3d653a2)
+- 1 × [Casey Jones, Back Alley Brute](../../cartas/edhrec-parte-01.md#6d9a8725e53d00) — PT-BR pendente
+- 1 × [Corpsejack Menace](../../cartas/parte-02.md#31b58ccb09cc3d) — PT-BR pendente
+- 1 × [Dark Leo & Shredder](../../cartas/edhrec-parte-02.md#43500ab6eab3a4) — PT-BR pendente
+- 1 × [Donatello, the Brains](../../cartas/parte-03.md#0fb97ce9fd29f3) — PT-BR pendente
+- 1 × [Heroes in a Half Shell](../../cartas/parte-04.md#daebaabeb2b1a7)
+- 1 × [Irma, Part-Time Mutant](../../cartas/parte-05.md#20537c850b6c01) — PT-BR pendente
+- 1 × [Kami of Whispered Hopes](../../cartas/parte-05.md#7f3ac7d10d7d28) — PT-BR pendente
+- 1 × [Lita, Little Orphan Amphibian](../../cartas/parte-05.md#d252b7a037ac01) — PT-BR pendente
+- 1 × [Michelangelo, Mutant BFF](../../cartas/edhrec-parte-04.md#a5a8ec511e44a7) — PT-BR pendente
+- 1 × [Michelangelo, Weirdness to 11](../../cartas/edhrec-parte-04.md#c5655eea8f7713) — PT-BR pendente
+- 1 × [Mikey & Don, Party Planners](../../cartas/edhrec-parte-04.md#b5659ba35ba9d7) — PT-BR pendente
+- 1 × [Mikey & Leo, Chaos & Order](../../cartas/parte-05.md#5950ebeb258f94) — PT-BR pendente
+- 1 × [Mona Lisa, Science Geek](../../cartas/parte-05.md#86db324f7a9c5c) — PT-BR pendente
+- 1 × [Mutagen Man, Living Ooze](../../cartas/edhrec-parte-05.md#1d063a65a913ee) — PT-BR pendente
+- 1 × [Raphael, the Muscle](../../cartas/parte-06.md#df358ce4060b69) — PT-BR pendente
+- 1 × [Raphael, the Nightwatcher](../../cartas/edhrec-parte-05.md#39ddc882a20b32) — PT-BR pendente
+- 1 × [Ray Fillet, Wave Warrior](../../cartas/edhrec-parte-06.md#f45da721be6cde) — PT-BR pendente
+- 1 × [Rocksteady, Mutant Marauder](../../cartas/parte-07.md#0a025da4aea1b7) — PT-BR pendente
+- 1 × [Shredder, Shadow Master](../../cartas/parte-07.md#e347e654503346) — PT-BR pendente
+- 1 × [Splinter, Radical Rat](../../cartas/edhrec-parte-06.md#52abff00e01de7) — PT-BR pendente
+- 1 × [Splinter, the Mentor](../../cartas/parte-07.md#e117e093556285) — PT-BR pendente
+- 1 × [Steelbane Hydra](../../cartas/parte-07.md#d24b75f6c44e2b) — PT-BR pendente
+- 1 × [Vigor](../../cartas/parte-09.md#2ee18f3fbc8e97) — PT-BR pendente
+- 1 × [All Will Be One](../../cartas/edhrec-parte-01.md#23c4fe4b06e97c) — PT-BR pendente
+- 1 × [Doubling Season](../../cartas/edhrec-parte-02.md#67b5e3dc625291) — PT-BR pendente
+- 1 × [Endless Foot Assault](../../cartas/edhrec-parte-03.md#fce049f635e082) — PT-BR pendente
+- 1 × [Hardened Scales](../../cartas/parte-04.md#a6c696db17f95a) — PT-BR pendente
+- 1 × [High Score](../../cartas/parte-04.md#8e24f42b0ab6b1) — PT-BR pendente
+- 1 × [Level Up](../../cartas/edhrec-parte-04.md#46cc8f367eea8e) — PT-BR pendente
+- 1 × [Ninja Pizza](../../cartas/edhrec-parte-05.md#8be6ca8c932dc8) — PT-BR pendente
+- 1 × [Smothering Tithe](../../cartas/parte-07.md#5825b55bf51be0)
+- 1 × [Together Forever](../../cartas/parte-08.md#8f4f6335bd174f) — PT-BR pendente
+- 1 × [Assassin's Trophy](../../cartas/parte-01.md#1e51dd4905c40b) — PT-BR pendente
+- 1 × [Continue?](../../cartas/parte-02.md#5c21be5ac90305) — PT-BR pendente
+- 1 × [Heroic Intervention](../../cartas/parte-04.md#00e8ef64e1e4c6)
+- 1 × [Inspiring Call](../../cartas/parte-05.md#03bdbe8063b426) — PT-BR pendente
+- 1 × [Path to Exile](../../cartas/parte-06.md#65ca43b75cb533)
+- 1 × [Shellshock](../../cartas/edhrec-parte-06.md#b6dda493a6f92c) — PT-BR pendente
+- 1 × [Special Move](../../cartas/edhrec-parte-06.md#fe005b331257cc) — PT-BR pendente
+- 1 × [Swift Demise](../../cartas/parte-08.md#016e11b1e5981b) — PT-BR pendente
+- 1 × [Swords to Plowshares](../../cartas/parte-08.md#d31e09c5f0b75a)
+- 1 × [Blasphemous Act](../../cartas/parte-01.md#cb16016941adee)
+- 1 × [Cultivate](../../cartas/parte-02.md#63c35d567c2776)
+- 1 × [Farseek](../../cartas/parte-03.md#80df97d3f9858d)
+- 1 × [Lessons from Life](../../cartas/parte-05.md#9008b885964176) — PT-BR pendente
+- 1 × [Super Combo](../../cartas/parte-08.md#5ee68fdc3ee6ff) — PT-BR pendente
+- 1 × [Vanquish the Horde](../../cartas/parte-09.md#7a010438a6136d) — PT-BR pendente
+- 1 × [Wave Goodbye](../../cartas/parte-09.md#d8017583f9a62f) — PT-BR pendente

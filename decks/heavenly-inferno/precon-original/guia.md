@@ -1,0 +1,85 @@
+# Heavenly Inferno — precon-original
+
+Proteja Kaalia para atacar e colocar Anjos, Demônios ou Dragões da mão já atacando.
+
+Fonte: [lista integral EDHREC](https://edhrec.com/precons/heavenly-inferno). 100 cartas. Guia inicial; fichas com descrição pendente precisam de consulta ao Oracle e explicação em português antes de uso.
+
+- 1 × [Kaalia of the Vast](../../cartas/edhrec-parte-04.md#b74436c006d14b)
+- 1 × [Akroma, Angel of Fury](../../cartas/edhrec-parte-01.md#a67eff6b0da90c) — PT-BR pendente
+- 1 × [Angel of Despair](../../cartas/edhrec-parte-01.md#9f5a7a5909a29f) — PT-BR pendente
+- 1 × [Angelic Arbiter](../../cartas/edhrec-parte-01.md#2524dcd0283a26) — PT-BR pendente
+- 1 × [Anger](../../cartas/parte-01.md#0988f0dc024389) — PT-BR pendente
+- 1 × [Archangel of Strife](../../cartas/edhrec-parte-01.md#5c4fb472688339) — PT-BR pendente
+- 1 × [Avatar of Slaughter](../../cartas/edhrec-parte-01.md#7c5f4d34ade9dc) — PT-BR pendente
+- 1 × [Basandra, Battle Seraph](../../cartas/edhrec-parte-01.md#9a7273d1b99b9a) — PT-BR pendente
+- 1 × [Bladewing the Risen](../../cartas/edhrec-parte-01.md#97b56b2e3b02fb) — PT-BR pendente
+- 1 × [Boros Guildmage](../../cartas/edhrec-parte-01.md#d8664ca809ab49) — PT-BR pendente
+- 1 × [Dragon Whelp](../../cartas/edhrec-parte-02.md#fa4ed14292ffa2) — PT-BR pendente
+- 1 × [Dread Cacodemon](../../cartas/edhrec-parte-02.md#b8b1daa10cdfa6) — PT-BR pendente
+- 1 × [Duergar Hedge-Mage](../../cartas/edhrec-parte-02.md#5b950ef9b38937) — PT-BR pendente
+- 1 × [Fallen Angel](../../cartas/edhrec-parte-03.md#4ee4c93056bfc5) — PT-BR pendente
+- 1 × [Furnace Whelp](../../cartas/edhrec-parte-03.md#df20f5dd00e28b) — PT-BR pendente
+- 1 × [Gwyllion Hedge-Mage](../../cartas/edhrec-parte-03.md#d7d155ab8f6fee) — PT-BR pendente
+- 1 × [Lightkeeper of Emeria](../../cartas/edhrec-parte-04.md#f625e3298d1009) — PT-BR pendente
+- 1 × [Malfegor](../../cartas/edhrec-parte-04.md#f3ed563ea3464e) — PT-BR pendente
+- 1 × [Mana-Charged Dragon](../../cartas/edhrec-parte-04.md#419724e1bce592) — PT-BR pendente
+- 1 × [Mother of Runes](../../cartas/parte-06.md#96a2fbb876d3fd) — PT-BR pendente
+- 1 × [Oni of Wild Places](../../cartas/edhrec-parte-05.md#d48447c4d3e8f2) — PT-BR pendente
+- 1 × [Oros, the Avenger](../../cartas/edhrec-parte-05.md#0d4ee52b841869) — PT-BR pendente
+- 1 × [Orzhov Guildmage](../../cartas/edhrec-parte-05.md#bf37a4b9bd6306) — PT-BR pendente
+- 1 × [Razorjaw Oni](../../cartas/edhrec-parte-06.md#c139e44268d335) — PT-BR pendente
+- 1 × [Reiver Demon](../../cartas/edhrec-parte-06.md#27b8a80cd4a676) — PT-BR pendente
+- 1 × [Serra Angel](../../cartas/edhrec-parte-06.md#f6ffcddff7e986) — PT-BR pendente
+- 1 × [Shattered Angel](../../cartas/edhrec-parte-06.md#42e92ed4e5ab1d) — PT-BR pendente
+- 1 × [Tariel, Reckoner of Souls](../../cartas/edhrec-parte-07.md#2c6f815bb856e7) — PT-BR pendente
+- 1 × [Voice of All](../../cartas/edhrec-parte-08.md#b20ba8f2afc383) — PT-BR pendente
+- 1 × [Bathe in Light](../../cartas/edhrec-parte-01.md#ae8194c2a74a5f) — PT-BR pendente
+- 1 × [Cleansing Beam](../../cartas/edhrec-parte-02.md#7b221a3ae15d20) — PT-BR pendente
+- 1 × [Comet Storm](../../cartas/edhrec-parte-02.md#a0ed3988883441) — PT-BR pendente
+- 1 × [Congregate](../../cartas/edhrec-parte-02.md#56cd90fd5554f3) — PT-BR pendente
+- 1 × [Master Warcraft](../../cartas/edhrec-parte-04.md#d7d22f3b5bb91d) — PT-BR pendente
+- 1 × [Mortify](../../cartas/parte-05.md#f28777624876d4) — PT-BR pendente
+- 1 × [Orim's Thunder](../../cartas/edhrec-parte-05.md#4a4038c786c2f8) — PT-BR pendente
+- 1 × [Path to Exile](../../cartas/parte-06.md#65ca43b75cb533)
+- 1 × [Return to Dust](../../cartas/edhrec-parte-06.md#139b5e0b38ce47) — PT-BR pendente
+- 1 × [Sulfurous Blast](../../cartas/edhrec-parte-07.md#6661ad62b3e520) — PT-BR pendente
+- 1 × [Terminate](../../cartas/edhrec-parte-07.md#f913f09210e8cb) — PT-BR pendente
+- 1 × [Wrecking Ball](../../cartas/edhrec-parte-08.md#901415e9e9cd40) — PT-BR pendente
+- 1 × [Akroma's Vengeance](../../cartas/edhrec-parte-01.md#70556b0eb2aa4a) — PT-BR pendente
+- 1 × [Death by Dragons](../../cartas/edhrec-parte-02.md#a2e0b3d11e6d19) — PT-BR pendente
+- 1 × [Diabolic Tutor](../../cartas/edhrec-parte-02.md#764b1e59613323) — PT-BR pendente
+- 1 × [Earthquake](../../cartas/edhrec-parte-02.md#7f65878d43af16) — PT-BR pendente
+- 1 × [Evincar's Justice](../../cartas/edhrec-parte-03.md#c7ad2ce4292ae9) — PT-BR pendente
+- 1 × [Syphon Flesh](../../cartas/edhrec-parte-07.md#4245a9176fda42) — PT-BR pendente
+- 1 × [Syphon Mind](../../cartas/edhrec-parte-07.md#c29ec1b2eb6789) — PT-BR pendente
+- 1 × [Armillary Sphere](../../cartas/edhrec-parte-01.md#dfacb5e2313d0e) — PT-BR pendente
+- 1 × [Boros Signet](../../cartas/parte-01.md#85461e4d82700a) — PT-BR pendente
+- 1 × [Darksteel Ingot](../../cartas/edhrec-parte-02.md#c90f54534f6e8a) — PT-BR pendente
+- 1 × [Lightning Greaves](../../cartas/parte-05.md#540d3bc44c567c)
+- 1 × [Orzhov Signet](../../cartas/edhrec-parte-05.md#eaba593717ecde) — PT-BR pendente
+- 1 × [Rakdos Signet](../../cartas/parte-06.md#cca9760bbbd03a) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Pyrohemia](../../cartas/parte-06.md#91ea6f374ee97a) — PT-BR pendente
+- 1 × [Righteous Cause](../../cartas/edhrec-parte-06.md#0843a2c999eafc) — PT-BR pendente
+- 1 × [Soul Snare](../../cartas/edhrec-parte-06.md#fe25dfdae0f9c4) — PT-BR pendente
+- 1 × [Stranglehold](../../cartas/edhrec-parte-07.md#6bd4bf1d7c2753) — PT-BR pendente
+- 1 × [Vow of Duty](../../cartas/edhrec-parte-08.md#409fb67f1aa868) — PT-BR pendente
+- 1 × [Vow of Lightning](../../cartas/edhrec-parte-08.md#ff864f00687af1) — PT-BR pendente
+- 1 × [Vow of Malice](../../cartas/edhrec-parte-08.md#abf898ced6067a) — PT-BR pendente
+- 1 × [Akoum Refuge](../../cartas/edhrec-parte-01.md#690ac5141b6ba8) — PT-BR pendente
+- 1 × [Barren Moor](../../cartas/edhrec-parte-01.md#04c1eba02733fb) — PT-BR pendente
+- 1 × [Bojuka Bog](../../cartas/parte-01.md#44be88f7146dd5)
+- 1 × [Boros Garrison](../../cartas/edhrec-parte-01.md#eec0ffce0612a9) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Evolving Wilds](../../cartas/parte-03.md#49c1e20252b0a0)
+- 1 × [Forgotten Cave](../../cartas/edhrec-parte-03.md#842d01677a169c) — PT-BR pendente
+- 1 × [Molten Slagheap](../../cartas/edhrec-parte-05.md#e06ae0641b803a) — PT-BR pendente
+- 8 × [Mountain](../../cartas/parte-06.md#156193387bc71c)
+- 1 × [Orzhov Basilica](../../cartas/edhrec-parte-05.md#2cfa31c8a72440) — PT-BR pendente
+- 8 × [Plains](../../cartas/parte-06.md#2f14fd616ff990)
+- 1 × [Rakdos Carnarium](../../cartas/edhrec-parte-05.md#2a4c896f249b72) — PT-BR pendente
+- 1 × [Rupture Spire](../../cartas/edhrec-parte-06.md#b3297a47c11fd9) — PT-BR pendente
+- 1 × [Secluded Steppe](../../cartas/edhrec-parte-06.md#b2ac9cb3b4c991) — PT-BR pendente
+- 8 × [Swamp](../../cartas/parte-08.md#0410aab66e3f48)
+- 1 × [Vivid Meadow](../../cartas/edhrec-parte-08.md#e88061a9c333b8) — PT-BR pendente
+- 1 × [Zoetic Cavern](../../cartas/edhrec-parte-08.md#7a1d00dcd8d69a) — PT-BR pendente

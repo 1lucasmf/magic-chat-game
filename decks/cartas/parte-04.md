@@ -142,8 +142,8 @@ Descrição integral em português pendente; consulte o original.
 
 <a id="dadd43767377a9"></a>
 ### [Ghalta, Primal Hunger](https://scryfall.com/card/fdn/222/ghalta-primal-hunger?utm_source=api)
-{10}{G}{G} · Lendário Criatura — Elder Dinosaur · 12/12
-O custo genérico para conjurar diminui pela soma do poder de suas criaturas. Atropelar.
+{10}{G}{G} · Legendary Creature — Elder Dinosaur · 12/12
+Atropelar. Seu custo genérico para conjurar diminui pela soma do poder das criaturas que controla.
 
 <a id="3ebf0c0bb4ecf2"></a>
 ### [Ghalta, Stampede Tyrant](https://scryfall.com/card/lci/185/ghalta-stampede-tyrant?utm_source=api)
@@ -411,9 +411,9 @@ Tem gatilho a revisar; tem habilidade ativada a revisar; equipamento; conferir c
 Equipamento; conferir custo e efeito de equipar. Descrição integral em português pendente; consulte o original.
 
 <a id="daebaabeb2b1a7"></a>
-### [Heroes in a Half Shell](https://scryfall.com/search?q=%21%22Heroes%20in%20a%20Half%20Shell%22)
-— · tipo pendente
-Identidade e efeito pendentes de consulta ao Oracle; não usar para decidir jogada.
+### [Heroes in a Half Shell](https://scryfall.com/card/tmc/6/heroes-in-a-half-shell?utm_source=api)
+{W}{U}{B}{R}{G} · Legendary Creature — Mutant Ninja Turtle · 5/5
+Vigilância, ameaçar, atropelar e ímpeto. Quando um ou mais dos seus Mutantes, Ninjas e/ou Tartarugas causam dano de combate a um jogador, coloque marcador +1/+1 em cada um deles e compre uma carta.
 
 <a id="31e1069d5cf085"></a>
 ### [Heroes' Podium](https://scryfall.com/card/dmc/185/heroes-podium?utm_source=api)

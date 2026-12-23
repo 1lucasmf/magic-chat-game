@@ -4,6 +4,7 @@ ROOT=Path(__file__).resolve().parents[1]
 SCRIPTS=ROOT/"skills/commander-chat/scripts"
 sys.path.insert(0,str(SCRIPTS))
 from normalize_list import normalize
+from compare_decks import signature,compare
 from assess_bracket import assess
 from select_decks import filt
 from verify_cards import verify
@@ -30,11 +31,45 @@ class TestCatalog(unittest.TestCase):
  def test_exclusion(self):self.assertEqual(filt([entry("a")],exclude=["a"])["eligible"],0)
  def test_duplicate_active(self):self.assertEqual(filt([entry("a"),entry("a")])["status"],"catalog_error")
  def test_stale_rules(self):self.assertEqual(filt([entry("a")],rules_version="other")["eligible"],0)
+ def test_dedup_line_order(self):
+  a=signature([("Cloud",1),("Forest",99)],["Cloud"])
+  b=signature([("forest",98),("Forest",1),(" Cloud ",1)],["cloud"])
+  self.assertEqual(a,b)
+  self.assertEqual(compare(b,[{"id":"cloud","version":"v1","fingerprints":a}])["exact_duplicate"],[{"id":"cloud","version":"v1"}])
+ def test_dedup_different_commander(self):
+  a=signature([("A",1),("B",1),("Forest",98)],["A"])
+  b=signature([("B",1),("A",1),("Forest",98)],["B"])
+  r=compare(b,[{"id":"test","version":"v1","fingerprints":a}])
+  self.assertEqual(r["exact_duplicate"],[])
+  self.assertEqual(len(r["same_composition_other_commanders"]),1)
+ def test_precon_curated_variant(self):
+  base=entry("cloud",3,origin="precon_upgraded")
+  precon=entry("cloud",2,origin="precon",active=False)|{"source_filters":{"matchmaking_preferred":True}}
+  self.assertEqual(filt([base,precon],origin="precon")["selected"][0]["origin_type"],"precon")
+  self.assertEqual(filt([base,precon])["eligible"],1)
+  self.assertEqual(filt([base,precon],bracket=2)["selected"][0]["origin_type"],"precon")
+  self.assertEqual(filt([base,precon|{"status":"pending"}],origin="precon")["eligible"],0)
  def test_schemas(self):
   import jsonschema
   for p in (ROOT/"skills/commander-chat/references/catalog").glob("*.schema.json"):jsonschema.Draft202012Validator.check_schema(json.loads(p.read_text()))
   jsonschema.validate(json.loads((ROOT/"decks/catalog.json").read_text()),json.loads((ROOT/"skills/commander-chat/references/catalog/catalog.schema.json").read_text()))
   jsonschema.validate(json.loads((ROOT/"stats/templates/empty-ledger.json").read_text()),json.loads((ROOT/"skills/commander-chat/references/catalog/stats.schema.json").read_text()))
+ def test_registered_lists(self):
+  import hashlib,jsonschema
+  c=json.loads((ROOT/"decks/catalog.json").read_text())
+  schema=json.loads((ROOT/"skills/commander-chat/references/deck.schema.json").read_text())
+  seen=set()
+  for e in c["entries"]:
+   raw=(ROOT/e["deck_txt"]).read_bytes()
+   self.assertEqual(hashlib.sha256(raw).hexdigest(),e["sha256"])
+   m=json.loads((ROOT/e["manifest_json"]).read_text())
+   jsonschema.validate(m,schema)
+   self.assertEqual(sum(x["count"] for x in m["cards"]),100)
+   fp=e.get("source_filters",{}).get("list_fingerprint")
+   if fp:
+    self.assertNotIn(fp,seen)
+    seen.add(fp)
+   self.assertTrue((ROOT/e["guide_md"]).is_file())
  def test_metadata(self):
   data=[dict(name="Synthetic Commander",type_line="Legendary Creature",color_identity=["G"],legalities={"commander":"legal"},oracle_id="fixture1"),dict(name="Forest",type_line="Basic Land",color_identity=["G"],legalities={"commander":"legal"},oracle_id="fixture2")]
   self.assertEqual(verify("1 Synthetic Commander\n99 Forest",["Synthetic Commander"],data)["status"],"metadata_pass")

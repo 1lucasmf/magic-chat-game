@@ -1,0 +1,84 @@
+# Wakanda Forever — precon-original
+
+Crie Vibranium para acelerar artefatos e faça T’Challa crescer conjurando artefatos caros.
+
+Fonte: [lista integral EDHREC](https://edhrec.com/precons/wakanda-forever). 100 cartas. Guia inicial; fichas com descrição pendente precisam de consulta ao Oracle e explicação em português antes de uso.
+
+- 1 × [T'Challa, the Black Panther](../../cartas/edhrec-parte-07.md#82c700ab94414f)
+- 1 × [Bast, Panther Goddess](../../cartas/edhrec-parte-01.md#2d0f41a249019d) — PT-BR pendente
+- 1 × [Birds of Paradise](../../cartas/parte-01.md#def916d3d653a2)
+- 1 × [Dora Milaje Elite](../../cartas/edhrec-parte-02.md#84143534eec83d) — PT-BR pendente
+- 1 × [Everett K. Ross, Hapless Attaché](../../cartas/edhrec-parte-03.md#f9b0a4299fe2be) — PT-BR pendente
+- 1 × [Hatut Zeraze Strike Force](../../cartas/edhrec-parte-03.md#23d1719e204373) — PT-BR pendente
+- 1 × [Ingenious Smith](../../cartas/edhrec-parte-04.md#55a128fabeea5d) — PT-BR pendente
+- 1 × [Loyal Guardian](../../cartas/edhrec-parte-04.md#26ad75250a1142) — PT-BR pendente
+- 1 × [Loyal Retainers](../../cartas/edhrec-parte-04.md#b80e6f2537f851) — PT-BR pendente
+- 1 × [M'Baku, Jabari Chieftain](../../cartas/edhrec-parte-04.md#ed29b03fab71ab) — PT-BR pendente
+- 1 × [Metalwork Colossus](../../cartas/edhrec-parte-04.md#c43781b6f131b9) — PT-BR pendente
+- 1 × [Meteor Golem](../../cartas/parte-05.md#0f7f14615592e8) — PT-BR pendente
+- 1 × [Nakia, Wakandan Operative](../../cartas/edhrec-parte-05.md#e0ec79b1ef61e7) — PT-BR pendente
+- 1 × [Okoye, Mighty and Adored](../../cartas/edhrec-parte-05.md#8601e9a04fdc15) — PT-BR pendente
+- 1 × [Palace Jailer](../../cartas/parte-06.md#4425901219e222) — PT-BR pendente
+- 1 × [Panther Robot](../../cartas/edhrec-parte-05.md#c87d976a4f116d) — PT-BR pendente
+- 1 × [Queen Mother Ramonda](../../cartas/edhrec-parte-05.md#41a4123f425db8) — PT-BR pendente
+- 1 × [Shuri, the Black Panther](../../cartas/edhrec-parte-06.md#89499e0abf2c17) — PT-BR pendente
+- 1 × [Solemn Simulacrum](../../cartas/parte-07.md#d7dc7bca4209a2) — PT-BR pendente
+- 1 × [Storm, Queen of Wakanda](../../cartas/edhrec-parte-07.md#4e2565c72069b6) — PT-BR pendente
+- 1 × [T'Chaka, Venerable King](../../cartas/edhrec-parte-07.md#cff23d5a95c133) — PT-BR pendente
+- 1 × [W'Kabi, Shield of the Nation](../../cartas/edhrec-parte-08.md#3cb4ed55764819) — PT-BR pendente
+- 1 × [Fleecemane Lion](../../cartas/edhrec-parte-03.md#23d0ca4d3e953d) (EDHREC: Wakandan War Panther) — PT-BR pendente
+- 1 × [Zuri, Warrior of Wakanda](../../cartas/edhrec-parte-08.md#c708eb78d5d2a1) — PT-BR pendente
+- 1 × [Beast Within](../../cartas/parte-01.md#44681e1384584e)
+- 1 × [Dispatch](../../cartas/parte-02.md#811ace97bcf2c6) — PT-BR pendente
+- 1 × [Fight for the Throne](../../cartas/edhrec-parte-03.md#a5cc23ab8815df) — PT-BR pendente
+- 1 × [Generous Gift](../../cartas/parte-04.md#8a51d244301502)
+- 1 × [Valorous Stance](../../cartas/edhrec-parte-08.md#2473d1533d5c4e) — PT-BR pendente
+- 1 × [Ancestral Communion](../../cartas/edhrec-parte-01.md#9066b1bff1530a) — PT-BR pendente
+- 1 × [Harmonize](../../cartas/parte-04.md#5d815169fcad49) — PT-BR pendente
+- 1 × [Martial Coup](../../cartas/edhrec-parte-04.md#fe0542c2935bcb) — PT-BR pendente
+- 1 × [Nature's Lore](../../cartas/parte-06.md#c68918ff5ddda6)
+- 1 × [Overwhelming Stampede](../../cartas/parte-06.md#5c1872e7d06f48)
+- 1 × [Vanquish the Horde](../../cartas/parte-09.md#7a010438a6136d) — PT-BR pendente
+- 1 × [Wakanda Forever!](../../cartas/edhrec-parte-08.md#603fca59755264) — PT-BR pendente
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Hammer of Nazahn](../../cartas/parte-04.md#3f9f48dd96c8ae) (EDHREC: Black Panther's Claws) — PT-BR pendente
+- 1 × [Conduit of Worlds](../../cartas/edhrec-parte-02.md#050be536d338a1) — PT-BR pendente
+- 1 × [Coveted Jewel](../../cartas/edhrec-parte-02.md#93fcc3ddcaddb0) — PT-BR pendente
+- 1 × [Gilded Lotus](../../cartas/edhrec-parte-03.md#a1473ad73658a3) — PT-BR pendente
+- 1 × [Heart-Shaped Herb](../../cartas/edhrec-parte-03.md#c2d6a6ff12d49e) — PT-BR pendente
+- 1 × [Helm of the Host](../../cartas/edhrec-parte-03.md#0a19de46342fbb) — PT-BR pendente
+- 1 × [Kimoyo Beads](../../cartas/edhrec-parte-04.md#b1a3b59f61a598) — PT-BR pendente
+- 1 × [King Solomon's Frogs](../../cartas/edhrec-parte-04.md#df6f12a122d22a) — PT-BR pendente
+- 1 × [Midnight Angel Armor](../../cartas/edhrec-parte-04.md#21fbbdfa7cb05b) — PT-BR pendente
+- 1 × [N'Yami-Class Mother Ship](../../cartas/edhrec-parte-05.md#b41d7faa664f58) — PT-BR pendente
+- 1 × [Scourglass](../../cartas/edhrec-parte-06.md#48fe4d3c105806) (EDHREC: Orbital Vibranium Bomb) — PT-BR pendente
+- 1 × [Panther Habit](../../cartas/edhrec-parte-05.md#0033e8e73c7c34) — PT-BR pendente
+- 1 × [Mind's Eye](../../cartas/edhrec-parte-04.md#b29a1d76200300) (EDHREC: Panther Idol) — PT-BR pendente
+- 1 × [Royal Talon Fighter Jet](../../cartas/edhrec-parte-06.md#67a8959525bf5d) — PT-BR pendente
+- 1 × [Shuri's Fabricator](../../cartas/edhrec-parte-06.md#863e02000f4f1a) — PT-BR pendente
+- 1 × [Sword of the Animist](../../cartas/parte-08.md#bd63907e5128f9) (EDHREC: Skybreaker, Sword of Bashenga) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [The Spear of Bashenga](../../cartas/edhrec-parte-07.md#98e5a44a3c860a) — PT-BR pendente
+- 1 × [Trading Post](../../cartas/edhrec-parte-07.md#41765ade06ca20) — PT-BR pendente
+- 1 × [Thran Dynamo](../../cartas/edhrec-parte-07.md#526a9539859f34) (EDHREC: Vibranium Dynamo)
+- 1 × [Vibranium Mining Mech](../../cartas/edhrec-parte-08.md#3e39b4d1e1a35f) — PT-BR pendente
+- 1 × [Vibranium Strike Gauntlets](../../cartas/edhrec-parte-08.md#598d32830785e0) — PT-BR pendente
+- 1 × [Whispersilk Cloak](../../cartas/edhrec-parte-08.md#612b7800502afa) — PT-BR pendente
+- 1 × [Divine Visitation](../../cartas/edhrec-parte-02.md#9ef20e0f654de1) — PT-BR pendente
+- 1 × [Greater Good](../../cartas/parte-04.md#49e8f09a55ba98) — PT-BR pendente
+- 1 × [Bountiful Promenade](../../cartas/parte-01.md#0c241c44afbfb1) — PT-BR pendente
+- 1 × [Canopy Vista](../../cartas/parte-02.md#d9ffe68c1131ed) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Evolving Wilds](../../cartas/parte-03.md#49c1e20252b0a0)
+- 12 × [Forest](../../cartas/parte-03.md#eed88b3afe90b7)
+- 1 × [Fortified Village](../../cartas/parte-03.md#f4e4a2ce0eb40f) — PT-BR pendente
+- 1 × [Path of Ancestry](../../cartas/parte-06.md#3fdf7423976593) — PT-BR pendente
+- 12 × [Plains](../../cartas/parte-06.md#2f14fd616ff990)
+- 1 × [Razorverge Thicket](../../cartas/edhrec-parte-06.md#83cd2488208989) — PT-BR pendente
+- 1 × [Scattered Groves](../../cartas/edhrec-parte-06.md#765d0426aad326) — PT-BR pendente
+- 1 × [Scavenger Grounds](../../cartas/parte-07.md#c44bf6c31cc1fc) — PT-BR pendente
+- 1 × [Sungrass Prairie](../../cartas/parte-08.md#880d97df601b0f) — PT-BR pendente
+- 1 × [Sunpetal Grove](../../cartas/parte-08.md#99e3a2e22470f7) — PT-BR pendente
+- 1 × [Terramorphic Expanse](../../cartas/parte-08.md#388053997c1c0f) — PT-BR pendente
+- 1 × [The Great Mound](../../cartas/edhrec-parte-07.md#df2a6fe3a3a7a3) — PT-BR pendente
+- 1 × [Throne of the High City](../../cartas/parte-08.md#cb58d490d31f4e) — PT-BR pendente

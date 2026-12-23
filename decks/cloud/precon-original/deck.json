@@ -12,102 +12,761 @@
   "custom_agreement": false,
   "notes": [
     "Lista original reconstruída exatamente pela reversão das quatro trocas documentadas da lista física; comparação integral com exportação oficial pendente. Fonte pública: https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
-    "Lista preservada com 100 cartas; não altera configuração física."
+    "Lista preservada com 100 cartas; não altera configuração física.",
+    "Lista coincide integralmente com https://edhrec.com/precons/limit-break em 2026-12-23."
   ],
   "cards": [
-    {"name": "Cloud, Ex-SOLDIER", "count": 1, "oracle_id": "653f0452-5802-4639-86c2-1500c3964fcb", "proxy_name": null, "custom_text": null, "role": "commander"},
-    {"name": "Tifa, Martial Artist", "count": 1, "oracle_id": "0836c8d1-c453-4a3a-a52a-eb66839b8542", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Cid, Freeflier Pilot", "count": 1, "oracle_id": "d3bdfb25-dfb2-4df4-b502-ef0909a39f86", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Elena, Turk Recruit", "count": 1, "oracle_id": "f5b6835b-7ebe-4855-8b3e-bffb74fd50ee", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Heidegger, Shinra Executive", "count": 1, "oracle_id": "215024ba-811e-4011-bbc8-8dd14a34f973", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Helitrooper", "count": 1, "oracle_id": "a2900c79-8e55-49f9-b548-5890a753932e", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Avalanche of Sector 7", "count": 1, "oracle_id": "4eb1414c-ba12-4bae-b410-79d51925d6fa", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Cait Sith, Fortune Teller", "count": 1, "oracle_id": "31851cb6-0caf-4575-aa5e-41aeadccafc1", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Summon: Kujata", "count": 1, "oracle_id": "9fe77f70-85cf-4a18-9451-2fad4c341f07", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Vincent, Vengeful Atoner", "count": 1, "oracle_id": "b8961205-87fa-4cce-aba9-84fa2f91a67f", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Yuffie, Materia Hunter", "count": 1, "oracle_id": "acdcbb49-9d71-4c36-8ccb-650fb11c3a58", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Bugenhagen, Wise Elder", "count": 1, "oracle_id": "4228dd75-1fdd-48dc-9259-b841b2e46c64", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Professor Hojo", "count": 1, "oracle_id": "4ca66b33-28c2-4d0d-8a44-9d891ab13e18", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Aerith, Last Ancient", "count": 1, "oracle_id": "d6cba688-faff-4d9f-8148-37d389fa5fb3", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Barret, Avalanche Leader", "count": 1, "oracle_id": "83f776d9-f3b6-40c2-8008-1ace4d110825", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Red XIII, Proud Warrior", "count": 1, "oracle_id": "9d302e2a-d852-4878-ac9d-d51d9924144b", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Sephiroth, Fallen Hero", "count": 1, "oracle_id": "ca9ab230-51e2-4ef2-a7b9-4e325d9f9657", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Bastion Protector", "count": 1, "oracle_id": "858f53ef-3fec-4aa0-867d-b7f040614b3c", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Bronze Guardian", "count": 1, "oracle_id": "922a030c-857b-4c61-93df-b70ebb32abd3", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Puresteel Paladin", "count": 1, "oracle_id": "74a62c7b-4753-4af2-b7a1-9a4ae8988801", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Hellkite Tyrant", "count": 1, "oracle_id": "d9b066ff-9519-415c-ae17-bfea703c9889", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Professional Face-Breaker", "count": 1, "oracle_id": "04152e7a-969c-4858-841b-0a569a9fc1bf", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Armory Automaton", "count": 1, "oracle_id": "fa3335be-80b1-49d7-9809-5bef13be79f4", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Zack Fair", "count": 1, "oracle_id": "e84d146a-1c67-49df-b062-622794e45c42", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Barret Wallace", "count": 1, "oracle_id": "913672bc-cc88-4964-a331-7dbce40f2bda", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Summoning Materia", "count": 1, "oracle_id": "2ca9e6e5-5eec-4593-8816-5c4317c79eb0", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Conformer Shuriken", "count": 1, "oracle_id": "8e7681ba-6412-4165-b374-5636feec216d", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Wrecking Ball Arm", "count": 1, "oracle_id": "9f48cb32-46be-4c47-b558-2ea359efdd9b", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Champion's Helm", "count": 1, "oracle_id": "c01aafb8-3da5-4eb1-8731-2a223e747d63", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Conqueror's Flail", "count": 1, "oracle_id": "9aace0d3-89e6-4254-b96f-ee3a878f2f91", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Darksteel Plate", "count": 1, "oracle_id": "b5b4cf54-ed5e-42d0-9d98-5fec76b0b0b8", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Sword of the Animist", "count": 1, "oracle_id": "d79cbc61-6c15-48ea-bbba-3cffb819ccba", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Behemoth Sledge", "count": 1, "oracle_id": "00573e77-8ff6-4acb-8683-8827d965288f", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Colossus Hammer", "count": 1, "oracle_id": "8ec03b88-8d3a-4a32-8b7c-7da59b0c03d0", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Hero's Blade", "count": 1, "oracle_id": "e6bcd25d-39b6-4619-8a27-9f3d87f4a17b", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Hero's Heirloom", "count": 1, "oracle_id": "f707dfb5-dfa9-471b-ac29-5435c30069cc", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Lightning Greaves", "count": 1, "oracle_id": "ca204b66-8d0c-431a-8d34-282f7c2d17da", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Mask of Memory", "count": 1, "oracle_id": "d6b2c998-a226-426c-a40d-6e6007041bfe", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Skullclamp", "count": 1, "oracle_id": "65986c1b-8e51-4604-b685-d82fa7d1263a", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Trailblazer's Boots", "count": 1, "oracle_id": "634d5009-cbf3-44cb-8c15-7057f501a210", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Inspiring Statuary", "count": 1, "oracle_id": "78b2b68d-6e27-49f3-8373-6e19faf6f679", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Arcane Signet", "count": 1, "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Sol Ring", "count": 1, "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Cloud's Limit Break", "count": 1, "oracle_id": "93df61b5-6abe-4603-9a6e-cba90a834173", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Ultimate Magic: Holy", "count": 1, "oracle_id": "1eae48aa-f01d-4398-a68e-3b5af0542ab1", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Lifestream's Blessing", "count": 1, "oracle_id": "7cbdba72-ed33-40c6-a9c0-4d65c280a4d0", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Clever Concealment", "count": 1, "oracle_id": "42bb7ea9-f6e4-4551-8d93-3b1eae84b865", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Chaos Warp", "count": 1, "oracle_id": "07a0cba9-8768-4fd9-a3d5-b0f83b4bf8e8", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Dispatch", "count": 1, "oracle_id": "133c99c0-3652-410f-8100-68015a47af9f", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Secret Rendezvous", "count": 1, "oracle_id": "34b90d3e-f48c-41ff-b3e4-5cab7a9cd597", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Decimate", "count": 1, "oracle_id": "a4e5693f-12a0-451e-818d-d6efc7b4ed25", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Ultimate Magic: Meteor", "count": 1, "oracle_id": "31cc5d9d-9384-4a9b-ba7f-6a4edbcb7a35", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Austere Command", "count": 1, "oracle_id": "09cc8709-fe10-472a-b05c-e89f3523018d", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Unfinished Business", "count": 1, "oracle_id": "800cfd70-6a97-40eb-8dc0-40b762e4db76", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Vanquish the Horde", "count": 1, "oracle_id": "a332e80a-dc51-4dc6-bc85-e114a1c6fdb8", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Vandalblast", "count": 1, "oracle_id": "3567c3c8-b3c7-45b7-935b-b1fdbc973720", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Cultivate", "count": 1, "oracle_id": "8b755881-a72d-4e21-a369-d2924eb4585a", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Harmonize", "count": 1, "oracle_id": "7eff84f1-f772-497a-b350-bbc93d0230f7", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Nature's Lore", "count": 1, "oracle_id": "78826359-fe63-44ad-adc4-a17ffcd710e4", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Rampant Growth", "count": 1, "oracle_id": "8539f295-5d58-4436-a73a-b9277c4c7795", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "SOLDIER Military Program", "count": 1, "oracle_id": "3e2034ee-adc5-4a24-9605-c9722bf813c1", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Furious Rise", "count": 1, "oracle_id": "52b3a979-3b93-4441-9237-0c8a754e5523", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Explorer's Scope", "count": 1, "oracle_id": "a563ede9-b92f-4285-88f8-abcbdd017742", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Plains", "count": 3, "oracle_id": "bc71ebf6-2056-41f7-be35-b2e5c34afa99", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Forest", "count": 3, "oracle_id": "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Mountain", "count": 3, "oracle_id": "a3fb7228-e76b-4e96-a40e-20b5fed75685", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Battlefield Forge", "count": 1, "oracle_id": "6b75b94e-83b7-457e-ac41-7ca90b5a59aa", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Bonders' Enclave", "count": 1, "oracle_id": "f33ce38a-34ec-4b65-a0fc-160484a02007", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Brushland", "count": 1, "oracle_id": "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Canopy Vista", "count": 1, "oracle_id": "dcb7e046-f01b-497c-88e5-57794eb30ce5", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Cinder Glade", "count": 1, "oracle_id": "dfac0258-e148-4d7d-8ded-fc2466d9caa6", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Clifftop Retreat", "count": 1, "oracle_id": "d7faa3c8-46cf-46b2-bfa4-89000307cf18", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Exotic Orchard", "count": 1, "oracle_id": "27b047e3-0d41-45e2-98e9-9391d7923a1e", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Fire-Lit Thicket", "count": 1, "oracle_id": "d99a1d9a-7721-4331-bf22-1c6ee0bd825a", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Fortified Village", "count": 1, "oracle_id": "56f1a16a-9f41-41fb-b580-c200bca27cd6", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Furycalm Snarl", "count": 1, "oracle_id": "651dea9c-2375-4e44-8e65-ba8e40f0c0ef", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Game Trail", "count": 1, "oracle_id": "00de57d2-7cb6-4337-9bc6-f6711e4dfabf", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Mossfire Valley", "count": 1, "oracle_id": "23bbd091-f6ff-4514-97aa-42c08164b4eb", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Rootbound Crag", "count": 1, "oracle_id": "9516c4c1-d72d-434f-97e1-6a862434a169", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Rugged Prairie", "count": 1, "oracle_id": "8e7641e1-e814-4d5a-9cb3-71ad2f4ceee8", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Scavenger Grounds", "count": 1, "oracle_id": "5ece7d03-9ee7-4953-a06e-9d8e41874903", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Slayers' Stronghold", "count": 1, "oracle_id": "2de7367b-a5a4-43f4-8f8f-b931ea28150d", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Spire of Industry", "count": 1, "oracle_id": "55a519b4-61cb-448a-875b-4d6dbe00580f", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Sungrass Prairie", "count": 1, "oracle_id": "0a28dff0-2bd6-4105-b73a-b6c4735833fd", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Sunpetal Grove", "count": 1, "oracle_id": "402ec768-76fb-474e-ae74-babc90d833c4", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Sunscorched Divide", "count": 1, "oracle_id": "8d2b2675-19df-4f40-9e8e-196ec097b91c", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Ash Barrens", "count": 1, "oracle_id": "58257464-278e-45fa-8e0b-bcd9a7500bc1", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Evolving Wilds", "count": 1, "oracle_id": "a75445d3-1303-4bb5-89ad-26ea93fecd48", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Jungle Shrine", "count": 1, "oracle_id": "2e69537c-c898-4e13-a72d-ce3957a90304", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Path of Ancestry", "count": 1, "oracle_id": "b473e293-59e3-4e04-acf2-622604aeb25f", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Radiant Grove", "count": 1, "oracle_id": "32c91719-f3dd-4cc7-9e32-7d5ccf18f07c", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Sacred Peaks", "count": 1, "oracle_id": "fb69bc57-f05a-41c2-9b7b-9a9761ef0cd3", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Wooded Ridgeline", "count": 1, "oracle_id": "c2ca3e20-23ca-4d2a-88a1-5e98ff884abb", "proxy_name": null, "custom_text": null, "role": "main"},
-    {"name": "Command Tower", "count": 1, "oracle_id": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25", "proxy_name": null, "custom_text": null, "role": "main"}
+    {
+      "name": "Cloud, Ex-SOLDIER",
+      "count": 1,
+      "oracle_id": "653f0452-5802-4639-86c2-1500c3964fcb",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "commander"
+    },
+    {
+      "name": "Tifa, Martial Artist",
+      "count": 1,
+      "oracle_id": "0836c8d1-c453-4a3a-a52a-eb66839b8542",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Cid, Freeflier Pilot",
+      "count": 1,
+      "oracle_id": "d3bdfb25-dfb2-4df4-b502-ef0909a39f86",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Elena, Turk Recruit",
+      "count": 1,
+      "oracle_id": "f5b6835b-7ebe-4855-8b3e-bffb74fd50ee",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Heidegger, Shinra Executive",
+      "count": 1,
+      "oracle_id": "215024ba-811e-4011-bbc8-8dd14a34f973",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Helitrooper",
+      "count": 1,
+      "oracle_id": "a2900c79-8e55-49f9-b548-5890a753932e",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Avalanche of Sector 7",
+      "count": 1,
+      "oracle_id": "4eb1414c-ba12-4bae-b410-79d51925d6fa",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Cait Sith, Fortune Teller",
+      "count": 1,
+      "oracle_id": "31851cb6-0caf-4575-aa5e-41aeadccafc1",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Summon: Kujata",
+      "count": 1,
+      "oracle_id": "9fe77f70-85cf-4a18-9451-2fad4c341f07",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Vincent, Vengeful Atoner",
+      "count": 1,
+      "oracle_id": "b8961205-87fa-4cce-aba9-84fa2f91a67f",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Yuffie, Materia Hunter",
+      "count": 1,
+      "oracle_id": "acdcbb49-9d71-4c36-8ccb-650fb11c3a58",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Bugenhagen, Wise Elder",
+      "count": 1,
+      "oracle_id": "4228dd75-1fdd-48dc-9259-b841b2e46c64",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Professor Hojo",
+      "count": 1,
+      "oracle_id": "4ca66b33-28c2-4d0d-8a44-9d891ab13e18",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Aerith, Last Ancient",
+      "count": 1,
+      "oracle_id": "d6cba688-faff-4d9f-8148-37d389fa5fb3",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Barret, Avalanche Leader",
+      "count": 1,
+      "oracle_id": "83f776d9-f3b6-40c2-8008-1ace4d110825",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Red XIII, Proud Warrior",
+      "count": 1,
+      "oracle_id": "9d302e2a-d852-4878-ac9d-d51d9924144b",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sephiroth, Fallen Hero",
+      "count": 1,
+      "oracle_id": "ca9ab230-51e2-4ef2-a7b9-4e325d9f9657",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Bastion Protector",
+      "count": 1,
+      "oracle_id": "858f53ef-3fec-4aa0-867d-b7f040614b3c",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Bronze Guardian",
+      "count": 1,
+      "oracle_id": "922a030c-857b-4c61-93df-b70ebb32abd3",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Puresteel Paladin",
+      "count": 1,
+      "oracle_id": "74a62c7b-4753-4af2-b7a1-9a4ae8988801",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Hellkite Tyrant",
+      "count": 1,
+      "oracle_id": "d9b066ff-9519-415c-ae17-bfea703c9889",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Professional Face-Breaker",
+      "count": 1,
+      "oracle_id": "04152e7a-969c-4858-841b-0a569a9fc1bf",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Armory Automaton",
+      "count": 1,
+      "oracle_id": "fa3335be-80b1-49d7-9809-5bef13be79f4",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Zack Fair",
+      "count": 1,
+      "oracle_id": "e84d146a-1c67-49df-b062-622794e45c42",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Barret Wallace",
+      "count": 1,
+      "oracle_id": "913672bc-cc88-4964-a331-7dbce40f2bda",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Summoning Materia",
+      "count": 1,
+      "oracle_id": "2ca9e6e5-5eec-4593-8816-5c4317c79eb0",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Conformer Shuriken",
+      "count": 1,
+      "oracle_id": "8e7681ba-6412-4165-b374-5636feec216d",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Wrecking Ball Arm",
+      "count": 1,
+      "oracle_id": "9f48cb32-46be-4c47-b558-2ea359efdd9b",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Champion's Helm",
+      "count": 1,
+      "oracle_id": "c01aafb8-3da5-4eb1-8731-2a223e747d63",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Conqueror's Flail",
+      "count": 1,
+      "oracle_id": "9aace0d3-89e6-4254-b96f-ee3a878f2f91",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Darksteel Plate",
+      "count": 1,
+      "oracle_id": "b5b4cf54-ed5e-42d0-9d98-5fec76b0b0b8",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sword of the Animist",
+      "count": 1,
+      "oracle_id": "d79cbc61-6c15-48ea-bbba-3cffb819ccba",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Behemoth Sledge",
+      "count": 1,
+      "oracle_id": "00573e77-8ff6-4acb-8683-8827d965288f",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Colossus Hammer",
+      "count": 1,
+      "oracle_id": "8ec03b88-8d3a-4a32-8b7c-7da59b0c03d0",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Hero's Blade",
+      "count": 1,
+      "oracle_id": "e6bcd25d-39b6-4619-8a27-9f3d87f4a17b",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Hero's Heirloom",
+      "count": 1,
+      "oracle_id": "f707dfb5-dfa9-471b-ac29-5435c30069cc",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Lightning Greaves",
+      "count": 1,
+      "oracle_id": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Mask of Memory",
+      "count": 1,
+      "oracle_id": "d6b2c998-a226-426c-a40d-6e6007041bfe",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Skullclamp",
+      "count": 1,
+      "oracle_id": "65986c1b-8e51-4604-b685-d82fa7d1263a",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Trailblazer's Boots",
+      "count": 1,
+      "oracle_id": "634d5009-cbf3-44cb-8c15-7057f501a210",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Inspiring Statuary",
+      "count": 1,
+      "oracle_id": "78b2b68d-6e27-49f3-8373-6e19faf6f679",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Arcane Signet",
+      "count": 1,
+      "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sol Ring",
+      "count": 1,
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Cloud's Limit Break",
+      "count": 1,
+      "oracle_id": "93df61b5-6abe-4603-9a6e-cba90a834173",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Ultimate Magic: Holy",
+      "count": 1,
+      "oracle_id": "1eae48aa-f01d-4398-a68e-3b5af0542ab1",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Lifestream's Blessing",
+      "count": 1,
+      "oracle_id": "7cbdba72-ed33-40c6-a9c0-4d65c280a4d0",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Clever Concealment",
+      "count": 1,
+      "oracle_id": "42bb7ea9-f6e4-4551-8d93-3b1eae84b865",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Chaos Warp",
+      "count": 1,
+      "oracle_id": "07a0cba9-8768-4fd9-a3d5-b0f83b4bf8e8",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Dispatch",
+      "count": 1,
+      "oracle_id": "133c99c0-3652-410f-8100-68015a47af9f",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Secret Rendezvous",
+      "count": 1,
+      "oracle_id": "34b90d3e-f48c-41ff-b3e4-5cab7a9cd597",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Decimate",
+      "count": 1,
+      "oracle_id": "a4e5693f-12a0-451e-818d-d6efc7b4ed25",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Ultimate Magic: Meteor",
+      "count": 1,
+      "oracle_id": "31cc5d9d-9384-4a9b-ba7f-6a4edbcb7a35",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Austere Command",
+      "count": 1,
+      "oracle_id": "09cc8709-fe10-472a-b05c-e89f3523018d",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Unfinished Business",
+      "count": 1,
+      "oracle_id": "800cfd70-6a97-40eb-8dc0-40b762e4db76",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Vanquish the Horde",
+      "count": 1,
+      "oracle_id": "a332e80a-dc51-4dc6-bc85-e114a1c6fdb8",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Vandalblast",
+      "count": 1,
+      "oracle_id": "3567c3c8-b3c7-45b7-935b-b1fdbc973720",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Cultivate",
+      "count": 1,
+      "oracle_id": "8b755881-a72d-4e21-a369-d2924eb4585a",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Harmonize",
+      "count": 1,
+      "oracle_id": "7eff84f1-f772-497a-b350-bbc93d0230f7",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Nature's Lore",
+      "count": 1,
+      "oracle_id": "78826359-fe63-44ad-adc4-a17ffcd710e4",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Rampant Growth",
+      "count": 1,
+      "oracle_id": "8539f295-5d58-4436-a73a-b9277c4c7795",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "SOLDIER Military Program",
+      "count": 1,
+      "oracle_id": "3e2034ee-adc5-4a24-9605-c9722bf813c1",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Furious Rise",
+      "count": 1,
+      "oracle_id": "52b3a979-3b93-4441-9237-0c8a754e5523",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Explorer's Scope",
+      "count": 1,
+      "oracle_id": "a563ede9-b92f-4285-88f8-abcbdd017742",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Plains",
+      "count": 3,
+      "oracle_id": "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Forest",
+      "count": 3,
+      "oracle_id": "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Mountain",
+      "count": 3,
+      "oracle_id": "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Battlefield Forge",
+      "count": 1,
+      "oracle_id": "6b75b94e-83b7-457e-ac41-7ca90b5a59aa",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Bonders' Enclave",
+      "count": 1,
+      "oracle_id": "f33ce38a-34ec-4b65-a0fc-160484a02007",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Brushland",
+      "count": 1,
+      "oracle_id": "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Canopy Vista",
+      "count": 1,
+      "oracle_id": "dcb7e046-f01b-497c-88e5-57794eb30ce5",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Cinder Glade",
+      "count": 1,
+      "oracle_id": "dfac0258-e148-4d7d-8ded-fc2466d9caa6",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Clifftop Retreat",
+      "count": 1,
+      "oracle_id": "d7faa3c8-46cf-46b2-bfa4-89000307cf18",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Exotic Orchard",
+      "count": 1,
+      "oracle_id": "27b047e3-0d41-45e2-98e9-9391d7923a1e",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Fire-Lit Thicket",
+      "count": 1,
+      "oracle_id": "d99a1d9a-7721-4331-bf22-1c6ee0bd825a",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Fortified Village",
+      "count": 1,
+      "oracle_id": "56f1a16a-9f41-41fb-b580-c200bca27cd6",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Furycalm Snarl",
+      "count": 1,
+      "oracle_id": "651dea9c-2375-4e44-8e65-ba8e40f0c0ef",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Game Trail",
+      "count": 1,
+      "oracle_id": "00de57d2-7cb6-4337-9bc6-f6711e4dfabf",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Mossfire Valley",
+      "count": 1,
+      "oracle_id": "23bbd091-f6ff-4514-97aa-42c08164b4eb",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Rootbound Crag",
+      "count": 1,
+      "oracle_id": "9516c4c1-d72d-434f-97e1-6a862434a169",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Rugged Prairie",
+      "count": 1,
+      "oracle_id": "8e7641e1-e814-4d5a-9cb3-71ad2f4ceee8",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Scavenger Grounds",
+      "count": 1,
+      "oracle_id": "5ece7d03-9ee7-4953-a06e-9d8e41874903",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Slayers' Stronghold",
+      "count": 1,
+      "oracle_id": "2de7367b-a5a4-43f4-8f8f-b931ea28150d",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Spire of Industry",
+      "count": 1,
+      "oracle_id": "55a519b4-61cb-448a-875b-4d6dbe00580f",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sungrass Prairie",
+      "count": 1,
+      "oracle_id": "0a28dff0-2bd6-4105-b73a-b6c4735833fd",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sunpetal Grove",
+      "count": 1,
+      "oracle_id": "402ec768-76fb-474e-ae74-babc90d833c4",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sunscorched Divide",
+      "count": 1,
+      "oracle_id": "8d2b2675-19df-4f40-9e8e-196ec097b91c",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Ash Barrens",
+      "count": 1,
+      "oracle_id": "58257464-278e-45fa-8e0b-bcd9a7500bc1",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Evolving Wilds",
+      "count": 1,
+      "oracle_id": "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Jungle Shrine",
+      "count": 1,
+      "oracle_id": "2e69537c-c898-4e13-a72d-ce3957a90304",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Path of Ancestry",
+      "count": 1,
+      "oracle_id": "b473e293-59e3-4e04-acf2-622604aeb25f",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Radiant Grove",
+      "count": 1,
+      "oracle_id": "32c91719-f3dd-4cc7-9e32-7d5ccf18f07c",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sacred Peaks",
+      "count": 1,
+      "oracle_id": "fb69bc57-f05a-41c2-9b7b-9a9761ef0cd3",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Wooded Ridgeline",
+      "count": 1,
+      "oracle_id": "c2ca3e20-23ca-4d2a-88a1-5e98ff884abb",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Command Tower",
+      "count": 1,
+      "oracle_id": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    }
   ]
 }

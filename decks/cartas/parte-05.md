@@ -231,9 +231,9 @@ Tem gatilho a revisar; palavras-chave: alcance. Descrição integral em portugu�
 Tem gatilho a revisar; palavras-chave: alcance. Descrição integral em português pendente; consulte o original.
 
 <a id="46096ad912026f"></a>
-### [Leonardo, the Balance](https://scryfall.com/search?q=%21%22Leonardo%2C%20the%20Balance%22)
-— · tipo pendente
-Identidade e efeito pendentes de consulta ao Oracle; não usar para decidir jogada.
+### [Leonardo, the Balance](https://scryfall.com/card/tmc/1/leonardo-the-balance?utm_source=api)
+{3}{W} · Legendary Creature — Mutant Ninja Turtle · 3/3
+Quando uma ficha sua entra, pode pôr um marcador +1/+1 em cada criatura sua, uma vez por turno. Pague WUBRG para dar ameaçar, atropelar e vínculo com a vida às suas criaturas até o fim do turno. Partner — Character select.
 
 <a id="9008b885964176"></a>
 ### [Lessons from Life](https://scryfall.com/search?q=%21%22Lessons%20from%20Life%22)
@@ -421,9 +421,9 @@ Tem gatilho a revisar. Descrição integral em português pendente; consulte o o
 Descrição integral em português pendente; consulte o original.
 
 <a id="cd41ff190c5e8f"></a>
-### [Michelangelo, the Heart](https://scryfall.com/search?q=%21%22Michelangelo%2C%20the%20Heart%22)
-— · tipo pendente
-Identidade e efeito pendentes de consulta ao Oracle; não usar para decidir jogada.
+### [Michelangelo, the Heart](https://scryfall.com/card/tmc/5/michelangelo-the-heart?utm_source=api)
+{1}{G} · Legendary Creature — Mutant Ninja Turtle · 2/1
+Atropelar. No início da sua segunda fase principal, se atacou neste turno, põe um marcador +1/+1 em criatura alvo e cria Comida. Partner — Character select.
 
 <a id="d1006295e27302"></a>
 ### [Mikaeus, the Lunarch](https://scryfall.com/search?q=%21%22Mikaeus%2C%20the%20Lunarch%22)

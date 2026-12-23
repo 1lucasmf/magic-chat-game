@@ -277,8 +277,8 @@ Tem gatilho a revisar; tem habilidade ativada a revisar. Descrição integral em
 
 <a id="477c1fa3e39b5c"></a>
 ### [Terra, Herald of Hope](https://scryfall.com/card/fic/4/terra-herald-of-hope?utm_source=api)
-{R}{W}{B} · Lendário Criatura — Human Wizard Warrior · 3/3
-No começo do seu combate, mói duas cartas e ganha voar até o fim do turno. Ao causar dano de combate a jogador, pode pagar 2 para retornar virada uma criatura de poder até 3 do seu cemitério, escolhendo o alvo no gatilho de pagamento.
+{R}{W}{B} · Legendary Creature — Human Wizard Warrior · 3/3
+No começo do seu combate, mói duas cartas e ganha voar até fim do turno. Ao causar dano de combate a um jogador, pode pagar 2 para retornar criatura alvo de poder 3 ou menos do seu cemitério ao campo virada.
 
 <a id="388053997c1c0f"></a>
 ### [Terramorphic Expanse](https://scryfall.com/card/msc/273/terramorphic-expanse?utm_source=api)
@@ -426,9 +426,9 @@ Tem habilidade ativada a revisar; terreno; conferir entrada e produção de mana
 Tem gatilho a revisar. Descrição integral em português pendente; consulte o original.
 
 <a id="ef708a81b8aa70"></a>
-### [Tidus, Yuna's Guardian](https://scryfall.com/search?q=%21%22Tidus%2C%20Yuna%27s%20Guardian%22)
-— · tipo pendente
-Identidade e efeito pendentes de consulta ao Oracle; não usar para decidir jogada.
+### [Tidus, Yuna's Guardian](https://scryfall.com/card/fic/5/tidus-yunas-guardian?utm_source=api)
+{G}{W}{U} · Legendary Creature — Human Warrior · 3/3
+No início do seu combate, pode mover marcador de uma criatura sua alvo para uma segunda criatura sua alvo. Quando uma ou mais criaturas suas com marcadores causam dano de combate a um jogador, pode comprar uma carta e proliferar; apenas uma vez por turno.
 
 <a id="e0bf7639d590e7"></a>
 ### [Tifa, Martial Artist](https://scryfall.com/card/fic/6/tifa-martial-artist?utm_source=api)
