@@ -53,6 +53,15 @@ class MobileTests(unittest.TestCase):
         p,d=fixture();p["players"][1]["battlefield"][0]["status"]="face_down"
         v=build(p,d);c=v["players"][1]["battlefield"][0]
         self.assertEqual(c["name"],"Carta com face para baixo");self.assertIsNone(c["image_url"])
+    def test_morph_status_is_masked(self):
+        p,d=fixture();p["players"][1]["battlefield"][0]["status"]="morph"
+        c=build(p,d)["players"][1]["battlefield"][0];self.assertEqual(c["name"],"Carta com face para baixo")
+    def test_abilities_preserved(self):
+        p,d=fixture();p["viewer_hand"][0]["abilities"]=["Fixture ability"]
+        self.assertEqual(build(p,d)["hand"][0]["abilities"],["Fixture ability"])
+    def test_explicit_recommendation_rejected(self):
+        p,d=fixture();p["next_actions"][0]["label"]="Recomendado: conjurar carta"
+        with self.assertRaises(ValueError):build(p,d)
     def test_duplicate_instance_rejected(self):
         p,d=fixture();p["players"][0]["battlefield"].append(p["viewer_hand"][0])
         with self.assertRaises(ValueError):build(p,d)

@@ -24,12 +24,13 @@ def build(public, details):
         if cid in seen:raise ValueError("Instância pública duplicada.")
         seen.add(cid)
         status=c.get("status","")
-        masked=any(x in status.casefold().replace("-","_").replace(" ","_") for x in ("face_down","face_para_baixo"))
+        normalized=status.casefold().replace("-","_").replace(" ","_")
+        masked=any(x in normalized for x in ("face_down","face_para_baixo","virada_para_baixo")) or normalized in ("morph","megamorph","disguise","manifest","cloak","oculta")
         if masked:
             return {"id":cid,"name":"Carta com face para baixo","zone":zone,"owner_id":owner,"status":status,
                     "cost":None,"type":"Oculta","pt":c.get("pt") if zone=="battlefield" else None,
                     "tapped":c.get("tapped"),"counters":c.get("counters",{}),"description_pt":"Identidade oculta.",
-                    "source_url":None,"image_url":None,"inspect_command":f"Partida {mid} rev {rev}: consultar {cid}"}
+                    "source_url":None,"image_url":None,"abilities":[],"inspect_command":f"Partida {mid} rev {rev}: consultar {cid}"}
         name=c["name"];d=details.get(name,{})
         exact=d.get("name")==name and https_url(d.get("source_url"))
         text=d.get("description_pt") if exact else None
@@ -42,7 +43,7 @@ def build(public, details):
         if not img:gaps.append({"id":cid,"name":name,"issue":"image_unavailable"})
         return {"id":cid,"name":name,"zone":zone,"owner_id":owner,"status":status,
                 "cost":c.get("cost"),"type":c["type"],"pt":c.get("pt"),"tapped":c.get("tapped"),
-                "counters":c.get("counters",{}),"description_pt":text,"source_url":src,
+                "counters":c.get("counters",{}),"description_pt":text,"source_url":src,"abilities":c.get("abilities",[]),
                 "image_url":img,"inspect_command":f"Partida {mid} rev {rev}: consultar {cid}"}
     hand=[card(c,"hand",viewer) for c in public["viewer_hand"]]
     board=[]
@@ -55,6 +56,10 @@ def build(public, details):
     for a in public["next_actions"]:
         if a["match_id"]!=mid or a["revision"]!=rev:
             raise ValueError("Controle desatualizado; refazer visão.")
+        # Reject explicit recommendation labels; the upstream referee must
+        # still supply neutral actions and not curate a strategic subset.
+        if any(x in a["label"].casefold() for x in ("recomendad","melhor jogada","sugestão","sugestao")):
+            raise ValueError("Controle não neutro; refazer opções sem recomendação.")
         valid_actions.append({k:a[k] for k in ("label","command","match_id","revision")})
     return {"view":"mobile","match_id":mid,"revision":rev,"viewer_id":viewer,
             "turn":public["turn"],"step":public["step"],"active_player":public["active_player"],
