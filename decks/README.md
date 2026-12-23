@@ -27,3 +27,6 @@ Cada nova versão terá sua própria pasta; não sobrescrever versões históric
 
 ## v0.4 — Cadastro e filtros
 Importe lista ou Average Deck conforme [protocolo](../skills/commander-chat/references/catalog/matchmaking.md). O catálogo segue [schema](../skills/commander-chat/references/catalog/catalog.schema.json). A tag precon requer comparação com lista oficial original. Não inferir Bracket por origem. A versão ativa de cada deck é a única sorteável; versões antigas seguem acessíveis por escolha explícita.
+
+## Importação inicial (23/12/2026)
+Veja [inventário](INVENTARIO.md) e [índice de cartas PT-BR](cartas.md). As 27 listas completas foram preservadas em TXT + manifesto JSON + guia MD. As versões preferenciais não entram automaticamente no sorteio: finalize os guias e a revisão estratégica. O índice compartilhado evita duplicar explicações e referencia cartas originais; fichas com pendência devem ser consultadas antes de jogar.

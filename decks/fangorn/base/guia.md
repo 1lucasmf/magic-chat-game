@@ -1,0 +1,78 @@
+# Fangorn — Pastores de Árvores — base
+
+Acumular mana verde atacando com Ents e conjurar ameaças grandes.
+
+Lista de 100 cartas; 19/72 fichas com descrição PT-BR inicial. O índice compartilhado reúne links para carta original, custo, tipo e descrições disponíveis; as pendências exigem consulta ao Oracle e explicação em português antes da jogada. Não considerar guia final nem usar para sorteio normal.
+
+- 1 × [Fangorn, Tree Shepherd](../../cartas/parte-03.md#573a7c39e3919e)
+- 1 × [Radagast of Rhosgobel](../../cartas/parte-06.md#401019bca68e34) — PT-BR pendente
+- 1 × [Radagast the Brown](../../cartas/parte-06.md#1c9c57269f0603) — PT-BR pendente
+- 1 × [Quickbeam, Upstart Ent](../../cartas/parte-06.md#0e8f287131c44e) — PT-BR pendente
+- 1 × [Generous Ent](../../cartas/parte-04.md#d3b8cb3ecdd145)
+- 1 × [Enraged Huorn](../../cartas/parte-03.md#6cfbd35fd40b35) — PT-BR pendente
+- 1 × [Great Oak Guardian](../../cartas/parte-04.md#385ea7353cdb1d) — PT-BR pendente
+- 1 × [Woodfall Primus](../../cartas/parte-09.md#a2ec2857cd8623) — PT-BR pendente
+- 1 × [Orchard Strider](../../cartas/parte-06.md#193c3832edee32) — PT-BR pendente
+- 1 × [Mirkwood Elk](../../cartas/parte-05.md#78672543026371) — PT-BR pendente
+- 1 × [Beorn the Fierce](../../cartas/parte-01.md#5984ecc67bb94a) — PT-BR pendente
+- 1 × [Gigantic Big Bear](../../cartas/parte-04.md#48d04c279d908c) — PT-BR pendente
+- 1 × [Arwen, Weaver of Hope](../../cartas/parte-01.md#3b95d65508f700) — PT-BR pendente
+- 1 × [Legolas Greenleaf](../../cartas/parte-05.md#556f5a874ab12d) — PT-BR pendente
+- 1 × [Legolas, Master Archer](../../cartas/parte-05.md#75f2d83ddb5622) — PT-BR pendente
+- 1 × [Haldir, Lórien Lieutenant](../../cartas/parte-04.md#74327d47e39439) — PT-BR pendente
+- 1 × [Galadhrim Brigade](../../cartas/parte-04.md#59b7f81ffa880e) — PT-BR pendente
+- 1 × [Elvish Mystic](../../cartas/parte-03.md#f403e088703dec)
+- 1 × [Birds of Paradise](../../cartas/parte-01.md#def916d3d653a2)
+- 1 × [Wood Elves](../../cartas/parte-09.md#ce27653710b3a9)
+- 1 × [Farhaven Elf](../../cartas/parte-03.md#8df4d416700abf) — PT-BR pendente
+- 1 × [Elvish Piper](../../cartas/parte-03.md#7bd1db9d4936b1) — PT-BR pendente
+- 1 × [Reclamation Sage](../../cartas/parte-06.md#7dc4c23e727d9d)
+- 1 × [Wose Pathfinder](../../cartas/parte-09.md#e5f29e24dc49ff) — PT-BR pendente
+- 1 × [Elvish Archdruid](../../cartas/parte-03.md#f988e37b7f4cc0) — PT-BR pendente
+- 1 × [Elvish Visionary](../../cartas/parte-03.md#09cade68903b5d) — PT-BR pendente
+- 1 × [Little Bear](../../cartas/parte-05.md#d1f706a6db3b26) — PT-BR pendente
+- 1 × [Galion, Elvenking's Butler](../../cartas/parte-04.md#5e0964ef07ef47) — PT-BR pendente
+- 1 × [Celeborn the Wise](../../cartas/parte-02.md#d7d1b0715df030) — PT-BR pendente
+- 1 × [Paradise Druid](../../cartas/parte-06.md#16373a2ac998a0) — PT-BR pendente
+- 1 × [Arbor Elf](../../cartas/parte-01.md#43159ca1f5db2e) — PT-BR pendente
+- 1 × [Realm Seekers](../../cartas/parte-06.md#2340f0699af5c6) — PT-BR pendente
+- 1 × [Guardian of the Halls](../../cartas/parte-04.md#98bc7e035c2a68) — PT-BR pendente
+- 1 × [Elvish Warmaster](../../cartas/parte-03.md#15df64ff65396a) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Cultivate](../../cartas/parte-02.md#63c35d567c2776)
+- 1 × [Rampant Growth](../../cartas/parte-06.md#4ff163175d4658)
+- 1 × [Down in the Valley](../../cartas/parte-03.md#79cdc1e826dff3) — PT-BR pendente
+- 1 × [Entish Restoration](../../cartas/parte-03.md#1130234b5b1a57) — PT-BR pendente
+- 1 × [Travel Through Caradhras](../../cartas/parte-08.md#825a95d883322c) — PT-BR pendente
+- 1 × [Elven Chorus](../../cartas/parte-03.md#ae8e8c699239f4) — PT-BR pendente
+- 1 × [Harmonize](../../cartas/parte-04.md#5d815169fcad49) — PT-BR pendente
+- 1 × [Sylvan Offering](../../cartas/parte-08.md#fb7f2a7b792500) — PT-BR pendente
+- 1 × [Part in Friendship](../../cartas/parte-06.md#748e3a912dcb65) — PT-BR pendente
+- 1 × [Last March of the Ents](../../cartas/parte-05.md#fb53c2be6c71e0) — PT-BR pendente
+- 1 × [Overwhelming Stampede](../../cartas/parte-06.md#5c1872e7d06f48)
+- 1 × [Genesis Wave](../../cartas/parte-04.md#b8ddc2696e35c3) — PT-BR pendente
+- 1 × [Heroic Intervention](../../cartas/parte-04.md#00e8ef64e1e4c6)
+- 1 × [Lightning Greaves](../../cartas/parte-05.md#540d3bc44c567c)
+- 1 × [Beast Within](../../cartas/parte-01.md#44681e1384584e)
+- 1 × [Lignify](../../cartas/parte-05.md#6093aeb59be0f0) — PT-BR pendente
+- 1 × [Windswift Slice](../../cartas/parte-09.md#39e6e402ce24ad) — PT-BR pendente
+- 1 × [Galadhrim Ambush](../../cartas/parte-04.md#ef30128be80898) — PT-BR pendente
+- 1 × [Inscription of Abundance](../../cartas/parte-05.md#4a812f8699fe6f) — PT-BR pendente
+- 1 × [Seeds of Renewal](../../cartas/parte-07.md#2bd51bd7c9ae23) — PT-BR pendente
+- 1 × [The One Ring](../../cartas/parte-08.md#be41fb6d1256d4)
+- 1 × [Ent's Fury](../../cartas/parte-03.md#4baadbd2329e25) — PT-BR pendente
+- 1 × [Assemble the Entmoot](../../cartas/parte-01.md#b50fa80c74ff54) — PT-BR pendente
+- 1 × [Beorn's Hospitality](../../cartas/parte-01.md#52868b05824fda) — PT-BR pendente
+- 1 × [The Ring Goes South](../../cartas/parte-08.md#cf3d655eeedbfa) — PT-BR pendente
+- 1 × [Asceticism](../../cartas/parte-01.md#8207cd0d5cc943) — PT-BR pendente
+- 1 × [Elven Farsight](../../cartas/parte-03.md#1d168737797b92) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 1 × [Elven Passage](../../cartas/parte-03.md#2f9d04dcd27480) — PT-BR pendente
+- 1 × [The Grey Havens](../../cartas/parte-08.md#7e056e108197c4) — PT-BR pendente
+- 1 × [Shire Terrace](../../cartas/parte-07.md#0932205b67570c) — PT-BR pendente
+- 1 × [Evolving Wilds](../../cartas/parte-03.md#49c1e20252b0a0)
+- 1 × [Hobbit Hole](../../cartas/parte-04.md#0dc1bb7a4634aa) — PT-BR pendente
+- 1 × [Rogue's Passage](../../cartas/parte-07.md#db9491b16d0583) — PT-BR pendente
+- 29 × [Forest](../../cartas/parte-03.md#eed88b3afe90b7)

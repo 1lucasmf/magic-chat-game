@@ -1,0 +1,100 @@
+# Cloud — Limit Break — fisico-reforcado
+
+Equipar atacantes, gerar cartas e Tesouros com Cloud e pressionar no combate.
+
+Lista de 100 cartas; 23/94 fichas com descrição PT-BR inicial. O índice compartilhado reúne links para carta original, custo, tipo e descrições disponíveis; as pendências exigem consulta ao Oracle e explicação em português antes da jogada. Não considerar guia final nem usar para sorteio normal.
+
+- 1 × [Cloud, Ex-SOLDIER](../../cartas/parte-02.md#47ac728d664d9b)
+- 1 × [Aerith, Last Ancient](../../cartas/parte-01.md#77934db4b00bde) — PT-BR pendente
+- 1 × [Aettir and Priwen](../../cartas/parte-01.md#038425fd8c00bc) — PT-BR pendente
+- 1 × [Akroma's Will](../../cartas/parte-01.md#819c9fa5f2a686)
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Ardenn, Intrepid Archaeologist](../../cartas/parte-01.md#33be26fe9173b4) — PT-BR pendente
+- 1 × [Ash Barrens](../../cartas/parte-01.md#3ae1b075b21205) — PT-BR pendente
+- 1 × [Austere Command](../../cartas/parte-01.md#3ca59b8921eb5d) — PT-BR pendente
+- 1 × [Barret, Avalanche Leader](../../cartas/parte-01.md#d2abf2dc9c7dc6) — PT-BR pendente
+- 1 × [Basilisk Collar](../../cartas/parte-01.md#0eaf5a567d5bfb)
+- 1 × [Battlefield Forge](../../cartas/parte-01.md#dc891ad7260f15) — PT-BR pendente
+- 1 × [Behemoth Sledge](../../cartas/parte-01.md#3c8add08b0c454) — PT-BR pendente
+- 1 × [Birds of Paradise](../../cartas/parte-01.md#def916d3d653a2)
+- 1 × [Bonders' Enclave](../../cartas/parte-01.md#cc20a045205c2b) — PT-BR pendente
+- 1 × [Broken Wings](../../cartas/parte-02.md#8800be42450677) — PT-BR pendente
+- 1 × [Bronze Guardian](../../cartas/parte-02.md#bc1ee13287f93a) — PT-BR pendente
+- 1 × [Brushland](../../cartas/parte-02.md#ddd7666433eeea) — PT-BR pendente
+- 1 × [Bugenhagen, Wise Elder](../../cartas/parte-02.md#acaa171853e8da) — PT-BR pendente
+- 1 × [Canopy Vista](../../cartas/parte-02.md#d9ffe68c1131ed) — PT-BR pendente
+- 1 × [Champion's Helm](../../cartas/parte-02.md#53d1d5816583cb) — PT-BR pendente
+- 1 × [Chaos Warp](../../cartas/parte-02.md#2806231c46f3e3)
+- 1 × [Cid, Freeflier Pilot](../../cartas/parte-02.md#905b5c008513ff) — PT-BR pendente
+- 1 × [Cinder Glade](../../cartas/parte-02.md#2eb829ba1293a3) — PT-BR pendente
+- 1 × [Clever Concealment](../../cartas/parte-02.md#36d013d09f0cd3) — PT-BR pendente
+- 1 × [Clifftop Retreat](../../cartas/parte-02.md#885a21157733b9) — PT-BR pendente
+- 1 × [Cloud, Midgar Mercenary](../../cartas/parte-02.md#25b9ede5607bd8) — PT-BR pendente
+- 1 × [Cloud's Limit Break](../../cartas/parte-02.md#d62f4dee563338) — PT-BR pendente
+- 1 × [Colossus Hammer](../../cartas/parte-02.md#5c188877af62ec) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Conqueror's Flail](../../cartas/parte-02.md#f160dfd53e8ecf) — PT-BR pendente
+- 1 × [Danitha Capashen, Paragon](../../cartas/parte-02.md#2dcb447075a87a) — PT-BR pendente
+- 1 × [Darksteel Plate](../../cartas/parte-02.md#70b4a02f355390) — PT-BR pendente
+- 1 × [Delighted Halfling](../../cartas/parte-02.md#f395c35569bb67)
+- 1 × [Dispatch](../../cartas/parte-02.md#811ace97bcf2c6) — PT-BR pendente
+- 1 × [Evolving Wilds](../../cartas/parte-03.md#49c1e20252b0a0)
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 1 × [Fighter Class](../../cartas/parte-03.md#98f260525afbe4) — PT-BR pendente
+- 1 × [Fire-Lit Thicket](../../cartas/parte-03.md#315fee8da6737b) — PT-BR pendente
+- 3 × [Forest](../../cartas/parte-03.md#eed88b3afe90b7)
+- 1 × [Forge Anew](../../cartas/parte-03.md#d2170c124be3f9) — PT-BR pendente
+- 1 × [Fortified Village](../../cartas/parte-03.md#f4e4a2ce0eb40f) — PT-BR pendente
+- 1 × [Furycalm Snarl](../../cartas/parte-04.md#4577a9dbd013eb) — PT-BR pendente
+- 1 × [Game Trail](../../cartas/parte-04.md#25480beab466ee) — PT-BR pendente
+- 1 × [Grand Abolisher](../../cartas/parte-04.md#e2f253f8b98e83) — PT-BR pendente
+- 1 × [Helitrooper](../../cartas/parte-04.md#08f7fa19c9d799) — PT-BR pendente
+- 1 × [Jeska's Will](../../cartas/parte-05.md#bc7dc055fc07a0) — PT-BR pendente
+- 1 × [Jungle Shrine](../../cartas/parte-05.md#b4134ec414ae15) — PT-BR pendente
+- 1 × [Lifestream's Blessing](../../cartas/parte-05.md#9b4d03560cf4b3) — PT-BR pendente
+- 1 × [Maul of the Skyclaves](../../cartas/parte-05.md#e49adb5709f62f) — PT-BR pendente
+- 1 × [Mossfire Valley](../../cartas/parte-06.md#1ac0997a1500b5) — PT-BR pendente
+- 3 × [Mountain](../../cartas/parte-06.md#156193387bc71c)
+- 1 × [Nature's Lore](../../cartas/parte-06.md#c68918ff5ddda6)
+- 1 × [Nettlecyst](../../cartas/parte-06.md#3697e00f8a6178) — PT-BR pendente
+- 1 × [Obscuring Haze](../../cartas/parte-06.md#c2250725557899) — PT-BR pendente
+- 1 × [Path of Ancestry](../../cartas/parte-06.md#3fdf7423976593) — PT-BR pendente
+- 1 × [Path to Exile](../../cartas/parte-06.md#65ca43b75cb533)
+- 3 × [Plains](../../cartas/parte-06.md#2f14fd616ff990)
+- 1 × [Professional Face-Breaker](../../cartas/parte-06.md#0fa1a78bb2724a)
+- 1 × [Professor Hojo](../../cartas/parte-06.md#9af327ddb7b864) — PT-BR pendente
+- 1 × [Puresteel Paladin](../../cartas/parte-06.md#ab5d78425df1f7) — PT-BR pendente
+- 1 × [Radiant Grove](../../cartas/parte-06.md#96651bf4402010) — PT-BR pendente
+- 1 × [Red XIII, Proud Warrior](../../cartas/parte-06.md#0a0e8f8fd0aedb) — PT-BR pendente
+- 1 × [Reprieve](../../cartas/parte-06.md#e869b8b6953afd) — PT-BR pendente
+- 1 × [Rootbound Crag](../../cartas/parte-07.md#59fdc8e96b5da6) — PT-BR pendente
+- 1 × [Rugged Prairie](../../cartas/parte-07.md#e1fb3609063a33) — PT-BR pendente
+- 1 × [Sacred Peaks](../../cartas/parte-07.md#ec317873943c50) — PT-BR pendente
+- 1 × [Scavenger Grounds](../../cartas/parte-07.md#c44bf6c31cc1fc) — PT-BR pendente
+- 1 × [Sephiroth, Fallen Hero](../../cartas/parte-07.md#713242a1d42eee) — PT-BR pendente
+- 1 × [Settle the Wreckage](../../cartas/parte-07.md#261686062c69ad) — PT-BR pendente
+- 1 × [Shadowspear](../../cartas/parte-07.md#b2d80e745d1977)
+- 1 × [Sigarda's Aid](../../cartas/parte-07.md#b6f923d7e5dd69) — PT-BR pendente
+- 1 × [Skullclamp](../../cartas/parte-07.md#6f37e8c24bae83)
+- 1 × [Slayers' Stronghold](../../cartas/parte-07.md#3648dd61f2f134) — PT-BR pendente
+- 1 × [Smothering Tithe](../../cartas/parte-07.md#5825b55bf51be0)
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Spire of Industry](../../cartas/parte-07.md#1da96da2ca6371) — PT-BR pendente
+- 1 × [Sram, Senior Edificer](../../cartas/parte-07.md#27c916a7cfa1b4) — PT-BR pendente
+- 1 × [Stoneforge Mystic](../../cartas/parte-08.md#87ceeefe557253) — PT-BR pendente
+- 1 × [Sunforger](../../cartas/parte-08.md#9927eefdcd9576) — PT-BR pendente
+- 1 × [Sungrass Prairie](../../cartas/parte-08.md#880d97df601b0f) — PT-BR pendente
+- 1 × [Sunpetal Grove](../../cartas/parte-08.md#99e3a2e22470f7) — PT-BR pendente
+- 1 × [Sunscorched Divide](../../cartas/parte-08.md#194bd5a5769de0) — PT-BR pendente
+- 1 × [Sword of the Animist](../../cartas/parte-08.md#bd63907e5128f9) — PT-BR pendente
+- 1 × [Swords to Plowshares](../../cartas/parte-08.md#d31e09c5f0b75a)
+- 1 × [Teferi's Protection](../../cartas/parte-08.md#7085338e658073)
+- 1 × [Tifa, Martial Artist](../../cartas/parte-08.md#e0bf7639d590e7) — PT-BR pendente
+- 1 × [Trailblazer's Boots](../../cartas/parte-08.md#0ad273e95b551f) — PT-BR pendente
+- 1 × [Ultimate Magic: Holy](../../cartas/parte-09.md#2a7fd367d54d9b) — PT-BR pendente
+- 1 × [Ultimate Magic: Meteor](../../cartas/parte-09.md#ba09f5dcb59adc) — PT-BR pendente
+- 1 × [Vandalblast](../../cartas/parte-09.md#14fb04bcad4b5f)
+- 1 × [Vincent, Vengeful Atoner](../../cartas/parte-09.md#aa246a72921419) — PT-BR pendente
+- 1 × [Wear // Tear](../../cartas/parte-09.md#273d45e37f482f) — PT-BR pendente
+- 1 × [Wooded Ridgeline](../../cartas/parte-09.md#70a8ef13cb0cb1) — PT-BR pendente
+- 1 × [Zack Fair](../../cartas/parte-09.md#aa65af17cc83e7) — PT-BR pendente

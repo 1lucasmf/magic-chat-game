@@ -1,0 +1,88 @@
+# Thorin — Companhia dos Anões — v4-tesouros
+
+Desenvolver anões e Tesouros; maximizar bônus de Thorin antes de atacar.
+
+Lista de 100 cartas; 32/82 fichas com descrição PT-BR inicial. O índice compartilhado reúne links para carta original, custo, tipo e descrições disponíveis; as pendências exigem consulta ao Oracle e explicação em português antes da jogada. Não considerar guia final nem usar para sorteio normal.
+
+- 1 × [Thorin, King of Durin's Folk](../../cartas/parte-08.md#7b88071a3f0ce4)
+- 1 × [Battlefield Forge](../../cartas/parte-01.md#dc891ad7260f15) — PT-BR pendente
+- 1 × [Clifftop Retreat](../../cartas/parte-02.md#885a21157733b9) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Dragon-Cursed Halls](../../cartas/parte-03.md#a9529cda278a12) — PT-BR pendente
+- 1 × [Dwarven Mine](../../cartas/parte-03.md#2179b4271ccdb0) — PT-BR pendente
+- 1 × [Furycalm Snarl](../../cartas/parte-04.md#4577a9dbd013eb) — PT-BR pendente
+- 1 × [Iron Hills](../../cartas/parte-05.md#4c0002d077451f) — PT-BR pendente
+- 1 × [Minas Tirith](../../cartas/parte-05.md#3d74667c5f7fba) — PT-BR pendente
+- 1 × [Mines of Moria](../../cartas/parte-05.md#544ba41b565034) — PT-BR pendente
+- 10 × [Mountain](../../cartas/parte-06.md#156193387bc71c)
+- 1 × [Path of Ancestry](../../cartas/parte-06.md#3fdf7423976593) — PT-BR pendente
+- 10 × [Plains](../../cartas/parte-06.md#2f14fd616ff990)
+- 1 × [Radiant Summit](../../cartas/parte-06.md#836e4b753bfe29) — PT-BR pendente
+- 1 × [Rugged Prairie](../../cartas/parte-07.md#e1fb3609063a33) — PT-BR pendente
+- 1 × [Sacred Foundry](../../cartas/parte-07.md#24d8ebb99ebf00) — PT-BR pendente
+- 1 × [Sundown Pass](../../cartas/parte-08.md#6a6bb2846fd1fe) — PT-BR pendente
+- 1 × [The Lonely Mountain](../../cartas/parte-08.md#4837b02f43db07) — PT-BR pendente
+- 1 × [War Room](../../cartas/parte-09.md#69d2909fc5e905) — PT-BR pendente
+- 1 × [Academy Manufactor](../../cartas/parte-01.md#37d0382102c862)
+- 1 × [Aerial Responder](../../cartas/parte-01.md#2c23842492bfc2)
+- 1 × [Akroma's Will](../../cartas/parte-01.md#819c9fa5f2a686)
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Basilisk Collar](../../cartas/parte-01.md#0eaf5a567d5bfb)
+- 1 × [Bilbo's Gambit](../../cartas/parte-01.md#df1ef9ae1f1677) — PT-BR pendente
+- 1 × [Blasphemous Act](../../cartas/parte-01.md#cb16016941adee)
+- 1 × [Bofur, Reliable Guardian // Concerted Care](../../cartas/parte-01.md#45f1f7c34e9740) — PT-BR pendente
+- 1 × [Boros Charm](../../cartas/parte-01.md#0e7c6391dc4595) — PT-BR pendente
+- 1 × [Boros Signet](../../cartas/parte-01.md#85461e4d82700a) — PT-BR pendente
+- 1 × [Chandra's Ignition](../../cartas/parte-02.md#c28ddd478a3a00)
+- 1 × [Dáin Ironfoot](../../cartas/parte-03.md#f0033d1f9dde7e) — PT-BR pendente
+- 1 × [Dáin of the Ancient Halls](../../cartas/parte-03.md#58d72e5a3ca603) — PT-BR pendente
+- 1 × [Dáin's Company](../../cartas/parte-03.md#93ff5e7a2d686d) — PT-BR pendente
+- 1 × [Diamond Pick-Axe](../../cartas/parte-02.md#3deccaad1110c8) — PT-BR pendente
+- 1 × [Dori, Bearer of Friends](../../cartas/parte-03.md#01b342fc0c5e88) — PT-BR pendente
+- 1 × [Farewell](../../cartas/parte-03.md#438a61d455f73a)
+- 1 × [Fíli and Kíli, Joyous](../../cartas/parte-04.md#255a5a7fca1f4e) — PT-BR pendente
+- 1 × [Fíli the Pathfinder](../../cartas/parte-04.md#3440024a88a6d1) — PT-BR pendente
+- 1 × [Flawless Maneuver](../../cartas/parte-03.md#d6d7af327c34c1)
+- 1 × [Flowering of the White Tree](../../cartas/parte-03.md#172df5f68e9a07) — PT-BR pendente
+- 1 × [Generous Gift](../../cartas/parte-04.md#8a51d244301502)
+- 1 × [Get Lost](../../cartas/parte-04.md#33545401b66940) — PT-BR pendente
+- 1 × [Gimli of the Glittering Caves](../../cartas/parte-04.md#31704f84ce889f) — PT-BR pendente
+- 1 × [Giott, King of the Dwarves](../../cartas/parte-04.md#010a542fd978b9) — PT-BR pendente
+- 1 × [Gleaming Splendor](../../cartas/parte-04.md#a504963466b4b4) — PT-BR pendente
+- 1 × [Glóin, Dwarf Emissary](../../cartas/parte-04.md#08af46fd6cd331) — PT-BR pendente
+- 1 × [Gwaihir, Greatest of the Eagles](../../cartas/parte-04.md#d251fef4858331) — PT-BR pendente
+- 1 × [Hammers of Moradin](../../cartas/parte-04.md#d57e3ad0385b96) — PT-BR pendente
+- 1 × [Idol of Oblivion](../../cartas/parte-04.md#5a83ca5b220a04)
+- 1 × [Iron Hills Blacksmith](../../cartas/parte-05.md#b495b5c2ffb152) — PT-BR pendente
+- 1 × [Kíli the Resourceful](../../cartas/parte-05.md#96cfb986a2cb29) — PT-BR pendente
+- 1 × [Land Tax](../../cartas/parte-05.md#4f13a0400cfc77)
+- 1 × [Magda, Brazen Outlaw](../../cartas/parte-05.md#794c01ce8baaa6)
+- 1 × [Mithril Coat](../../cartas/parte-05.md#5f00fb275e50c4) — PT-BR pendente
+- 1 × [Orcrist, Goblin-cleaver](../../cartas/parte-06.md#2c59586b96a0d7) — PT-BR pendente
+- 1 × [Ori, Plate Stacker](../../cartas/parte-06.md#e4b79d23acf6e9) — PT-BR pendente
+- 1 × [Path to Exile](../../cartas/parte-06.md#65ca43b75cb533)
+- 1 × [Plundering Barbarian](../../cartas/parte-06.md#21d10c7d7fccda) — PT-BR pendente
+- 1 × [Professional Face-Breaker](../../cartas/parte-06.md#0fa1a78bb2724a)
+- 1 × [Relic of Legends](../../cartas/parte-06.md#156601bf637e88)
+- 1 × [Rising of the Day](../../cartas/parte-07.md#68df9b2d730fd0) — PT-BR pendente
+- 1 × [Roaming Throne](../../cartas/parte-07.md#668b94d57e5404)
+- 1 × [Settle the Wreckage](../../cartas/parte-07.md#261686062c69ad) — PT-BR pendente
+- 1 × [Shadowspear](../../cartas/parte-07.md#b2d80e745d1977)
+- 1 × [Shared Animosity](../../cartas/parte-07.md#f564c4aa8a56bc)
+- 1 × [Skullclamp](../../cartas/parte-07.md#6f37e8c24bae83)
+- 1 × [Smaug the Magnificent](../../cartas/parte-07.md#d7050ea43ad340) — PT-BR pendente
+- 1 × [Smothering Tithe](../../cartas/parte-07.md#5825b55bf51be0)
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Springleaf Drum](../../cartas/parte-07.md#1219e8412c70e2)
+- 1 × [Swords to Plowshares](../../cartas/parte-08.md#d31e09c5f0b75a)
+- 1 × [Talisman of Conviction](../../cartas/parte-08.md#0ee67a0d037616) — PT-BR pendente
+- 1 × [Tataru Taru](../../cartas/parte-08.md#7477ebe03aa0a8) — PT-BR pendente
+- 1 × [Teferi's Protection](../../cartas/parte-08.md#7085338e658073)
+- 1 × [The Misty Mountains Cold](../../cartas/parte-08.md#2eab7dd316096a) — PT-BR pendente
+- 1 × [The Reaver Cleaver](../../cartas/parte-08.md#d1f81b1f7c518a)
+- 1 × [Thorin Oakenshield](../../cartas/parte-08.md#e352861b473aed) — PT-BR pendente
+- 1 × [Thorin, Company's Leader](../../cartas/parte-08.md#7928655a2e4f69) — PT-BR pendente
+- 1 × [Vandalblast](../../cartas/parte-09.md#14fb04bcad4b5f)
+- 1 × [Wear // Tear](../../cartas/parte-09.md#273d45e37f482f) — PT-BR pendente
+- 1 × [Winds of Abandon](../../cartas/parte-09.md#a662c93c2dc97f) — PT-BR pendente
+- 1 × [Xorn](../../cartas/parte-09.md#34986afd9246c3)

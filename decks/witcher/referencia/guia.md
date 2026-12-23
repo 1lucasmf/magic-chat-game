@@ -1,0 +1,98 @@
+# The Witcher — Chevill — referencia
+
+Marcar alvos, eliminar ameaças, gerar cartas/vida e converter valor em perda de vida.
+
+Lista de 100 cartas; 12/92 fichas com descrição PT-BR inicial. O índice compartilhado reúne links para carta original, custo, tipo e descrições disponíveis; as pendências exigem consulta ao Oracle e explicação em português antes da jogada. Não considerar guia final nem usar para sorteio normal.
+
+- 1 × [Chevill, Bane of Monsters](../../cartas/parte-02.md#0f544e5349755c)
+- 1 × [Avatar of Woe](../../cartas/parte-01.md#f739f7f9050599) — PT-BR pendente
+- 1 × [Bloodletter of Aclazotz](../../cartas/parte-01.md#cfc29677af571b) — PT-BR pendente
+- 1 × [Bounty Hunter](../../cartas/parte-01.md#c26c4c53932bf7) — PT-BR pendente
+- 1 × [Dina, Soul Steeper](../../cartas/parte-02.md#fbe7f0811a8377) — PT-BR pendente
+- 1 × [Enduring Tenacity](../../cartas/parte-03.md#6406a489a1ba8a) — PT-BR pendente
+- 1 × [Fandaniel, Telophoroi Ascian](../../cartas/parte-03.md#b7a4015b07cf5e) — PT-BR pendente
+- 1 × [Freestrider Lookout](../../cartas/parte-03.md#dda6a4c9b71721) — PT-BR pendente
+- 1 × [Generous Patron](../../cartas/parte-04.md#9c3100fba51605) — PT-BR pendente
+- 1 × [Gixian Puppeteer](../../cartas/parte-04.md#4d7f9a67e441fe) — PT-BR pendente
+- 1 × [Kraven the Hunter](../../cartas/parte-05.md#11eae40141c916) — PT-BR pendente
+- 1 × [Melancholic Poet](../../cartas/parte-05.md#839e3ea78a90ad) — PT-BR pendente
+- 1 × [Morbid Opportunist](../../cartas/parte-05.md#51053e1216fa31) — PT-BR pendente
+- 1 × [Roaming Throne](../../cartas/parte-07.md#668b94d57e5404)
+- 1 × [Sproutback Trudge](../../cartas/parte-07.md#4aba38f041929b) — PT-BR pendente
+- 1 × [Termination Facilitator](../../cartas/parte-08.md#b6b1a3aedf7937) — PT-BR pendente
+- 1 × [Tivash, Gloom Summoner](../../cartas/parte-08.md#cadc5954862568) — PT-BR pendente
+- 1 × [Ulvenwald Tracker](../../cartas/parte-09.md#5800e45131e73a) — PT-BR pendente
+- 1 × [Vito, Thorn of the Dusk Rose](../../cartas/parte-09.md#b248d2632ffd29) — PT-BR pendente
+- 1 × [Witherbloom Apprentice](../../cartas/parte-09.md#ecacc09bc119fa) — PT-BR pendente
+- 1 × [Animist's Might](../../cartas/parte-01.md#9d3a87b8c19b04) — PT-BR pendente
+- 1 × [Blizzard Brawl](../../cartas/parte-01.md#016a50f5837ceb) — PT-BR pendente
+- 1 × [Broken Bond](../../cartas/parte-02.md#cd6094e4fa47e6) — PT-BR pendente
+- 1 × [Caravan Vigil](../../cartas/parte-02.md#23b88d27bfc44a) — PT-BR pendente
+- 1 × [Contest of Claws](../../cartas/parte-02.md#680512f591fc9f) — PT-BR pendente
+- 1 × [Devouring Tendrils](../../cartas/parte-02.md#0218904f9adcfa) — PT-BR pendente
+- 1 × [Feed the Swarm](../../cartas/parte-03.md#ce7aebea83226b) — PT-BR pendente
+- 1 × [Fell](../../cartas/parte-03.md#78235676a1763c) — PT-BR pendente
+- 1 × [Green Sun's Zenith](../../cartas/parte-04.md#f5a589fbd470c0) — PT-BR pendente
+- 1 × [Hard-Hitting Question](../../cartas/parte-04.md#ad63d426733f14) — PT-BR pendente
+- 1 × [Horrific Assault](../../cartas/parte-04.md#13972791c85d9a) — PT-BR pendente
+- 1 × [Nature's Way](../../cartas/parte-06.md#0c184bbdc52a48) — PT-BR pendente
+- 1 × [Reanimate](../../cartas/parte-06.md#a36cc99b9a226e) — PT-BR pendente
+- 1 × [Bite Down](../../cartas/parte-01.md#52cca2ece443cf) — PT-BR pendente
+- 1 × [Go for the Throat](../../cartas/parte-04.md#f1dbcbd9f3b7ad) — PT-BR pendente
+- 1 × [Infernal Grasp](../../cartas/parte-05.md#ee258cbf6f42c3) — PT-BR pendente
+- 1 × [Malakir Rebirth // Malakir Mire](../../cartas/parte-05.md#770cbe91c371ca) — PT-BR pendente
+- 1 × [Master's Rebuke](../../cartas/parte-05.md#93978185f6e78f) — PT-BR pendente
+- 1 × [Nature's Claim](../../cartas/parte-06.md#a68992e64e45f9) — PT-BR pendente
+- 1 × [Ram Through](../../cartas/parte-06.md#0b63c7fac628c6) — PT-BR pendente
+- 1 × [Revitalizing Repast // Old-Growth Grove](../../cartas/parte-07.md#5667dedbb0b696) — PT-BR pendente
+- 1 × [Rushed Rebirth](../../cartas/parte-07.md#c6ef7bab8e2e37) — PT-BR pendente
+- 1 × [Sheoldred's Edict](../../cartas/parte-07.md#0537ff0c43b1a0) — PT-BR pendente
+- 1 × [Snuff Out](../../cartas/parte-07.md#a76d225f21670c) — PT-BR pendente
+- 1 × [Tamiyo's Safekeeping](../../cartas/parte-08.md#1747431874c1a5) — PT-BR pendente
+- 1 × [Tear Asunder](../../cartas/parte-08.md#46d7aee2eeffff) — PT-BR pendente
+- 1 × [Dismember](../../cartas/parte-02.md#1933eca51193d2)
+- 1 × [Tyvar's Stand](../../cartas/parte-09.md#82e49968501549) — PT-BR pendente
+- 1 × [Alhammarret's Archive](../../cartas/parte-01.md#d0bacd5774ceff) — PT-BR pendente
+- 1 × [Bolas's Citadel](../../cartas/parte-01.md#b745282d3bfbbe) — PT-BR pendente
+- 1 × [Bounty Board](../../cartas/parte-01.md#307f72bcba53a0) — PT-BR pendente
+- 1 × [Champion's Helm](../../cartas/parte-02.md#53d1d5816583cb) — PT-BR pendente
+- 1 × [Chrome Mox](../../cartas/parte-02.md#929e4769801486)
+- 1 × [Hammer of Nazahn](../../cartas/parte-04.md#3f9f48dd96c8ae) — PT-BR pendente
+- 1 × [Mithril Coat](../../cartas/parte-05.md#5f00fb275e50c4) — PT-BR pendente
+- 1 × [Pathway Arrows](../../cartas/parte-06.md#fcdf77133a382b) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Swiftfoot Boots](../../cartas/parte-08.md#09c37b804fa55b)
+- 1 × [Viridian Longbow](../../cartas/parte-09.md#718ffcfab37d80) — PT-BR pendente
+- 1 × [Defense of the Heart](../../cartas/parte-02.md#b397b67dd53db2) — PT-BR pendente
+- 1 × [Nowhere to Run](../../cartas/parte-06.md#22b1b4ed24a40f) — PT-BR pendente
+- 1 × [Sanguine Bond](../../cartas/parte-07.md#767a6bddd3246d) — PT-BR pendente
+- 1 × [Sylvan Library](../../cartas/parte-08.md#e593d8769998ed) — PT-BR pendente
+- 1 × [Utopia Sprawl](../../cartas/parte-09.md#e8ec3b4a3d0e00) — PT-BR pendente
+- 1 × [Wild Growth](../../cartas/parte-09.md#fdaf49692be1ba) — PT-BR pendente
+- 1 × [Adventurer's Inn](../../cartas/parte-01.md#c64c1750fafb4c) — PT-BR pendente
+- 1 × [Arcane Lighthouse](../../cartas/parte-01.md#b4a079d07288fb) — PT-BR pendente
+- 1 × [Ancient Tomb](../../cartas/parte-01.md#a85aa23cb59bbe)
+- 1 × [Bojuka Bog](../../cartas/parte-01.md#44be88f7146dd5)
+- 1 × [Bayou](../../cartas/parte-01.md#60c2bfeede919a) — PT-BR pendente
+- 1 × [Boseiju, Who Endures](../../cartas/parte-01.md#f8bf6fdacf95dc) — PT-BR pendente
+- 1 × [Cavern of Souls](../../cartas/parte-02.md#b1fe81644aaf3a) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Demolition Field](../../cartas/parte-02.md#5e7377c09a4ae3) — PT-BR pendente
+- 1 × [Detection Tower](../../cartas/parte-02.md#5d4c4531de5b23) — PT-BR pendente
+- 1 × [Gemstone Caverns](../../cartas/parte-04.md#4897970528d5b5)
+- 1 × [Golgari Rot Farm](../../cartas/parte-04.md#873ac21b4f04ec) — PT-BR pendente
+- 1 × [Homeward Path](../../cartas/parte-04.md#c9f0e0bdc26e33)
+- 1 × [Myriad Landscape](../../cartas/parte-06.md#d90e8c95bab03f) — PT-BR pendente
+- 1 × [Overgrown Tomb](../../cartas/parte-06.md#65f798ce32761e) — PT-BR pendente
+- 1 × [Prismatic Vista](../../cartas/parte-06.md#e9c1079de48773) — PT-BR pendente
+- 1 × [Radiant Fountain](../../cartas/parte-06.md#cdde265ca64e92) — PT-BR pendente
+- 1 × [Reliquary Tower](../../cartas/parte-06.md#64cb7a875ce0e9) — PT-BR pendente
+- 6 × [Snow-Covered Forest](../../cartas/parte-07.md#3cd2c4e1002ef6) — PT-BR pendente
+- 4 × [Snow-Covered Swamp](../../cartas/parte-07.md#9b655446e6a0bd) — PT-BR pendente
+- 1 × [Takenuma, Abandoned Mire](../../cartas/parte-08.md#cfc7ba8833095c) — PT-BR pendente
+- 1 × [Urborg, Tomb of Yawgmoth](../../cartas/parte-09.md#85ed36ba5a446f)
+- 1 × [Twilight Mire](../../cartas/parte-09.md#c7d008087145aa) — PT-BR pendente
+- 1 × [Tyrite Sanctum](../../cartas/parte-09.md#9a5796a10097ed) — PT-BR pendente
+- 1 × [Underground Mortuary](../../cartas/parte-09.md#78258ce9684599) — PT-BR pendente
+- 1 × [Undergrowth Stadium](../../cartas/parte-09.md#f35f581eee7282) — PT-BR pendente
+- 1 × [Verdant Catacombs](../../cartas/parte-09.md#2ca0d695306c94) — PT-BR pendente

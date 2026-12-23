@@ -1,0 +1,99 @@
+# Leonardo & Michelangelo — original
+
+Pressão de criaturas e sinergias de crescimento; estratégia fina a revisar.
+
+Lista de 100 cartas; 20/93 fichas com descrição PT-BR inicial. O índice compartilhado reúne links para carta original, custo, tipo e descrições disponíveis; as pendências exigem consulta ao Oracle e explicação em português antes da jogada. Não considerar guia final nem usar para sorteio normal.
+
+- 1 × [Leonardo, the Balance](../../cartas/parte-05.md#46096ad912026f) — PT-BR pendente
+- 1 × [Michelangelo, the Heart](../../cartas/parte-05.md#cd41ff190c5e8f) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [City of Brass](../../cartas/parte-02.md#153a2f7d95b9f9) — PT-BR pendente
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 4 × [Forest](../../cartas/parte-03.md#eed88b3afe90b7)
+- 2 × [Plains](../../cartas/parte-06.md#2f14fd616ff990)
+- 2 × [Island](../../cartas/parte-05.md#730f5017a47fd1)
+- 2 × [Swamp](../../cartas/parte-08.md#0410aab66e3f48)
+- 2 × [Mountain](../../cartas/parte-06.md#156193387bc71c)
+- 1 × [Escape Tunnel](../../cartas/parte-03.md#b8c1539fae99be) — PT-BR pendente
+- 1 × [Ash Barrens](../../cartas/parte-01.md#3ae1b075b21205) — PT-BR pendente
+- 1 × [Evolving Wilds](../../cartas/parte-03.md#49c1e20252b0a0)
+- 1 × [Vibrant Cityscape](../../cartas/parte-09.md#9732a1824818e0) — PT-BR pendente
+- 1 × [Fabled Passage](../../cartas/parte-03.md#55aaa0a80e18ad) — PT-BR pendente
+- 1 × [Hidden Hideout](../../cartas/parte-04.md#1e49d50a90e23f) — PT-BR pendente
+- 1 × [Big Apple, 3 a.m.](../../cartas/parte-01.md#f9148a3128a58a) — PT-BR pendente
+- 1 × [Path of Ancestry](../../cartas/parte-06.md#3fdf7423976593) — PT-BR pendente
+- 1 × [Turtle Lair](../../cartas/parte-09.md#11b48c29761e97) — PT-BR pendente
+- 1 × [Grand Coliseum](../../cartas/parte-04.md#e6d35f1c2e8c5d) — PT-BR pendente
+- 1 × [Dragonskull Summit](../../cartas/parte-03.md#a0569e101edc2f) — PT-BR pendente
+- 1 × [Spire Garden](../../cartas/parte-07.md#14556acca585ca) — PT-BR pendente
+- 1 × [Undergrowth Stadium](../../cartas/parte-09.md#f35f581eee7282) — PT-BR pendente
+- 1 × [Badlands](../../cartas/parte-01.md#537894febfce7b) — PT-BR pendente
+- 1 × [Bayou](../../cartas/parte-01.md#60c2bfeede919a) — PT-BR pendente
+- 1 × [Plateau](../../cartas/parte-06.md#fa5172d8e857c8) — PT-BR pendente
+- 1 × [Savannah](../../cartas/parte-07.md#f7906b794aedf7) — PT-BR pendente
+- 1 × [Scrubland](../../cartas/parte-07.md#b7e7e159bbec1b) — PT-BR pendente
+- 1 × [Taiga](../../cartas/parte-08.md#796a5feb9a8461) — PT-BR pendente
+- 1 × [Tropical Island](../../cartas/parte-09.md#4bb194ffb739fa) — PT-BR pendente
+- 1 × [Tundra](../../cartas/parte-09.md#4c6fadb496cd4f) — PT-BR pendente
+- 1 × [Underground Sea](../../cartas/parte-09.md#94f3fc87d01f54) — PT-BR pendente
+- 1 × [Volcanic Island](../../cartas/parte-09.md#82f9973a492d14) — PT-BR pendente
+- 1 × [Gaea's Cradle](../../cartas/parte-04.md#1e3d341ea718cf)
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Assassin's Trophy](../../cartas/parte-01.md#1e51dd4905c40b) — PT-BR pendente
+- 1 × [Wave Goodbye](../../cartas/parte-09.md#d8017583f9a62f) — PT-BR pendente
+- 1 × [High Score](../../cartas/parte-04.md#8e24f42b0ab6b1) — PT-BR pendente
+- 1 × [Leatherhead, Iron Gator](../../cartas/parte-05.md#d2920c73ca80b2) — PT-BR pendente
+- 1 × [Cultivate](../../cartas/parte-02.md#63c35d567c2776)
+- 1 × [Chromatic Lantern](../../cartas/parte-02.md#aab7131272c3d8) — PT-BR pendente
+- 1 × [Irma, Part-Time Mutant](../../cartas/parte-05.md#20537c850b6c01) — PT-BR pendente
+- 1 × [Donatello, the Brains](../../cartas/parte-03.md#0fb97ce9fd29f3) — PT-BR pendente
+- 1 × [Vigor](../../cartas/parte-09.md#2ee18f3fbc8e97) — PT-BR pendente
+- 1 × [Super Combo](../../cartas/parte-08.md#5ee68fdc3ee6ff) — PT-BR pendente
+- 1 × [Splinter, the Mentor](../../cartas/parte-07.md#e117e093556285) — PT-BR pendente
+- 1 × [Corpsejack Menace](../../cartas/parte-02.md#31b58ccb09cc3d) — PT-BR pendente
+- 1 × [Rocksteady, Mutant Marauder](../../cartas/parte-07.md#0a025da4aea1b7) — PT-BR pendente
+- 1 × [Biogenic Ooze](../../cartas/parte-01.md#c6543d190bf4dc) — PT-BR pendente
+- 1 × [Mona Lisa, Science Geek](../../cartas/parte-05.md#86db324f7a9c5c) — PT-BR pendente
+- 1 × [Lita, Little Orphan Amphibian](../../cartas/parte-05.md#d252b7a037ac01) — PT-BR pendente
+- 1 × [Raphael, the Muscle](../../cartas/parte-06.md#df358ce4060b69) — PT-BR pendente
+- 1 × [Shredder, Shadow Master](../../cartas/parte-07.md#e347e654503346) — PT-BR pendente
+- 1 × [Swift Demise](../../cartas/parte-08.md#016e11b1e5981b) — PT-BR pendente
+- 1 × [Steelbane Hydra](../../cartas/parte-07.md#d24b75f6c44e2b) — PT-BR pendente
+- 1 × [Exploding Barrel](../../cartas/parte-03.md#0ae5d6f586a298) — PT-BR pendente
+- 1 × [Blasphemous Act](../../cartas/parte-01.md#cb16016941adee)
+- 1 × [Double Jump // Flying Kick](../../cartas/parte-03.md#225dbaa091ee50) — PT-BR pendente
+- 1 × [Continue?](../../cartas/parte-02.md#5c21be5ac90305) — PT-BR pendente
+- 1 × [Together Forever](../../cartas/parte-08.md#8f4f6335bd174f) — PT-BR pendente
+- 1 × [Everything Pizza](../../cartas/parte-03.md#7169e10739ac5d) — PT-BR pendente
+- 1 × [Lessons from Life](../../cartas/parte-05.md#9008b885964176) — PT-BR pendente
+- 1 × [Vanquish the Horde](../../cartas/parte-09.md#7a010438a6136d) — PT-BR pendente
+- 1 × [Voracious Hydra](../../cartas/parte-09.md#427a786a135f9f) — PT-BR pendente
+- 1 × [Here Comes a New Hero!](../../cartas/parte-04.md#d1db490e96ce22) — PT-BR pendente
+- 1 × [Heroes in a Half Shell](../../cartas/parte-04.md#daebaabeb2b1a7) — PT-BR pendente
+- 1 × [Smothering Tithe](../../cartas/parte-07.md#5825b55bf51be0)
+- 1 × [Danny Pink](../../cartas/parte-02.md#1fa2b2c3965a71) — PT-BR pendente
+- 1 × [Tendershoot Dryad](../../cartas/parte-08.md#61b8e760a5bf96) — PT-BR pendente
+- 1 × [Hardened Scales](../../cartas/parte-04.md#a6c696db17f95a) — PT-BR pendente
+- 1 × [Rhystic Study](../../cartas/parte-07.md#5cd80293cd01cd)
+- 1 × [Shalai and Hallar](../../cartas/parte-07.md#5f07a85d929cc8) — PT-BR pendente
+- 1 × [Kami of Whispered Hopes](../../cartas/parte-05.md#7f3ac7d10d7d28) — PT-BR pendente
+- 1 × [Illustrious Wanderglyph](../../cartas/parte-04.md#fe70bc4f827f30) — PT-BR pendente
+- 1 × [Champion of Lambholt](../../cartas/parte-02.md#7809f1d46c2c81) — PT-BR pendente
+- 1 × [Heroic Intervention](../../cartas/parte-04.md#00e8ef64e1e4c6)
+- 1 × [Uncivil Unrest](../../cartas/parte-09.md#ecda35f6eba803) — PT-BR pendente
+- 1 × [Birds of Paradise](../../cartas/parte-01.md#def916d3d653a2)
+- 1 × [Charismatic Conqueror](../../cartas/parte-02.md#6ab0967f49242f) — PT-BR pendente
+- 1 × [Inspiring Call](../../cartas/parte-05.md#03bdbe8063b426) — PT-BR pendente
+- 1 × [Herald of Secret Streams](../../cartas/parte-04.md#1c6eface2a0b0e) — PT-BR pendente
+- 1 × [Mikey & Leo, Chaos & Order](../../cartas/parte-05.md#5950ebeb258f94) — PT-BR pendente
+- 1 × [Swords to Plowshares](../../cartas/parte-08.md#d31e09c5f0b75a)
+- 1 × [Finale of Devastation](../../cartas/parte-03.md#71135dc087c8f5) — PT-BR pendente
+- 1 × [Tireless Provisioner](../../cartas/parte-08.md#f59add2508ef8c) — PT-BR pendente
+- 1 × [Esper Sentinel](../../cartas/parte-03.md#fd293b2339cef4) — PT-BR pendente
+- 1 × [Mystic Remora](../../cartas/parte-06.md#edea8b7e5c506b) — PT-BR pendente
+- 1 × [Flawless Maneuver](../../cartas/parte-03.md#d6d7af327c34c1)
+- 1 × [The Ozolith](../../cartas/parte-08.md#e20995d34d4724) — PT-BR pendente
+- 1 × [Conclave Mentor](../../cartas/parte-02.md#6d87e97f2d9655) — PT-BR pendente
+- 1 × [Winding Constrictor](../../cartas/parte-09.md#b2f72bb3d26d91) — PT-BR pendente
+- 1 × [Craterhoof Behemoth](../../cartas/parte-02.md#4364ba3e2bd975)

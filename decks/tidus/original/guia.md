@@ -1,0 +1,105 @@
+# Tidus — Counter Blitz — original
+
+Marcadores +1/+1, proliferação, evasão e proteção.
+
+Lista de 100 cartas; 20/99 fichas com descrição PT-BR inicial. O índice compartilhado reúne links para carta original, custo, tipo e descrições disponíveis; as pendências exigem consulta ao Oracle e explicação em português antes da jogada. Não considerar guia final nem usar para sorteio normal.
+
+- 1 × [Tidus, Yuna's Guardian](../../cartas/parte-08.md#ef708a81b8aa70) — PT-BR pendente
+- 1 × [Adarkar Wastes](../../cartas/parte-01.md#ad38dfbbd0e76b) — PT-BR pendente
+- 1 × [Arid Mesa](../../cartas/parte-01.md#5b2a7226270531) — PT-BR pendente
+- 1 × [Boseiju, Who Endures](../../cartas/parte-01.md#f8bf6fdacf95dc) — PT-BR pendente
+- 1 × [Bountiful Promenade](../../cartas/parte-01.md#0c241c44afbfb1) — PT-BR pendente
+- 1 × [Breeding Pool](../../cartas/parte-02.md#5040c1ea9eeecb) — PT-BR pendente
+- 1 × [Brushland](../../cartas/parte-02.md#ddd7666433eeea) — PT-BR pendente
+- 1 × [City of Brass](../../cartas/parte-02.md#153a2f7d95b9f9) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 1 × [Flooded Strand](../../cartas/parte-03.md#ae097565cf792b) — PT-BR pendente
+- 2 × [Forest](../../cartas/parte-03.md#eed88b3afe90b7)
+- 1 × [Hallowed Fountain](../../cartas/parte-04.md#77cefb2936a8f8) — PT-BR pendente
+- 1 × [Island](../../cartas/parte-05.md#730f5017a47fd1)
+- 1 × [Lush Portico](../../cartas/parte-05.md#e1727c8ee84f4c) — PT-BR pendente
+- 1 × [Mana Confluence](../../cartas/parte-05.md#944f46ba75ec68) — PT-BR pendente
+- 1 × [Marsh Flats](../../cartas/parte-05.md#37ed79d4754810) — PT-BR pendente
+- 1 × [Misty Rainforest](../../cartas/parte-05.md#d84830c5fe5e0e) — PT-BR pendente
+- 1 × [Otawara, Soaring City](../../cartas/parte-06.md#4652b3804e9dbd) — PT-BR pendente
+- 1 × [Plains](../../cartas/parte-06.md#2f14fd616ff990)
+- 1 × [Polluted Delta](../../cartas/parte-06.md#773781aec29225) — PT-BR pendente
+- 1 × [Reflecting Pool](../../cartas/parte-06.md#df17b77efd4755) — PT-BR pendente
+- 1 × [Rejuvenating Springs](../../cartas/parte-06.md#1b3ce67dc634ab) — PT-BR pendente
+- 1 × [Savannah](../../cartas/parte-07.md#f7906b794aedf7) — PT-BR pendente
+- 1 × [Scalding Tarn](../../cartas/parte-07.md#0ede2bee690a00) — PT-BR pendente
+- 1 × [Sea of Clouds](../../cartas/parte-07.md#7ab6941821c343) — PT-BR pendente
+- 1 × [Spara's Headquarters](../../cartas/parte-07.md#c228d7f7a00b58) — PT-BR pendente
+- 1 × [Temple Garden](../../cartas/parte-08.md#8fbf782091a5b5) — PT-BR pendente
+- 1 × [Tropical Island](../../cartas/parte-09.md#4bb194ffb739fa) — PT-BR pendente
+- 1 × [Tundra](../../cartas/parte-09.md#4c6fadb496cd4f) — PT-BR pendente
+- 1 × [Verdant Catacombs](../../cartas/parte-09.md#2ca0d695306c94) — PT-BR pendente
+- 1 × [Walking Ballista](../../cartas/parte-09.md#d51220053d748e) — PT-BR pendente
+- 1 × [Windswept Heath](../../cartas/parte-09.md#b9023cd491942e) — PT-BR pendente
+- 1 × [Wooded Foothills](../../cartas/parte-09.md#c2350b46595c20) — PT-BR pendente
+- 1 × [Yavimaya Coast](../../cartas/parte-09.md#2445887053e58f) — PT-BR pendente
+- 1 × [An Offer You Can't Refuse](../../cartas/parte-01.md#dec87fe514b314) — PT-BR pendente
+- 1 × [Avacyn's Pilgrim](../../cartas/parte-01.md#fe94544e094094)
+- 1 × [Birds of Paradise](../../cartas/parte-01.md#def916d3d653a2)
+- 1 × [Delighted Halfling](../../cartas/parte-02.md#f395c35569bb67)
+- 1 × [Esper Sentinel](../../cartas/parte-03.md#fd293b2339cef4) — PT-BR pendente
+- 1 × [Flusterstorm](../../cartas/parte-03.md#f64b7f623571c7) — PT-BR pendente
+- 1 × [Green Sun's Zenith](../../cartas/parte-04.md#f5a589fbd470c0) — PT-BR pendente
+- 1 × [Guide of Souls](../../cartas/parte-04.md#73baf3301ef359) — PT-BR pendente
+- 1 × [Hardened Scales](../../cartas/parte-04.md#a6c696db17f95a) — PT-BR pendente
+- 1 × [Llanowar Elves](../../cartas/parte-05.md#d82a41f206ded7)
+- 1 × [Mikaeus, the Lunarch](../../cartas/parte-05.md#d1006295e27302) — PT-BR pendente
+- 1 × [Mystic Remora](../../cartas/parte-06.md#edea8b7e5c506b) — PT-BR pendente
+- 1 × [Nature's Claim](../../cartas/parte-06.md#a68992e64e45f9) — PT-BR pendente
+- 1 × [Noble Hierarch](../../cartas/parte-06.md#180fdc03f8a571) — PT-BR pendente
+- 1 × [Path to Exile](../../cartas/parte-06.md#65ca43b75cb533)
+- 1 × [Pongify](../../cartas/parte-06.md#365c0e5835ef30) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Swan Song](../../cartas/parte-08.md#ed443794cf6a97) — PT-BR pendente
+- 1 × [Swords to Plowshares](../../cartas/parte-08.md#d31e09c5f0b75a)
+- 1 × [Tamiyo's Safekeeping](../../cartas/parte-08.md#1747431874c1a5) — PT-BR pendente
+- 1 × [The Ozolith](../../cartas/parte-08.md#e20995d34d4724) — PT-BR pendente
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Badgermole Cub](../../cartas/parte-01.md#6609ec908d79ee) — PT-BR pendente
+- 1 × [Bristly Bill, Spine Sower](../../cartas/parte-02.md#5508e911e86f3a) — PT-BR pendente
+- 1 × [Conclave Mentor](../../cartas/parte-02.md#6d87e97f2d9655) — PT-BR pendente
+- 1 × [Cyclonic Rift](../../cartas/parte-02.md#c560fa3006abcf)
+- 1 × [Dovin's Veto](../../cartas/parte-03.md#a272d861e73a69) — PT-BR pendente
+- 1 × [Duskshell Crawler](../../cartas/parte-03.md#c11c94361b9795) — PT-BR pendente
+- 1 × [Eladamri's Call](../../cartas/parte-03.md#804bca7f1b3ff5) — PT-BR pendente
+- 1 × [Finale of Devastation](../../cartas/parte-03.md#71135dc087c8f5) — PT-BR pendente
+- 1 × [Get Lost](../../cartas/parte-04.md#33545401b66940) — PT-BR pendente
+- 1 × [Grateful Apparition](../../cartas/parte-04.md#a9655811a6c833) — PT-BR pendente
+- 1 × [Gyre Sage](../../cartas/parte-04.md#a08390f5c75300) — PT-BR pendente
+- 1 × [Heroic Intervention](../../cartas/parte-04.md#00e8ef64e1e4c6)
+- 1 × [Incubation Druid](../../cartas/parte-05.md#d4ff10c039928b) — PT-BR pendente
+- 1 × [Innkeeper's Talent](../../cartas/parte-05.md#c25b3cb65c2a2f) — PT-BR pendente
+- 1 × [Ledger Shredder](../../cartas/parte-05.md#d535034fb2ec5c) — PT-BR pendente
+- 1 × [Luminarch Aspirant](../../cartas/parte-05.md#57c5eed1e3e728) — PT-BR pendente
+- 1 × [Nature's Lore](../../cartas/parte-06.md#c68918ff5ddda6)
+- 1 × [Ozolith, the Shattered Spire](../../cartas/parte-06.md#b49a9808bc0c7f) — PT-BR pendente
+- 1 × [Sphere Grid](../../cartas/parte-07.md#a6ecc46791e2b9) — PT-BR pendente
+- 1 × [Three Visits](../../cartas/parte-08.md#1a3c3fd4578e98)
+- 1 × [Abzan Falconer](../../cartas/parte-01.md#a0749bea14dd33) — PT-BR pendente
+- 1 × [Branching Evolution](../../cartas/parte-02.md#c7cbedc212192d) — PT-BR pendente
+- 1 × [Champion of Lambholt](../../cartas/parte-02.md#7809f1d46c2c81) — PT-BR pendente
+- 1 × [Evolution Sage](../../cartas/parte-03.md#60c1f989dfcfb4) — PT-BR pendente
+- 1 × [Fierce Guardianship](../../cartas/parte-03.md#e9e2cd1399ba7d)
+- 1 × [Inspiring Call](../../cartas/parte-05.md#03bdbe8063b426) — PT-BR pendente
+- 1 × [Kami of Whispered Hopes](../../cartas/parte-05.md#7f3ac7d10d7d28) — PT-BR pendente
+- 1 × [Kodama of the West Tree](../../cartas/parte-05.md#a17f1768656965) — PT-BR pendente
+- 1 × [Kutzil, Malamet Exemplar](../../cartas/parte-05.md#743f413166fea7) — PT-BR pendente
+- 1 × [Managorger Hydra](../../cartas/parte-05.md#452e00ff9762d2) — PT-BR pendente
+- 1 × [Rhystic Study](../../cartas/parte-07.md#5cd80293cd01cd)
+- 1 × [Rikku, Resourceful Guardian](../../cartas/parte-07.md#a4961090196384) — PT-BR pendente
+- 1 × [Rishkar, Peema Renegade](../../cartas/parte-07.md#859fe6c8222d05) — PT-BR pendente
+- 1 × [Akroma's Will](../../cartas/parte-01.md#819c9fa5f2a686)
+- 1 × [Clever Concealment](../../cartas/parte-02.md#36d013d09f0cd3) — PT-BR pendente
+- 1 × [Danny Pink](../../cartas/parte-02.md#1fa2b2c3965a71) — PT-BR pendente
+- 1 × [Felidar Retreat](../../cartas/parte-03.md#61b01de47672e8) — PT-BR pendente
+- 1 × [Forgotten Ancient](../../cartas/parte-03.md#728f000e6fcc60) — PT-BR pendente
+- 1 × [Herald of Secret Streams](../../cartas/parte-04.md#1c6eface2a0b0e) — PT-BR pendente
+- 1 × [Sovereign Okinec Ahau](../../cartas/parte-07.md#92bcdd49981763) — PT-BR pendente
+- 1 × [Damning Verdict](../../cartas/parte-02.md#36cf6cbfb92ce5) — PT-BR pendente
+- 1 × [Kalonian Hydra](../../cartas/parte-05.md#b61910c7a0ba13) — PT-BR pendente

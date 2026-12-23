@@ -1,0 +1,81 @@
+# Ghalta — Primal Hunger — original
+
+Acelerar criaturas grandes, reduzir o custo do comandante e atacar com atropelar.
+
+Lista de 100 cartas; 22/75 fichas com descrição PT-BR inicial. O índice compartilhado reúne links para carta original, custo, tipo e descrições disponíveis; as pendências exigem consulta ao Oracle e explicação em português antes da jogada. Não considerar guia final nem usar para sorteio normal.
+
+- 1 × [Ghalta, Primal Hunger](../../cartas/parte-04.md#dadd43767377a9)
+- 26 × [Forest](../../cartas/parte-03.md#eed88b3afe90b7)
+- 1 × [Boseiju, Who Endures](../../cartas/parte-01.md#f8bf6fdacf95dc) — PT-BR pendente
+- 1 × [Yavimaya, Cradle of Growth](../../cartas/parte-09.md#331874056fc531) — PT-BR pendente
+- 1 × [Castle Garenbrig](../../cartas/parte-02.md#70ca4925cbebec) — PT-BR pendente
+- 1 × [Nykthos, Shrine to Nyx](../../cartas/parte-06.md#54c8192579a416) — PT-BR pendente
+- 1 × [Mosswort Bridge](../../cartas/parte-06.md#2452a0cce10753) — PT-BR pendente
+- 1 × [War Room](../../cartas/parte-09.md#69d2909fc5e905) — PT-BR pendente
+- 1 × [Shifting Woodland](../../cartas/parte-07.md#1bc50438744645) — PT-BR pendente
+- 1 × [Lair of the Hydra](../../cartas/parte-05.md#0cfa5b8761e1e5) — PT-BR pendente
+- 1 × [Arbor Elf](../../cartas/parte-01.md#43159ca1f5db2e) — PT-BR pendente
+- 1 × [Birds of Paradise](../../cartas/parte-01.md#def916d3d653a2)
+- 1 × [Elvish Mystic](../../cartas/parte-03.md#f403e088703dec)
+- 1 × [Fyndhorn Elves](../../cartas/parte-04.md#38295b1fca589a) — PT-BR pendente
+- 1 × [Llanowar Elves](../../cartas/parte-05.md#d82a41f206ded7)
+- 1 × [Delighted Halfling](../../cartas/parte-02.md#f395c35569bb67)
+- 1 × [Allosaurus Shepherd](../../cartas/parte-01.md#27e1a1ce236da1) — PT-BR pendente
+- 1 × [Haywire Mite](../../cartas/parte-04.md#dec83c4ac3c8ce) — PT-BR pendente
+- 1 × [Fanatic of Rhonas](../../cartas/parte-03.md#87969c12b8a505) — PT-BR pendente
+- 1 × [Badgermole Cub](../../cartas/parte-01.md#6609ec908d79ee) — PT-BR pendente
+- 1 × [Lupine Prototype](../../cartas/parte-05.md#bff87e8aaba4ca) — PT-BR pendente
+- 1 × [Scavenging Ooze](../../cartas/parte-07.md#27e4248ccc3eed) — PT-BR pendente
+- 1 × [Quirion Ranger](../../cartas/parte-06.md#cfbc5cb33c142f) — PT-BR pendente
+- 1 × [Selvala, Heart of the Wilds](../../cartas/parte-07.md#4522bac2eea9ee) — PT-BR pendente
+- 1 × [Steel Leaf Champion](../../cartas/parte-07.md#5621da8ba8b077) — PT-BR pendente
+- 1 × [Regal Imperiosaur](../../cartas/parte-06.md#459e5546bc644b) — PT-BR pendente
+- 1 × [Rhonas the Indomitable](../../cartas/parte-07.md#528ced6aa9012b) — PT-BR pendente
+- 1 × [Pugnacious Hammerskull](../../cartas/parte-06.md#8a29bc6a859063) — PT-BR pendente
+- 1 × [Llanowar Tribe](../../cartas/parte-05.md#029400609bf422) — PT-BR pendente
+- 1 × [Eternal Witness](../../cartas/parte-03.md#91520e91c76d4a) — PT-BR pendente
+- 1 × [Endurance](../../cartas/parte-03.md#98c8abf84e23ff) — PT-BR pendente
+- 1 × [Reclamation Sage](../../cartas/parte-06.md#7dc4c23e727d9d)
+- 1 × [Goreclaw, Terror of Qal Sisma](../../cartas/parte-04.md#6dc68e265e196b) — PT-BR pendente
+- 1 × [Surrak, the Hunt Caller](../../cartas/parte-08.md#ab071ddc642f68) — PT-BR pendente
+- 1 × [Beast Whisperer](../../cartas/parte-01.md#75f2c088bf7599) — PT-BR pendente
+- 1 × [Toski, Bearer of Secrets](../../cartas/parte-08.md#6f3e6a5b66638b) — PT-BR pendente
+- 1 × [Ohran Frostfang](../../cartas/parte-06.md#9916d6a1abf06f)
+- 1 × [Elder Gargaroth](../../cartas/parte-03.md#622d469742d8f7)
+- 1 × [Defiler of Vigor](../../cartas/parte-02.md#e4cad69b9d60cd) — PT-BR pendente
+- 1 × [Surrak and Goreclaw](../../cartas/parte-08.md#6513c057c9fb4b) — PT-BR pendente
+- 1 × [Kogla, the Titan Ape](../../cartas/parte-05.md#28bbe94da7ca05) — PT-BR pendente
+- 1 × [Disciple of Freyalise](../../cartas/parte-02.md#81f8141aeec546) — PT-BR pendente
+- 1 × [Ghalta, Stampede Tyrant](../../cartas/parte-04.md#3ebf0c0bb4ecf2) — PT-BR pendente
+- 1 × [Craterhoof Behemoth](../../cartas/parte-02.md#4364ba3e2bd975)
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Lightning Greaves](../../cartas/parte-05.md#540d3bc44c567c)
+- 1 × [Swiftfoot Boots](../../cartas/parte-08.md#09c37b804fa55b)
+- 1 × [Tangleweave Armor](../../cartas/parte-08.md#4c62a00dbd91dc) — PT-BR pendente
+- 1 × [The Great Henge](../../cartas/parte-08.md#8015c9d2043157) — PT-BR pendente
+- 1 × [Wild Growth](../../cartas/parte-09.md#fdaf49692be1ba) — PT-BR pendente
+- 1 × [Utopia Sprawl](../../cartas/parte-09.md#e8ec3b4a3d0e00) — PT-BR pendente
+- 1 × [Survival of the Fittest](../../cartas/parte-08.md#0b8e942e652fe0)
+- 1 × [Garruk's Uprising](../../cartas/parte-04.md#a4322b5ca73016)
+- 1 × [Greater Good](../../cartas/parte-04.md#49e8f09a55ba98) — PT-BR pendente
+- 1 × [Unnatural Growth](../../cartas/parte-09.md#7fd90206bcfd03) — PT-BR pendente
+- 1 × [Concordant Crossroads](../../cartas/parte-02.md#bed17a59d9659b) — PT-BR pendente
+- 1 × [Worldly Tutor](../../cartas/parte-09.md#7ef6df161d2e2c)
+- 1 × [Veil of Summer](../../cartas/parte-09.md#119d06415131e5) — PT-BR pendente
+- 1 × [Tamiyo's Safekeeping](../../cartas/parte-08.md#1747431874c1a5) — PT-BR pendente
+- 1 × [Tyvar's Stand](../../cartas/parte-09.md#82e49968501549) — PT-BR pendente
+- 1 × [Heroic Intervention](../../cartas/parte-04.md#00e8ef64e1e4c6)
+- 1 × [Force of Vigor](../../cartas/parte-03.md#a5230d4bd3128a) — PT-BR pendente
+- 1 × [Nature's Claim](../../cartas/parte-06.md#a68992e64e45f9) — PT-BR pendente
+- 1 × [Beast Within](../../cartas/parte-01.md#44681e1384584e)
+- 1 × [Ram Through](../../cartas/parte-06.md#0b63c7fac628c6) — PT-BR pendente
+- 1 × [Return of the Wildspeaker](../../cartas/parte-06.md#f35bf49251a8ff)
+- 1 × [Berserk](../../cartas/parte-01.md#08bd7cbf4b138e) — PT-BR pendente
+- 1 × [Green Sun's Zenith](../../cartas/parte-04.md#f5a589fbd470c0) — PT-BR pendente
+- 1 × [Finale of Devastation](../../cartas/parte-03.md#71135dc087c8f5) — PT-BR pendente
+- 1 × [Natural Order](../../cartas/parte-06.md#16cc1154e106b5)
+- 1 × [Nature's Lore](../../cartas/parte-06.md#c68918ff5ddda6)
+- 1 × [Overwhelming Stampede](../../cartas/parte-06.md#5c1872e7d06f48)
+- 1 × [Rishkar's Expertise](../../cartas/parte-07.md#c812804d6531fb) — PT-BR pendente
+- 1 × [Bridgeworks Battle](../../cartas/parte-02.md#e2afe6186f001d) — PT-BR pendente
+- 1 × [Majestic Genesis](../../cartas/parte-05.md#7adde2c314518c) — PT-BR pendente

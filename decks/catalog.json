@@ -1,5 +1,2589 @@
 {
   "version": "0.4.0",
-  "entries": [],
-  "status": "Sem decks completos cadastrados. Importar lista real ou Average Deck do EDHREC; validar antes de sortear."
+  "entries": [
+    {
+      "id": "cloud",
+      "version": "precon-original",
+      "name": "Cloud — Limit Break",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Cloud, Ex-SOLDIER"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 17,
+        "distinct_count": 94,
+        "collection_role": "owned_or_in_testing",
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": 2,
+      "sha256": "e3cb78ec737d3754af46a51ce50a88b51b86419162abd46fdded1c41e6d07204",
+      "colors": [
+        "W",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Final Fantasy VII"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "equipment",
+        "voltron",
+        "treasure",
+        "artifacts",
+        "extra_combat"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "commander_damage"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Equipar atacantes, gerar cartas e Tesouros com Cloud e pressionar no combate.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/cloud/precon-original/deck.txt",
+      "manifest_json": "decks/cloud/precon-original/deck.json",
+      "guide_md": "decks/cloud/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista original reconstruída exatamente pela reversão das quatro trocas documentadas da lista física; comparação integral com exportação oficial pendente. Fonte pública: https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "17/94 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "cloud",
+      "version": "precon-4-trocas",
+      "name": "Cloud — Limit Break",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Cloud, Ex-SOLDIER"
+      ],
+      "origin_type": "precon_upgraded",
+      "source_type": "list",
+      "source_url": "https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 19,
+        "distinct_count": 94,
+        "collection_role": "owned_or_in_testing"
+      },
+      "source_bracket": 2,
+      "sha256": "b0adc2802ce9e34efea86711cb87b5c162645fb5702b74109d3ba2406c9e7129",
+      "colors": [
+        "W",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Final Fantasy VII"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "equipment",
+        "voltron",
+        "treasure",
+        "artifacts",
+        "extra_combat"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "commander_damage"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Equipar atacantes, gerar cartas e Tesouros com Cloud e pressionar no combate.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/cloud/precon-4-trocas/deck.txt",
+      "manifest_json": "decks/cloud/precon-4-trocas/deck.json",
+      "guide_md": "decks/cloud/precon-4-trocas/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23. Fonte pública: https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "Versão preferencial para consulta e revisão, não equivale a lista elegível para sorteio.",
+          "19/94 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "cloud",
+      "version": "fisico-reforcado",
+      "name": "Cloud — Limit Break",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Cloud, Ex-SOLDIER"
+      ],
+      "origin_type": "precon_upgraded",
+      "source_type": "list",
+      "source_url": "https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 23,
+        "distinct_count": 94,
+        "collection_role": "owned_or_in_testing"
+      },
+      "source_bracket": 3,
+      "sha256": "ca4f9bd174c6a9412443ccb70d70c124d1bd5b1818a2d3246d831415c668ba23",
+      "colors": [
+        "W",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Final Fantasy VII"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "equipment",
+        "voltron",
+        "treasure",
+        "artifacts",
+        "extra_combat"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "commander_damage"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Teferi's Protection": [
+            "disruption"
+          ],
+          "Jeska's Will": [
+            "resource_advantage"
+          ],
+          "Smothering Tithe": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Equipar atacantes, gerar cartas e Tesouros com Cloud e pressionar no combate.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/cloud/fisico-reforcado/deck.txt",
+      "manifest_json": "decks/cloud/fisico-reforcado/deck.json",
+      "guide_md": "decks/cloud/fisico-reforcado/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23. Fonte pública: https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "23/94 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "cloud",
+      "version": "b3-v1",
+      "name": "Cloud — Limit Break",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Cloud, Ex-SOLDIER"
+      ],
+      "origin_type": "precon_upgraded",
+      "source_type": "list",
+      "source_url": "https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 21,
+        "distinct_count": 94,
+        "collection_role": "owned_or_in_testing"
+      },
+      "source_bracket": 3,
+      "sha256": "62811620dd7896862cf5b276e65a1872cb1681a1a986cc09cd6468e072f3773b",
+      "colors": [
+        "W",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Final Fantasy VII"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "equipment",
+        "voltron",
+        "treasure",
+        "artifacts",
+        "extra_combat"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "commander_damage"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Teferi's Protection": [
+            "disruption"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Equipar atacantes, gerar cartas e Tesouros com Cloud e pressionar no combate.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/cloud/b3-v1/deck.txt",
+      "manifest_json": "decks/cloud/b3-v1/deck.json",
+      "guide_md": "decks/cloud/b3-v1/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23. Fonte pública: https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "21/94 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "cloud",
+      "version": "edhrec-elite-v1",
+      "name": "Cloud — Limit Break",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Cloud, Ex-SOLDIER"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 27,
+        "distinct_count": 97,
+        "collection_role": "owned_or_in_testing"
+      },
+      "source_bracket": 3,
+      "sha256": "3e06e1412195facb5d7cfde8f2fca3af6199c31c2ee442f3bdb576966b3e6069",
+      "colors": [
+        "W",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Final Fantasy VII"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "equipment",
+        "voltron",
+        "treasure",
+        "artifacts",
+        "extra_combat"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "commander_damage"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Teferi's Protection": [
+            "disruption"
+          ],
+          "Jeska's Will": [
+            "resource_advantage"
+          ],
+          "Smothering Tithe": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Equipar atacantes, gerar cartas e Tesouros com Cloud e pressionar no combate.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/cloud/edhrec-elite-v1/deck.txt",
+      "manifest_json": "decks/cloud/edhrec-elite-v1/deck.json",
+      "guide_md": "decks/cloud/edhrec-elite-v1/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista salva com referência EDHREC e ajustes próprios; não é importação Average Deck confirmada.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "27/97 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "cloud",
+      "version": "edhrec-elite-v2",
+      "name": "Cloud — Limit Break",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Cloud, Ex-SOLDIER"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 25,
+        "distinct_count": 97,
+        "collection_role": "owned_or_in_testing"
+      },
+      "source_bracket": 3,
+      "sha256": "675425e338f9b1d0212e242b1452752da57ddfd4fe3fe8d1f2fb25e40104b697",
+      "colors": [
+        "W",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Final Fantasy VII"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "equipment",
+        "voltron",
+        "treasure",
+        "artifacts",
+        "extra_combat"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "commander_damage"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Teferi's Protection": [
+            "disruption"
+          ],
+          "Jeska's Will": [
+            "resource_advantage"
+          ],
+          "Smothering Tithe": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Equipar atacantes, gerar cartas e Tesouros com Cloud e pressionar no combate.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/cloud/edhrec-elite-v2/deck.txt",
+      "manifest_json": "decks/cloud/edhrec-elite-v2/deck.json",
+      "guide_md": "decks/cloud/edhrec-elite-v2/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista salva com referência EDHREC e ajustes próprios; não é importação Average Deck confirmada.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "25/97 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "thorin",
+      "version": "base-100",
+      "name": "Thorin — Companhia dos Anões",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Thorin, King of Durin's Folk"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 17,
+        "distinct_count": 83,
+        "collection_role": "owned_or_in_testing"
+      },
+      "source_bracket": null,
+      "sha256": "77a1a6ab53cddafa5a6031214b040029ffa21dc112548d0c7bfe148284c0eb81",
+      "colors": [
+        "W",
+        "R"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "tribal",
+        "treasure",
+        "artifacts",
+        "tokens",
+        "legends"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": null,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Desenvolver anões e Tesouros; maximizar bônus de Thorin antes de atacar.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/thorin/base-100/deck.txt",
+      "manifest_json": "decks/thorin/base-100/deck.json",
+      "guide_md": "decks/thorin/base-100/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "Lista de 108 do vendedor não é deck jogável; preservada fora desta importação; esta versão é a redução de 100 já salva.",
+          "17/83 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "thorin",
+      "version": "moderado-v1",
+      "name": "Thorin — Companhia dos Anões",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Thorin, King of Durin's Folk"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 21,
+        "distinct_count": 82,
+        "collection_role": "owned_or_in_testing"
+      },
+      "source_bracket": 3,
+      "sha256": "d0e1fa9680a9efe685148786c34d534fd366c52cca9c527ead7d9566401817d0",
+      "colors": [
+        "W",
+        "R"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "tribal",
+        "treasure",
+        "artifacts",
+        "tokens",
+        "legends"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Teferi's Protection": [
+            "disruption"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Desenvolver anões e Tesouros; maximizar bônus de Thorin antes de atacar.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/thorin/moderado-v1/deck.txt",
+      "manifest_json": "decks/thorin/moderado-v1/deck.json",
+      "guide_md": "decks/thorin/moderado-v1/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "21/82 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "thorin",
+      "version": "moderado-v2",
+      "name": "Thorin — Companhia dos Anões",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Thorin, King of Durin's Folk"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 21,
+        "distinct_count": 82,
+        "collection_role": "owned_or_in_testing"
+      },
+      "source_bracket": 3,
+      "sha256": "4e973408516adb7dd7e8712e8e11a8ffc9af133070ad29c078891923d97d45fc",
+      "colors": [
+        "W",
+        "R"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "tribal",
+        "treasure",
+        "artifacts",
+        "tokens",
+        "legends"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Teferi's Protection": [
+            "disruption"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Desenvolver anões e Tesouros; maximizar bônus de Thorin antes de atacar.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/thorin/moderado-v2/deck.txt",
+      "manifest_json": "decks/thorin/moderado-v2/deck.json",
+      "guide_md": "decks/thorin/moderado-v2/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "21/82 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "thorin",
+      "version": "elite-v3",
+      "name": "Thorin — Companhia dos Anões",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Thorin, King of Durin's Folk"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 26,
+        "distinct_count": 82,
+        "collection_role": "owned_or_in_testing"
+      },
+      "source_bracket": 3,
+      "sha256": "84f6b42766314ad33aeb7eed98194b1f3f13a958d23c69eb4cf97f33959b8c41",
+      "colors": [
+        "W",
+        "R"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "tribal",
+        "treasure",
+        "artifacts",
+        "tokens",
+        "legends"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Farewell": [
+            "disruption"
+          ],
+          "Teferi's Protection": [
+            "disruption"
+          ],
+          "Smothering Tithe": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Desenvolver anões e Tesouros; maximizar bônus de Thorin antes de atacar.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/thorin/elite-v3/deck.txt",
+      "manifest_json": "decks/thorin/elite-v3/deck.json",
+      "guide_md": "decks/thorin/elite-v3/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "26/82 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "thorin",
+      "version": "v3-impresso",
+      "name": "Thorin — Companhia dos Anões",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Thorin, King of Durin's Folk"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 24,
+        "distinct_count": 82,
+        "collection_role": "owned_or_in_testing"
+      },
+      "source_bracket": 3,
+      "sha256": "fb2ea45b2547daed16593b1a6e9fcb70d89dc6cc8c23292e9893dc8a1dd4ed9e",
+      "colors": [
+        "W",
+        "R"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "tribal",
+        "treasure",
+        "artifacts",
+        "tokens",
+        "legends"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Teferi's Protection": [
+            "disruption"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Desenvolver anões e Tesouros; maximizar bônus de Thorin antes de atacar.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/thorin/v3-impresso/deck.txt",
+      "manifest_json": "decks/thorin/v3-impresso/deck.json",
+      "guide_md": "decks/thorin/v3-impresso/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "24/82 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "thorin",
+      "version": "v4-tesouros",
+      "name": "Thorin — Companhia dos Anões",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Thorin, King of Durin's Folk"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 32,
+        "distinct_count": 82,
+        "collection_role": "owned_or_in_testing"
+      },
+      "source_bracket": 3,
+      "sha256": "cb6f512ac4c256093b6612af80fceac3b570f605e74b1f6c4213ee70f3587bab",
+      "colors": [
+        "W",
+        "R"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "tribal",
+        "treasure",
+        "artifacts",
+        "tokens",
+        "legends"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Farewell": [
+            "disruption"
+          ],
+          "Teferi's Protection": [
+            "disruption"
+          ],
+          "Smothering Tithe": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Desenvolver anões e Tesouros; maximizar bônus de Thorin antes de atacar.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/thorin/v4-tesouros/deck.txt",
+      "manifest_json": "decks/thorin/v4-tesouros/deck.json",
+      "guide_md": "decks/thorin/v4-tesouros/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "Versão preferencial para consulta e revisão, não equivale a lista elegível para sorteio.",
+          "32/82 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "radagast",
+      "version": "base",
+      "name": "Radagast — Conselho dos Magos",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Radagast, Wizard of Wilds"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 23,
+        "distinct_count": 77,
+        "collection_role": "owned_or_in_testing"
+      },
+      "source_bracket": 3,
+      "sha256": "fb7075c8cde8721ef6686926c0e6fd484a925859fbff112924aee49c5ef4ce50",
+      "colors": [
+        "U",
+        "G"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "ramp",
+      "secondary_styles": [
+        "midrange",
+        "control"
+      ],
+      "tags": [
+        "tokens",
+        "stompy",
+        "big_mana"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "The One Ring": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Acelerar, conjurar mágicas caras, produzir feras/pássaros; preservar interação.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/radagast/base/deck.txt",
+      "manifest_json": "decks/radagast/base/deck.json",
+      "guide_md": "decks/radagast/base/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "23/77 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "radagast",
+      "version": "elite-v1",
+      "name": "Radagast — Conselho dos Magos",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Radagast, Wizard of Wilds"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 42,
+        "distinct_count": 88,
+        "collection_role": "owned_or_in_testing"
+      },
+      "source_bracket": 3,
+      "sha256": "5286d9db9f89019e60949ac1ebcf82dd5b0b0440b0afa11ce057d09d5ffd8cba",
+      "colors": [
+        "U",
+        "G"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "ramp",
+      "secondary_styles": [
+        "midrange",
+        "control"
+      ],
+      "tags": [
+        "tokens",
+        "stompy",
+        "big_mana"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Cyclonic Rift": [
+            "disruption"
+          ],
+          "Rhystic Study": [
+            "resource_advantage"
+          ],
+          "The One Ring": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Acelerar, conjurar mágicas caras, produzir feras/pássaros; preservar interação.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/radagast/elite-v1/deck.txt",
+      "manifest_json": "decks/radagast/elite-v1/deck.json",
+      "guide_md": "decks/radagast/elite-v1/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "42/88 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "radagast",
+      "version": "elite-v2",
+      "name": "Radagast — Conselho dos Magos",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Radagast, Wizard of Wilds"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 42,
+        "distinct_count": 88,
+        "collection_role": "owned_or_in_testing"
+      },
+      "source_bracket": 3,
+      "sha256": "684773a80ab8a93e95ddf976fab23c0a327decc90f9c8d95b0070b6ac3a4b1a3",
+      "colors": [
+        "U",
+        "G"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "ramp",
+      "secondary_styles": [
+        "midrange",
+        "control"
+      ],
+      "tags": [
+        "tokens",
+        "stompy",
+        "big_mana"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Cyclonic Rift": [
+            "disruption"
+          ],
+          "Rhystic Study": [
+            "resource_advantage"
+          ],
+          "The One Ring": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Acelerar, conjurar mágicas caras, produzir feras/pássaros; preservar interação.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/radagast/elite-v2/deck.txt",
+      "manifest_json": "decks/radagast/elite-v2/deck.json",
+      "guide_md": "decks/radagast/elite-v2/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "Versão preferencial para consulta e revisão, não equivale a lista elegível para sorteio.",
+          "42/88 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "terra",
+      "version": "precon-original",
+      "name": "Terra — Revival Trance",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Terra, Herald of Hope"
+      ],
+      "origin_type": "precon",
+      "source_type": "list",
+      "source_url": "https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 10,
+        "distinct_count": 93,
+        "collection_role": "owned_or_in_testing",
+        "precon_comparison": "pending_official_export"
+      },
+      "source_bracket": 2,
+      "sha256": "6445061422cd8cd0c11555d0dee4ebe3f33991ca4f052cb235acfa40b69def7d",
+      "colors": [
+        "W",
+        "B",
+        "R"
+      ],
+      "themes": [
+        "Final Fantasy VI"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "reanimator",
+        "graveyard",
+        "self_mill",
+        "aristocrats"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {},
+        "game_changer_count": 0,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 1,
+        "strategic_bracket": 2,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Alimentar cemitério e usar dano de Terra para reanimar criaturas pequenas.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/terra/precon-original/deck.txt",
+      "manifest_json": "decks/terra/precon-original/deck.json",
+      "guide_md": "decks/terra/precon-original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista salva como oficial de lançamento; comparação integral com exportação oficial pendente. Fonte pública: https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "Versão preferencial para consulta e revisão, não equivale a lista elegível para sorteio.",
+          "10/93 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "terra",
+      "version": "b3-v1",
+      "name": "Terra — Revival Trance",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Terra, Herald of Hope"
+      ],
+      "origin_type": "precon_upgraded",
+      "source_type": "list",
+      "source_url": "https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 11,
+        "distinct_count": 93,
+        "collection_role": "owned_or_in_testing"
+      },
+      "source_bracket": 3,
+      "sha256": "a459da8f7d28d1193828a58b9f9e54e849ca99c66c6aacc9348b15e36072e3a3",
+      "colors": [
+        "W",
+        "B",
+        "R"
+      ],
+      "themes": [
+        "Final Fantasy VI"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "reanimator",
+        "graveyard",
+        "self_mill",
+        "aristocrats"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Entomb": [
+            "tutors"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Alimentar cemitério e usar dano de Terra para reanimar criaturas pequenas.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/terra/b3-v1/deck.txt",
+      "manifest_json": "decks/terra/b3-v1/deck.json",
+      "guide_md": "decks/terra/b3-v1/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23. Fonte pública: https://magic.wizards.com/en/news/announcements/final-fantasy-commander-decklists",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "11/93 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "smaug",
+      "version": "original",
+      "name": "Smaug — O Impenetrável",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Smaug the Impenetrable"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 20,
+        "distinct_count": 82,
+        "collection_role": "planned_or_reference"
+      },
+      "source_bracket": null,
+      "sha256": "c2f51bfa8678dc49d4fcc9627c097beeadb874a43fbc9c29f098b4faf5fc50a6",
+      "colors": [
+        "B",
+        "R"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "ramp",
+        "combo"
+      ],
+      "tags": [
+        "treasure",
+        "artifacts",
+        "burn",
+        "big_mana"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "burn",
+        "combat",
+        "other"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Demonic Tutor": [
+            "tutors"
+          ],
+          "Jeska's Will": [
+            "resource_advantage"
+          ],
+          "The One Ring": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 4,
+        "strategic_bracket": null,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)",
+          "two_card_combo"
+        ],
+        "unknown_traits": [
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Converter dano não de combate em Tesouros e finalizar com dano ou mana abundante.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/smaug/original/deck.txt",
+      "manifest_json": "decks/smaug/original/deck.json",
+      "guide_md": "decks/smaug/original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "Lista original contém Blazing Sunsteel, sinergia de dano repetido; versão B3 substitui a carta.",
+          "20/82 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "smaug",
+      "version": "b3-v1",
+      "name": "Smaug — O Impenetrável",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Smaug the Impenetrable"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 20,
+        "distinct_count": 82,
+        "collection_role": "planned_or_reference"
+      },
+      "source_bracket": 3,
+      "sha256": "fe616214178b6d60df729777367055cfe2345934f5871cda02f8251611255e11",
+      "colors": [
+        "B",
+        "R"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "ramp",
+        "combo"
+      ],
+      "tags": [
+        "treasure",
+        "artifacts",
+        "burn",
+        "big_mana"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "burn",
+        "combat",
+        "other"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Demonic Tutor": [
+            "tutors"
+          ],
+          "Jeska's Will": [
+            "resource_advantage"
+          ],
+          "The One Ring": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Converter dano não de combate em Tesouros e finalizar com dano ou mana abundante.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/smaug/b3-v1/deck.txt",
+      "manifest_json": "decks/smaug/b3-v1/deck.json",
+      "guide_md": "decks/smaug/b3-v1/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "Versão preferencial para consulta e revisão, não equivale a lista elegível para sorteio.",
+          "20/82 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "rohan",
+      "version": "b3-v1",
+      "name": "Riders of Rohan",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Éowyn, Shieldmaiden"
+      ],
+      "origin_type": "precon_upgraded",
+      "source_type": "list",
+      "source_url": "https://magic.wizards.com/pt-BR/news/announcements/the-lord-of-the-rings-tales-of-middle-earth-commander-decklists",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 15,
+        "distinct_count": 84,
+        "collection_role": "planned_or_reference"
+      },
+      "source_bracket": 3,
+      "sha256": "cda36141183a2d58666aac2a019990240db615dad316cc5de778a2da34c9e089",
+      "colors": [
+        "W",
+        "U",
+        "R"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "aggro",
+      "secondary_styles": [
+        "midrange"
+      ],
+      "tags": [
+        "tribal",
+        "tokens",
+        "extra_combat",
+        "legends"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Teferi's Protection": [
+            "disruption"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Humanos, fichas de cavaleiros, monarca e combates adicionais.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/rohan/b3-v1/deck.txt",
+      "manifest_json": "decks/rohan/b3-v1/deck.json",
+      "guide_md": "decks/rohan/b3-v1/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23. Fonte pública: https://magic.wizards.com/pt-BR/news/announcements/the-lord-of-the-rings-tales-of-middle-earth-commander-decklists",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "Versão preferencial para consulta e revisão, não equivale a lista elegível para sorteio.",
+          "15/84 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "avengers",
+      "version": "b3-v1",
+      "name": "Avengers Assemble",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Captain America, Team Leader"
+      ],
+      "origin_type": "precon_upgraded",
+      "source_type": "list",
+      "source_url": "https://magic.wizards.com/en/news/announcements/marvel-super-heroes-commander-decklists",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 16,
+        "distinct_count": 87,
+        "collection_role": "planned_or_reference"
+      },
+      "source_bracket": 3,
+      "sha256": "4187e9865fa49bf29b80781671eef94d031d81ae4933d07f0c0ebc1b7b836343",
+      "colors": [
+        "W",
+        "U",
+        "R"
+      ],
+      "themes": [
+        "Marvel"
+      ],
+      "primary_style": "aggro",
+      "secondary_styles": [
+        "midrange"
+      ],
+      "tags": [
+        "tribal",
+        "legends",
+        "counters"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Teferi's Protection": [
+            "disruption"
+          ],
+          "Rhystic Study": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 2,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "2 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Produzir pressão com Heróis e lendárias, marcadores e ataques.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/avengers/b3-v1/deck.txt",
+      "manifest_json": "decks/avengers/b3-v1/deck.json",
+      "guide_md": "decks/avengers/b3-v1/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23. Fonte pública: https://magic.wizards.com/en/news/announcements/marvel-super-heroes-commander-decklists",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "Versão preferencial para consulta e revisão, não equivale a lista elegível para sorteio.",
+          "16/87 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "hulk",
+      "version": "b3-v1",
+      "name": "Hulk-Ramp — Fúria Gama",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Bruce Banner // The Incredible Hulk"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 31,
+        "distinct_count": 87,
+        "collection_role": "planned_or_reference"
+      },
+      "source_bracket": 3,
+      "sha256": "33838127db76ae7934ec724d7e82d66e3558dce2ae42a1d9e72c1846357b08fb",
+      "colors": [
+        "U",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Marvel"
+      ],
+      "primary_style": "ramp",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "stompy",
+        "big_mana",
+        "extra_combat",
+        "counters"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "commander_damage"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Worldly Tutor": [
+            "tutors"
+          ],
+          "Rhystic Study": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 2,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "2 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Acelerar, transformar Hulk e usar dano controlado para combates adicionais.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/hulk/b3-v1/deck.txt",
+      "manifest_json": "decks/hulk/b3-v1/deck.json",
+      "guide_md": "decks/hulk/b3-v1/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "Versão preferencial para consulta e revisão, não equivale a lista elegível para sorteio.",
+          "31/87 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "fangorn",
+      "version": "base",
+      "name": "Fangorn — Pastores de Árvores",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Fangorn, Tree Shepherd"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 19,
+        "distinct_count": 72,
+        "collection_role": "planned_or_reference"
+      },
+      "source_bracket": 3,
+      "sha256": "cf75fbc1246b9a0e2335057a3dc9c7334e67925673fe03c7f6ba0c009c87f65b",
+      "colors": [
+        "G"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "ramp",
+      "secondary_styles": [
+        "midrange"
+      ],
+      "tags": [
+        "tribal",
+        "stompy",
+        "big_mana"
+      ],
+      "pace": "long",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "The One Ring": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Acumular mana verde atacando com Ents e conjurar ameaças grandes.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/fangorn/base/deck.txt",
+      "manifest_json": "decks/fangorn/base/deck.json",
+      "guide_md": "decks/fangorn/base/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "Módulo mono-verde independente; não misturar com Radagast Simic.",
+          "Versão preferencial para consulta e revisão, não equivale a lista elegível para sorteio.",
+          "19/72 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "witcher",
+      "version": "referencia",
+      "name": "The Witcher — Chevill",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Chevill, Bane of Monsters"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": "https://moxfield.com/decks/wsJUcweZ50qmIjQopN---A",
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 12,
+        "distinct_count": 92,
+        "collection_role": "planned_or_reference",
+        "normalized_aliases": {
+          "Malakir Rebirth / Malakir Mire": "Malakir Rebirth // Malakir Mire",
+          "Revitalizing Repast / Old-Growth Grove": "Revitalizing Repast // Old-Growth Grove",
+          "'Tis But a Scratch!": "Dismember",
+          "Balin's Tomb": "Ancient Tomb",
+          "Barrow-Downs": "Bojuka Bog",
+          "Green Dragon Inn": "Homeward Path",
+          "The Dead Marshes": "Urborg, Tomb of Yawgmoth"
+        }
+      },
+      "source_bracket": 3,
+      "sha256": "3de3f5879e33227b666f7b6c5c6701da5a962aa73df76c80ac051409e27ba500",
+      "colors": [
+        "B",
+        "G"
+      ],
+      "themes": [
+        "The Witcher"
+      ],
+      "primary_style": "control",
+      "secondary_styles": [
+        "midrange"
+      ],
+      "tags": [
+        "lifegain",
+        "aristocrats"
+      ],
+      "pace": "long",
+      "win_conditions": [
+        "drain",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Bolas's Citadel": [
+            "resource_advantage"
+          ],
+          "Ancient Tomb": [
+            "permanent_fast_mana"
+          ],
+          "Chrome Mox": [
+            "permanent_fast_mana"
+          ],
+          "Gemstone Caverns": [
+            "permanent_fast_mana"
+          ]
+        },
+        "game_changer_count": 4,
+        "fast_mana_count": 3,
+        "minimum_by_known_constraints": 4,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "4 Game Changer(s)",
+          "Fast mana ou mais de 3 Game Changers"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Marcar alvos, eliminar ameaças, gerar cartas/vida e converter valor em perda de vida.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/witcher/referencia/deck.txt",
+      "manifest_json": "decks/witcher/referencia/deck.json",
+      "guide_md": "decks/witcher/referencia/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": true,
+        "commander": true,
+        "legality": true,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista integral previamente registrada, recuperada em 2026-12-23. Fonte pública: https://moxfield.com/decks/wsJUcweZ50qmIjQopN---A",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "Versão preferencial para consulta e revisão, não equivale a lista elegível para sorteio.",
+          "Nomes normalizados somente para identidade Oracle confirmada: Malakir Rebirth / Malakir Mire → Malakir Rebirth // Malakir Mire; Revitalizing Repast / Old-Growth Grove → Revitalizing Repast // Old-Growth Grove; 'Tis But a Scratch! → Dismember; Balin's Tomb → Ancient Tomb; Barrow-Downs → Bojuka Bog; Green Dragon Inn → Homeward Path; The Dead Marshes → Urborg, Tomb of Yawgmoth",
+          "12/92 fichas PT-BR iniciais; completar e revisar antes de verified."
+        ]
+      }
+    },
+    {
+      "id": "tidus",
+      "version": "original",
+      "name": "Tidus — Counter Blitz",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Tidus, Yuna's Guardian"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 20,
+        "distinct_count": 99,
+        "collection_role": "opponent_reference",
+        "publication": "authorized_anonymized"
+      },
+      "source_bracket": 3,
+      "sha256": "52242b18eca71f8367d2866c5e02adba5a6bc67cc2a312eb4940df15d5725948",
+      "colors": [
+        "W",
+        "U",
+        "G"
+      ],
+      "themes": [
+        "Final Fantasy X"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "counters",
+        "tokens"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Cyclonic Rift": [
+            "disruption"
+          ],
+          "Fierce Guardianship": [
+            "disruption"
+          ],
+          "Rhystic Study": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Marcadores +1/+1, proliferação, evasão e proteção.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/tidus/original/deck.txt",
+      "manifest_json": "decks/tidus/original/deck.json",
+      "guide_md": "decks/tidus/original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista autorizada para publicação, identificação pessoal removida.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "Versão preferencial para consulta e revisão, não equivale a lista elegível para sorteio.",
+          "20/99 fichas PT-BR iniciais; completar e revisar antes de verified.",
+          "Missing commander metadata: Tidus, Yuna's Guardian",
+          "Missing exact Oracle metadata: tidus, yuna's guardian",
+          "Missing exact Oracle metadata: adarkar wastes",
+          "Missing exact Oracle metadata: hallowed fountain",
+          "Missing exact Oracle metadata: lush portico",
+          "Missing exact Oracle metadata: polluted delta",
+          "Missing exact Oracle metadata: sea of clouds",
+          "Missing exact Oracle metadata: spara's headquarters",
+          "Missing exact Oracle metadata: tundra",
+          "Missing exact Oracle metadata: walking ballista",
+          "Missing exact Oracle metadata: an offer you can't refuse",
+          "Missing exact Oracle metadata: flusterstorm",
+          "Missing exact Oracle metadata: guide of souls",
+          "Missing exact Oracle metadata: hardened scales",
+          "Missing exact Oracle metadata: mikaeus, the lunarch",
+          "Missing exact Oracle metadata: mystic remora",
+          "Missing exact Oracle metadata: noble hierarch",
+          "Missing exact Oracle metadata: badgermole cub",
+          "Missing exact Oracle metadata: bristly bill, spine sower",
+          "Missing exact Oracle metadata: conclave mentor",
+          "Missing exact Oracle metadata: dovin's veto",
+          "Missing exact Oracle metadata: duskshell crawler",
+          "Missing exact Oracle metadata: eladamri's call",
+          "Missing exact Oracle metadata: finale of devastation",
+          "Missing exact Oracle metadata: grateful apparition",
+          "Missing exact Oracle metadata: gyre sage",
+          "Missing exact Oracle metadata: incubation druid",
+          "Missing exact Oracle metadata: innkeeper's talent",
+          "Missing exact Oracle metadata: ledger shredder",
+          "Missing exact Oracle metadata: luminarch aspirant",
+          "Missing exact Oracle metadata: ozolith, the shattered spire",
+          "Missing exact Oracle metadata: sphere grid",
+          "Missing exact Oracle metadata: abzan falconer",
+          "Missing exact Oracle metadata: branching evolution",
+          "Missing exact Oracle metadata: champion of lambholt",
+          "Missing exact Oracle metadata: evolution sage",
+          "Missing exact Oracle metadata: fierce guardianship",
+          "Missing exact Oracle metadata: inspiring call",
+          "Missing exact Oracle metadata: kami of whispered hopes",
+          "Missing exact Oracle metadata: kodama of the west tree",
+          "Missing exact Oracle metadata: managorger hydra",
+          "Missing exact Oracle metadata: rikku, resourceful guardian",
+          "Missing exact Oracle metadata: rishkar, peema renegade",
+          "Missing exact Oracle metadata: danny pink",
+          "Missing exact Oracle metadata: felidar retreat",
+          "Missing exact Oracle metadata: forgotten ancient",
+          "Missing exact Oracle metadata: herald of secret streams",
+          "Missing exact Oracle metadata: sovereign okinec ahau",
+          "Missing exact Oracle metadata: damning verdict",
+          "Missing exact Oracle metadata: kalonian hydra"
+        ]
+      }
+    },
+    {
+      "id": "ghalta",
+      "version": "original",
+      "name": "Ghalta — Primal Hunger",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Ghalta, Primal Hunger"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 22,
+        "distinct_count": 75,
+        "collection_role": "opponent_reference",
+        "publication": "authorized_anonymized"
+      },
+      "source_bracket": 3,
+      "sha256": "1d6dc30906e3281ec79ac4b8d352dbfcfe6e12dddc6c1213a43f7581ce7d4457",
+      "colors": [
+        "G"
+      ],
+      "themes": [
+        "Ixalan"
+      ],
+      "primary_style": "ramp",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "stompy",
+        "big_mana"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "commander_damage"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Natural Order": [
+            "tutors"
+          ],
+          "Survival of the Fittest": [
+            "tutors"
+          ],
+          "Worldly Tutor": [
+            "tutors"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Acelerar criaturas grandes, reduzir o custo do comandante e atacar com atropelar.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/ghalta/original/deck.txt",
+      "manifest_json": "decks/ghalta/original/deck.json",
+      "guide_md": "decks/ghalta/original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": true,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista autorizada para publicação, identificação pessoal removida.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "Versão preferencial para consulta e revisão, não equivale a lista elegível para sorteio.",
+          "22/75 fichas PT-BR iniciais; completar e revisar antes de verified.",
+          "Missing exact Oracle metadata: nykthos, shrine to nyx",
+          "Missing exact Oracle metadata: mosswort bridge",
+          "Missing exact Oracle metadata: shifting woodland",
+          "Missing exact Oracle metadata: lair of the hydra",
+          "Missing exact Oracle metadata: fyndhorn elves",
+          "Missing exact Oracle metadata: allosaurus shepherd",
+          "Missing exact Oracle metadata: haywire mite",
+          "Missing exact Oracle metadata: fanatic of rhonas",
+          "Missing exact Oracle metadata: badgermole cub",
+          "Missing exact Oracle metadata: lupine prototype",
+          "Missing exact Oracle metadata: scavenging ooze",
+          "Missing exact Oracle metadata: quirion ranger",
+          "Missing exact Oracle metadata: selvala, heart of the wilds",
+          "Missing exact Oracle metadata: steel leaf champion",
+          "Missing exact Oracle metadata: regal imperiosaur",
+          "Missing exact Oracle metadata: rhonas the indomitable",
+          "Missing exact Oracle metadata: pugnacious hammerskull",
+          "Missing exact Oracle metadata: llanowar tribe",
+          "Missing exact Oracle metadata: eternal witness",
+          "Missing exact Oracle metadata: surrak, the hunt caller",
+          "Missing exact Oracle metadata: beast whisperer",
+          "Missing exact Oracle metadata: toski, bearer of secrets",
+          "Missing exact Oracle metadata: defiler of vigor",
+          "Missing exact Oracle metadata: surrak and goreclaw",
+          "Missing exact Oracle metadata: disciple of freyalise",
+          "Missing exact Oracle metadata: tangleweave armor",
+          "Missing exact Oracle metadata: the great henge",
+          "Missing exact Oracle metadata: survival of the fittest",
+          "Missing exact Oracle metadata: unnatural growth",
+          "Missing exact Oracle metadata: concordant crossroads",
+          "Missing exact Oracle metadata: veil of summer",
+          "Missing exact Oracle metadata: berserk",
+          "Missing exact Oracle metadata: finale of devastation",
+          "Missing exact Oracle metadata: natural order",
+          "Missing exact Oracle metadata: bridgeworks battle",
+          "Missing exact Oracle metadata: majestic genesis"
+        ]
+      }
+    },
+    {
+      "id": "leonardo",
+      "version": "original",
+      "name": "Leonardo & Michelangelo",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Leonardo, the Balance",
+        "Michelangelo, the Heart"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-23",
+      "source_filters": {
+        "import_batch": "2026-12-23",
+        "guide_count": 20,
+        "distinct_count": 93,
+        "collection_role": "opponent_reference",
+        "publication": "authorized_anonymized"
+      },
+      "source_bracket": null,
+      "sha256": "c6dd5f77714ac2f039b90c644c588e1836546b50a30f03cef98729e23306f03e",
+      "colors": [
+        "W",
+        "U",
+        "G"
+      ],
+      "themes": [
+        "TMNT"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [
+        "aggro"
+      ],
+      "tags": [
+        "counters",
+        "tribal",
+        "legends"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat",
+        "value"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-23",
+        "game_changers": {
+          "Rhystic Study": [
+            "resource_advantage"
+          ],
+          "Smothering Tithe": [
+            "resource_advantage"
+          ],
+          "Gaea's Cradle": [
+            "permanent_fast_mana"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 1,
+        "minimum_by_known_constraints": 4,
+        "strategic_bracket": null,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)",
+          "Fast mana ou mais de 3 Game Changers"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo histórico e piso mecânico; falta confirmar ritmo e intenção dos combos. Pressão de criaturas e sinergias de crescimento; estratégia fina a revisar.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/leonardo/original/deck.txt",
+      "manifest_json": "decks/leonardo/original/deck.json",
+      "guide_md": "decks/leonardo/original/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-23",
+        "notes": [
+          "Lista autorizada para publicação, identificação pessoal removida.",
+          "Lista preservada com 100 cartas; não altera configuração física.",
+          "Versão preferencial para consulta e revisão, não equivale a lista elegível para sorteio.",
+          "20/93 fichas PT-BR iniciais; completar e revisar antes de verified.",
+          "Missing commander metadata: Leonardo, the Balance",
+          "Missing commander metadata: Michelangelo, the Heart",
+          "Confirm compatibility of multiple commanders.",
+          "Missing exact Oracle metadata: leonardo, the balance",
+          "Missing exact Oracle metadata: michelangelo, the heart",
+          "Missing exact Oracle metadata: escape tunnel",
+          "Missing exact Oracle metadata: vibrant cityscape",
+          "Missing exact Oracle metadata: fabled passage",
+          "Missing exact Oracle metadata: hidden hideout",
+          "Missing exact Oracle metadata: big apple, 3 a.m.",
+          "Missing exact Oracle metadata: turtle lair",
+          "Missing exact Oracle metadata: grand coliseum",
+          "Missing exact Oracle metadata: badlands",
+          "Missing exact Oracle metadata: scrubland",
+          "Missing exact Oracle metadata: tundra",
+          "Missing exact Oracle metadata: underground sea",
+          "Missing exact Oracle metadata: volcanic island",
+          "Missing exact Oracle metadata: gaea's cradle",
+          "Missing exact Oracle metadata: assassin's trophy",
+          "Missing exact Oracle metadata: wave goodbye",
+          "Missing exact Oracle metadata: high score",
+          "Missing exact Oracle metadata: leatherhead, iron gator",
+          "Missing exact Oracle metadata: chromatic lantern",
+          "Missing exact Oracle metadata: irma, part-time mutant",
+          "Missing exact Oracle metadata: donatello, the brains",
+          "Missing exact Oracle metadata: vigor",
+          "Missing exact Oracle metadata: super combo",
+          "Missing exact Oracle metadata: splinter, the mentor",
+          "Missing exact Oracle metadata: corpsejack menace",
+          "Missing exact Oracle metadata: rocksteady, mutant marauder",
+          "Missing exact Oracle metadata: biogenic ooze",
+          "Missing exact Oracle metadata: mona lisa, science geek",
+          "Missing exact Oracle metadata: lita, little orphan amphibian",
+          "Missing exact Oracle metadata: raphael, the muscle",
+          "Missing exact Oracle metadata: shredder, shadow master",
+          "Missing exact Oracle metadata: swift demise",
+          "Missing exact Oracle metadata: steelbane hydra",
+          "Missing exact Oracle metadata: exploding barrel",
+          "Missing exact Oracle metadata: double jump // flying kick",
+          "Missing exact Oracle metadata: continue?",
+          "Missing exact Oracle metadata: together forever",
+          "Missing exact Oracle metadata: everything pizza",
+          "Missing exact Oracle metadata: lessons from life",
+          "Missing exact Oracle metadata: voracious hydra",
+          "Missing exact Oracle metadata: here comes a new hero!",
+          "Missing exact Oracle metadata: heroes in a half shell",
+          "Missing exact Oracle metadata: danny pink",
+          "Missing exact Oracle metadata: tendershoot dryad",
+          "Missing exact Oracle metadata: hardened scales",
+          "Missing exact Oracle metadata: shalai and hallar",
+          "Missing exact Oracle metadata: kami of whispered hopes",
+          "Missing exact Oracle metadata: illustrious wanderglyph",
+          "Missing exact Oracle metadata: champion of lambholt",
+          "Missing exact Oracle metadata: uncivil unrest",
+          "Missing exact Oracle metadata: charismatic conqueror",
+          "Missing exact Oracle metadata: inspiring call",
+          "Missing exact Oracle metadata: herald of secret streams",
+          "Missing exact Oracle metadata: mikey & leo, chaos & order",
+          "Missing exact Oracle metadata: finale of devastation",
+          "Missing exact Oracle metadata: tireless provisioner",
+          "Missing exact Oracle metadata: mystic remora",
+          "Missing exact Oracle metadata: conclave mentor",
+          "Missing exact Oracle metadata: winding constrictor"
+        ]
+      }
+    }
+  ],
+  "status": "Importação de 27 listas versionadas, 13 famílias. Versões preferenciais identificadas; guias PT-BR e classificação estratégica pendentes. Sem sorteio normal antes de verified."
 }

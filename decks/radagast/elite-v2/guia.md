@@ -1,0 +1,94 @@
+# Radagast — Conselho dos Magos — elite-v2
+
+Acelerar, conjurar mágicas caras, produzir feras/pássaros; preservar interação.
+
+Lista de 100 cartas; 42/88 fichas com descrição PT-BR inicial. O índice compartilhado reúne links para carta original, custo, tipo e descrições disponíveis; as pendências exigem consulta ao Oracle e explicação em português antes da jogada. Não considerar guia final nem usar para sorteio normal.
+
+- 1 × [Radagast, Wizard of Wilds](../../cartas/parte-06.md#35127882569c63)
+- 1 × [Adrix and Nev, Twincasters](../../cartas/parte-01.md#8f5118597568d1)
+- 1 × [Aetherize](../../cartas/parte-01.md#433812c8cdc009)
+- 1 × [Alchemist's Refuge](../../cartas/parte-01.md#c4adf17021da76) — PT-BR pendente
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Archetype of Imagination](../../cartas/parte-01.md#2e62b294082834)
+- 1 × [Bane of Progress](../../cartas/parte-01.md#bc7dd44ff3a800) — PT-BR pendente
+- 1 × [Beast Within](../../cartas/parte-01.md#44681e1384584e)
+- 1 × [Beorn the Fierce](../../cartas/parte-01.md#5984ecc67bb94a) — PT-BR pendente
+- 1 × [Birds of Paradise](../../cartas/parte-01.md#def916d3d653a2)
+- 1 × [Boseiju, Who Endures](../../cartas/parte-01.md#f8bf6fdacf95dc) — PT-BR pendente
+- 1 × [Botanical Sanctum](../../cartas/parte-01.md#5fa6c036431771) — PT-BR pendente
+- 1 × [Breeding Pool](../../cartas/parte-02.md#5040c1ea9eeecb) — PT-BR pendente
+- 1 × [Castle Garenbrig](../../cartas/parte-02.md#70ca4925cbebec) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Counterspell](../../cartas/parte-02.md#8cf3154ed50fbd)
+- 1 × [Craterhoof Behemoth](../../cartas/parte-02.md#4364ba3e2bd975)
+- 1 × [Cultivate](../../cartas/parte-02.md#63c35d567c2776)
+- 1 × [Cyclonic Rift](../../cartas/parte-02.md#c560fa3006abcf)
+- 1 × [Delighted Halfling](../../cartas/parte-02.md#f395c35569bb67)
+- 1 × [Dreamroot Cascade](../../cartas/parte-03.md#0e9ca92eeaaea3) — PT-BR pendente
+- 1 × [Elder Gargaroth](../../cartas/parte-03.md#622d469742d8f7)
+- 1 × [Elemental Bond](../../cartas/parte-03.md#28313b87ce26f6)
+- 1 × [Elvish Mystic](../../cartas/parte-03.md#f403e088703dec)
+- 1 × [Endurance](../../cartas/parte-03.md#98c8abf84e23ff) — PT-BR pendente
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 1 × [Fangorn, Tree Shepherd](../../cartas/parte-03.md#573a7c39e3919e)
+- 1 × [Farseek](../../cartas/parte-03.md#80df97d3f9858d)
+- 1 × [Flooded Grove](../../cartas/parte-03.md#84a5fcae67cfb5) — PT-BR pendente
+- 1 × [Flooded Strand](../../cartas/parte-03.md#ae097565cf792b) — PT-BR pendente
+- 1 × [Force of Vigor](../../cartas/parte-03.md#a5230d4bd3128a) — PT-BR pendente
+- 9 × [Forest](../../cartas/parte-03.md#eed88b3afe90b7)
+- 1 × [Galadhrim Ambush](../../cartas/parte-04.md#ef30128be80898) — PT-BR pendente
+- 1 × [Gandalf, Friend of the Shire](../../cartas/parte-04.md#c762d42178f131) — PT-BR pendente
+- 1 × [Gandalf, Shadow's Foe](../../cartas/parte-04.md#b09eed273b4224) — PT-BR pendente
+- 1 × [Gandalf, Westward Voyager](../../cartas/parte-04.md#9f9bdbfa28eb60) — PT-BR pendente
+- 1 × [Garruk's Uprising](../../cartas/parte-04.md#a4322b5ca73016)
+- 1 × [Generous Ent](../../cartas/parte-04.md#d3b8cb3ecdd145)
+- 1 × [Gigantic Big Bear](../../cartas/parte-04.md#48d04c279d908c) — PT-BR pendente
+- 1 × [Hedge Maze](../../cartas/parte-04.md#bde3603a435e14) — PT-BR pendente
+- 1 × [Heroic Intervention](../../cartas/parte-04.md#00e8ef64e1e4c6)
+- 1 × [Hinterland Harbor](../../cartas/parte-04.md#33e69e3a83a759) — PT-BR pendente
+- 1 × [Hornet Queen](../../cartas/parte-04.md#de3f97d5d9358a)
+- 1 × [Imoti, Celebrant of Bounty](../../cartas/parte-04.md#5e6366f96a20f0)
+- 5 × [Island](../../cartas/parte-05.md#730f5017a47fd1)
+- 1 × [Last March of the Ents](../../cartas/parte-05.md#fb53c2be6c71e0) — PT-BR pendente
+- 1 × [Legolas Greenleaf](../../cartas/parte-05.md#556f5a874ab12d) — PT-BR pendente
+- 1 × [Lignify](../../cartas/parte-05.md#6093aeb59be0f0) — PT-BR pendente
+- 1 × [Llanowar Elves](../../cartas/parte-05.md#d82a41f206ded7)
+- 1 × [Meneldor, Swift Savior](../../cartas/parte-05.md#e21875ec1eb073)
+- 1 × [Misty Rainforest](../../cartas/parte-05.md#d84830c5fe5e0e) — PT-BR pendente
+- 1 × [Nature's Claim](../../cartas/parte-06.md#a68992e64e45f9) — PT-BR pendente
+- 1 × [Nature's Lore](../../cartas/parte-06.md#c68918ff5ddda6)
+- 1 × [Ohran Frostfang](../../cartas/parte-06.md#9916d6a1abf06f)
+- 1 × [Otawara, Soaring City](../../cartas/parte-06.md#4652b3804e9dbd) — PT-BR pendente
+- 1 × [Overwhelming Stampede](../../cartas/parte-06.md#5c1872e7d06f48)
+- 1 × [Perplexing Test](../../cartas/parte-06.md#b95237e24c36af) — PT-BR pendente
+- 1 × [Pongify](../../cartas/parte-06.md#365c0e5835ef30) — PT-BR pendente
+- 1 × [Radagast of Rhosgobel](../../cartas/parte-06.md#401019bca68e34) — PT-BR pendente
+- 1 × [Radagast the Brown](../../cartas/parte-06.md#1c9c57269f0603) — PT-BR pendente
+- 1 × [Raise the Palisade](../../cartas/parte-06.md#015b5ca504c259) — PT-BR pendente
+- 1 × [Reclamation Sage](../../cartas/parte-06.md#7dc4c23e727d9d)
+- 1 × [Reflecting Pool](../../cartas/parte-06.md#df17b77efd4755) — PT-BR pendente
+- 1 × [Rejuvenating Springs](../../cartas/parte-06.md#1b3ce67dc634ab) — PT-BR pendente
+- 1 × [Resculpt](../../cartas/parte-06.md#b6e679a037a54f) — PT-BR pendente
+- 1 × [Return of the Wildspeaker](../../cartas/parte-06.md#f35bf49251a8ff)
+- 1 × [Rhystic Study](../../cartas/parte-07.md#5cd80293cd01cd)
+- 1 × [Rivendell](../../cartas/parte-07.md#a290126a80eaa6) — PT-BR pendente
+- 1 × [Sakura-Tribe Elder](../../cartas/parte-07.md#e353805353a7d3)
+- 1 × [Saruman the White](../../cartas/parte-07.md#7b63b3746a1e4b) — PT-BR pendente
+- 1 × [Shared Summons](../../cartas/parte-07.md#e4160a73786871) — PT-BR pendente
+- 1 × [Skyshroud Claim](../../cartas/parte-07.md#4bb13c369aca77)
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Swan Song](../../cartas/parte-08.md#ed443794cf6a97) — PT-BR pendente
+- 1 × [Tale's End](../../cartas/parte-08.md#f635ee42c74ba1) — PT-BR pendente
+- 1 × [Tamiyo's Safekeeping](../../cartas/parte-08.md#1747431874c1a5) — PT-BR pendente
+- 1 × [Tatyova, Benthic Druid](../../cartas/parte-08.md#efe877e3781566)
+- 1 × [The One Ring](../../cartas/parte-08.md#be41fb6d1256d4)
+- 1 × [Thragtusk](../../cartas/parte-08.md#ce4d08e45d351c)
+- 1 × [Thranduil the Strategist](../../cartas/parte-08.md#0c09490714eb79) — PT-BR pendente
+- 1 × [Three Visits](../../cartas/parte-08.md#1a3c3fd4578e98)
+- 1 × [Tropical Island](../../cartas/parte-09.md#4bb194ffb739fa) — PT-BR pendente
+- 1 × [Unsubstantiate](../../cartas/parte-09.md#8e699ffb71e6a5) — PT-BR pendente
+- 1 × [Windswept Heath](../../cartas/parte-09.md#b9023cd491942e) — PT-BR pendente
+- 1 × [Wood Elves](../../cartas/parte-09.md#ce27653710b3a9)
+- 1 × [Wooded Foothills](../../cartas/parte-09.md#c2350b46595c20) — PT-BR pendente
+- 1 × [Yavimaya Coast](../../cartas/parte-09.md#2445887053e58f) — PT-BR pendente
+- 1 × [Yavimaya, Cradle of Growth](../../cartas/parte-09.md#331874056fc531) — PT-BR pendente

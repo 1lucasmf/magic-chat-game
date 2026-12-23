@@ -1,0 +1,77 @@
+1 Radagast, Wizard of Wilds
+1 Gandalf, Westward Voyager
+1 Radagast of Rhosgobel
+1 Radagast the Brown
+1 Fangorn, Tree Shepherd
+1 Quickbeam, Upstart Ent
+1 Generous Ent
+1 Enraged Huorn
+1 Great Oak Guardian
+1 Woodfall Primus
+1 Orchard Strider
+1 Mirkwood Elk
+1 Beorn the Fierce
+1 Gigantic Big Bear
+1 Meneldor, Swift Savior
+1 Thranduil the Strategist
+1 Thranduil's Company
+1 Arwen, Weaver of Hope
+1 Legolas Greenleaf
+1 Legolas, Master Archer
+1 Haldir, Lórien Lieutenant
+1 Galadhrim Brigade
+1 Elrond, Master of Healing
+1 Elrond of the White Council
+1 Elvish Mystic
+1 Birds of Paradise
+1 Wood Elves
+1 Farhaven Elf
+1 Elvish Piper
+1 Reclamation Sage
+1 Wose Pathfinder
+1 Elvish Archdruid
+1 Elvish Visionary
+1 Little Bear
+1 Sol Ring
+1 Arcane Signet
+1 Cultivate
+1 Rampant Growth
+1 Farseek
+1 Entish Restoration
+1 Travel Through Caradhras
+1 Elven Chorus
+1 Growth Spiral
+1 Lórien Revealed
+1 Harmonize
+1 Sylvan Offering
+1 Part in Friendship
+1 Last March of the Ents
+1 Overwhelming Stampede
+1 Genesis Wave
+1 Heroic Intervention
+1 Lightning Greaves
+1 Beast Within
+1 Lignify
+1 Windswift Slice
+1 Galadhrim Ambush
+1 Raise the Palisade
+1 Mystic Confluence
+1 Swan Song
+1 Inscription of Abundance
+1 Devastation Tide
+1 Seeds of Renewal
+1 The One Ring
+1 Command Tower
+1 Exotic Orchard
+1 Hinterland Harbor
+1 Flooded Grove
+1 Rejuvenating Springs
+1 Vineglimmer Snarl
+1 Elven Passage
+1 Elvenking's Halls
+1 Rivendell
+1 The Grey Havens
+1 Shire Terrace
+1 Evolving Wilds
+16 Forest
+9 Island

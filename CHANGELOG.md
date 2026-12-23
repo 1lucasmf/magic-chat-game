@@ -1,4 +1,10 @@
 # Changelog
+## 0.4.1 – 2026-12-23
+- Importação inicial de 27 listas de 100 cartas em 13 famílias, versionadas e classificadas por origem, estratégia, cores e mecânicas.
+- Catálogo com metadados Oracle, piso de Bracket e referência PT-BR compartilhada; avaliação estratégica e fichas incompletas explicitamente pendentes, sem relaxar critérios de sorteio.
+- Listas de terceiros publicadas anonimizadas mediante autorização.
+- Contrato do catálogo permanece v0.4.0.
+
 ## 0.4.0 – 2026-12-23
 - Cadastro por lista e EDHREC Average Deck com fonte e versão; validação estrutural e metadados.
 - Bracket com snapshot oficial de 14/12/2026, Game Changers, revisão estratégica e confiança via status.

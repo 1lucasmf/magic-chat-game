@@ -1,0 +1,93 @@
+# Hulk-Ramp — Fúria Gama — b3-v1
+
+Acelerar, transformar Hulk e usar dano controlado para combates adicionais.
+
+Lista de 100 cartas; 31/87 fichas com descrição PT-BR inicial. O índice compartilhado reúne links para carta original, custo, tipo e descrições disponíveis; as pendências exigem consulta ao Oracle e explicação em português antes da jogada. Não considerar guia final nem usar para sorteio normal.
+
+- 1 × [Bruce Banner // The Incredible Hulk](../../cartas/parte-02.md#ebb3ed7c37fb79)
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Talisman of Creativity](../../cartas/parte-08.md#f4cfcbba554ec2) — PT-BR pendente
+- 1 × [Talisman of Curiosity](../../cartas/parte-08.md#b825f79e190094) — PT-BR pendente
+- 1 × [Talisman of Impulse](../../cartas/parte-08.md#649804931097d5) — PT-BR pendente
+- 1 × [Nature's Lore](../../cartas/parte-06.md#c68918ff5ddda6)
+- 1 × [Three Visits](../../cartas/parte-08.md#1a3c3fd4578e98)
+- 1 × [Farseek](../../cartas/parte-03.md#80df97d3f9858d)
+- 1 × [Rampant Growth](../../cartas/parte-06.md#4ff163175d4658)
+- 1 × [Cultivate](../../cartas/parte-02.md#63c35d567c2776)
+- 1 × [Kodama's Reach](../../cartas/parte-05.md#27b7d818b241da) — PT-BR pendente
+- 1 × [Topiary Stomper](../../cartas/parte-08.md#7d4fd2121a669d) — PT-BR pendente
+- 1 × [Sakura-Tribe Elder](../../cartas/parte-07.md#e353805353a7d3)
+- 1 × [Birds of Paradise](../../cartas/parte-01.md#def916d3d653a2)
+- 1 × [Ranging Raptors](../../cartas/parte-06.md#f8faa63a361aab) — PT-BR pendente
+- 1 × [Ripjaw Raptor](../../cartas/parte-07.md#bffc5b659b458a) — PT-BR pendente
+- 1 × [Wrathful Raptors](../../cartas/parte-09.md#50cea615080e97) — PT-BR pendente
+- 1 × [Raging Swordtooth](../../cartas/parte-06.md#65a449a9c5dbeb) — PT-BR pendente
+- 1 × [Apex Altisaur](../../cartas/parte-01.md#0a0ab814ad49eb) — PT-BR pendente
+- 1 × [Regisaur Alpha](../../cartas/parte-06.md#49218b1c1b7dbd) — PT-BR pendente
+- 1 × [Quartzwood Crasher](../../cartas/parte-06.md#a1c4bcd6bd3eb0) — PT-BR pendente
+- 1 × [Etali, Primal Storm](../../cartas/parte-03.md#0e0d19c74ef97e) — PT-BR pendente
+- 1 × [Xenagos, God of Revels](../../cartas/parte-09.md#fb020cc0527800) — PT-BR pendente
+- 1 × [Thrashing Brontodon](../../cartas/parte-08.md#62e7f466e4ea0d) — PT-BR pendente
+- 1 × [Runic Armasaur](../../cartas/parte-07.md#f6c7dbcd631991) — PT-BR pendente
+- 1 × [Earthshaker Dreadmaw](../../cartas/parte-03.md#333d790e21194c) — PT-BR pendente
+- 1 × [Ghalta, Primal Hunger](../../cartas/parte-04.md#dadd43767377a9)
+- 1 × [Ghalta, Stampede Tyrant](../../cartas/parte-04.md#3ebf0c0bb4ecf2) — PT-BR pendente
+- 1 × [Garruk's Uprising](../../cartas/parte-04.md#a4322b5ca73016)
+- 1 × [Temur Ascendancy](../../cartas/parte-08.md#6022d6fb3b90de) — PT-BR pendente
+- 1 × [Rhythm of the Wild](../../cartas/parte-07.md#83497abbf4b302) — PT-BR pendente
+- 1 × [Goreclaw, Terror of Qal Sisma](../../cartas/parte-04.md#6dc68e265e196b) — PT-BR pendente
+- 1 × [Surrak Dragonclaw](../../cartas/parte-08.md#edec481dc255a6) — PT-BR pendente
+- 1 × [Kogla, the Titan Ape](../../cartas/parte-05.md#28bbe94da7ca05) — PT-BR pendente
+- 1 × [Old One Eye](../../cartas/parte-06.md#95c6ef3da75c34) — PT-BR pendente
+- 1 × [Return of the Wildspeaker](../../cartas/parte-06.md#f35bf49251a8ff)
+- 1 × [Rishkar's Expertise](../../cartas/parte-07.md#c812804d6531fb) — PT-BR pendente
+- 1 × [Greater Good](../../cartas/parte-04.md#49e8f09a55ba98) — PT-BR pendente
+- 1 × [Elemental Bond](../../cartas/parte-03.md#28313b87ce26f6)
+- 1 × [Chandra's Ignition](../../cartas/parte-02.md#c28ddd478a3a00)
+- 1 × [Savage Stomp](../../cartas/parte-07.md#730078b8b697ef) — PT-BR pendente
+- 1 × [Tail Swipe](../../cartas/parte-08.md#0361bd83953550) — PT-BR pendente
+- 1 × [Bite Down](../../cartas/parte-01.md#52cca2ece443cf) — PT-BR pendente
+- 1 × [Inscription of Abundance](../../cartas/parte-05.md#4a812f8699fe6f) — PT-BR pendente
+- 1 × [Lightning Bolt](../../cartas/parte-05.md#6501d6e4ac16bd)
+- 1 × [Fiery Confluence](../../cartas/parte-03.md#0674a057408592) — PT-BR pendente
+- 1 × [Beast Within](../../cartas/parte-01.md#44681e1384584e)
+- 1 × [Chaos Warp](../../cartas/parte-02.md#2806231c46f3e3)
+- 1 × [Pongify](../../cartas/parte-06.md#365c0e5835ef30) — PT-BR pendente
+- 1 × [Rapid Hybridization](../../cartas/parte-06.md#35605c48159a14) — PT-BR pendente
+- 1 × [Vandalblast](../../cartas/parte-09.md#14fb04bcad4b5f)
+- 1 × [Blasphemous Act](../../cartas/parte-01.md#cb16016941adee)
+- 1 × [Heroic Intervention](../../cartas/parte-04.md#00e8ef64e1e4c6)
+- 1 × [Tamiyo's Safekeeping](../../cartas/parte-08.md#1747431874c1a5) — PT-BR pendente
+- 1 × [Tyvar's Stand](../../cartas/parte-09.md#82e49968501549) — PT-BR pendente
+- 1 × [Swan Song](../../cartas/parte-08.md#ed443794cf6a97) — PT-BR pendente
+- 1 × [Counterspell](../../cartas/parte-02.md#8cf3154ed50fbd)
+- 1 × [Deflecting Swat](../../cartas/parte-02.md#4eeeb976cb1245) — PT-BR pendente
+- 1 × [Swiftfoot Boots](../../cartas/parte-08.md#09c37b804fa55b)
+- 1 × [Lightning Greaves](../../cartas/parte-05.md#540d3bc44c567c)
+- 1 × [Worldly Tutor](../../cartas/parte-09.md#7ef6df161d2e2c)
+- 1 × [Rhystic Study](../../cartas/parte-07.md#5cd80293cd01cd)
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 1 × [Ketria Triome](../../cartas/parte-05.md#e866947b9baaa7) — PT-BR pendente
+- 1 × [Breeding Pool](../../cartas/parte-02.md#5040c1ea9eeecb) — PT-BR pendente
+- 1 × [Stomping Ground](../../cartas/parte-08.md#817ff6c9aa7f52) — PT-BR pendente
+- 1 × [Steam Vents](../../cartas/parte-07.md#dccb9b41935151) — PT-BR pendente
+- 1 × [Cinder Glade](../../cartas/parte-02.md#2eb829ba1293a3) — PT-BR pendente
+- 1 × [Rejuvenating Springs](../../cartas/parte-06.md#1b3ce67dc634ab) — PT-BR pendente
+- 1 × [Training Center](../../cartas/parte-08.md#f2ae1e9928d05f) — PT-BR pendente
+- 1 × [Spire Garden](../../cartas/parte-07.md#14556acca585ca) — PT-BR pendente
+- 1 × [Hinterland Harbor](../../cartas/parte-04.md#33e69e3a83a759) — PT-BR pendente
+- 1 × [Sulfur Falls](../../cartas/parte-08.md#afbe41651f53ef) — PT-BR pendente
+- 1 × [Rootbound Crag](../../cartas/parte-07.md#59fdc8e96b5da6) — PT-BR pendente
+- 1 × [Karplusan Forest](../../cartas/parte-05.md#4e9a947ce4c5c9) — PT-BR pendente
+- 1 × [Yavimaya Coast](../../cartas/parte-09.md#2445887053e58f) — PT-BR pendente
+- 1 × [Shivan Reef](../../cartas/parte-07.md#170b1c90274ef4) — PT-BR pendente
+- 1 × [Kessig Wolf Run](../../cartas/parte-05.md#de2d211977c100) — PT-BR pendente
+- 1 × [Wooded Foothills](../../cartas/parte-09.md#c2350b46595c20) — PT-BR pendente
+- 1 × [Misty Rainforest](../../cartas/parte-05.md#d84830c5fe5e0e) — PT-BR pendente
+- 1 × [Scalding Tarn](../../cartas/parte-07.md#0ede2bee690a00) — PT-BR pendente
+- 1 × [Frontier Bivouac](../../cartas/parte-03.md#e3c80009a09b63) — PT-BR pendente
+- 8 × [Forest](../../cartas/parte-03.md#eed88b3afe90b7)
+- 4 × [Island](../../cartas/parte-05.md#730f5017a47fd1)
+- 4 × [Mountain](../../cartas/parte-06.md#156193387bc71c)

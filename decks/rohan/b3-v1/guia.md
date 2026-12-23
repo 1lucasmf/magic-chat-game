@@ -1,0 +1,90 @@
+# Riders of Rohan — b3-v1
+
+Humanos, fichas de cavaleiros, monarca e combates adicionais.
+
+Lista de 100 cartas; 15/84 fichas com descrição PT-BR inicial. O índice compartilhado reúne links para carta original, custo, tipo e descrições disponíveis; as pendências exigem consulta ao Oracle e explicação em português antes da jogada. Não considerar guia final nem usar para sorteio normal.
+
+- 1 × [Éowyn, Shieldmaiden](../../cartas/parte-09.md#4f87c90686df9e)
+- 1 × [Aragorn, King of Gondor](../../cartas/parte-01.md#95498bf71011f7) — PT-BR pendente
+- 1 × [Beregond of the Guard](../../cartas/parte-01.md#3c8cd5596ca53e) — PT-BR pendente
+- 1 × [Champions of Minas Tirith](../../cartas/parte-02.md#ac8afba3c47e2e) — PT-BR pendente
+- 1 × [Gilraen, Dúnedain Protector](../../cartas/parte-04.md#ede40d6889276c) — PT-BR pendente
+- 1 × [Grey Host Reinforcements](../../cartas/parte-04.md#d6eb2ce8625cbb) — PT-BR pendente
+- 1 × [Lossarnach Captain](../../cartas/parte-05.md#6642d7310bebfd) — PT-BR pendente
+- 1 × [Archivist of Gondor](../../cartas/parte-01.md#db6e8c540ea312) — PT-BR pendente
+- 1 × [Denethor, Stone Seer](../../cartas/parte-02.md#e13c0910638900) — PT-BR pendente
+- 1 × [Fealty to the Realm](../../cartas/parte-03.md#dff3d7704b47c9) — PT-BR pendente
+- 1 × [Call for Aid](../../cartas/parte-02.md#7a046ffffc2def) — PT-BR pendente
+- 1 × [Gimli of the Glittering Caves](../../cartas/parte-04.md#31704f84ce889f) — PT-BR pendente
+- 1 × [Boromir, Gondor's Hope](../../cartas/parte-01.md#ab4c4ede3db481) — PT-BR pendente
+- 1 × [Éomer, King of Rohan](../../cartas/parte-09.md#fd3ff00ca26ab5) — PT-BR pendente
+- 1 × [Faramir, Steward of Gondor](../../cartas/parte-03.md#a59617413bd343) — PT-BR pendente
+- 1 × [Forth Eorlingas!](../../cartas/parte-03.md#28b8129cd0d091) — PT-BR pendente
+- 1 × [Oath of Eorl](../../cartas/parte-06.md#f764d3e0135c34) — PT-BR pendente
+- 1 × [Riders of Rohan](../../cartas/parte-07.md#27e5396b92314c) — PT-BR pendente
+- 1 × [Taunt from the Rampart](../../cartas/parte-08.md#9d4178138b2523) — PT-BR pendente
+- 1 × [Crown of Gondor](../../cartas/parte-02.md#fff8366c622433) — PT-BR pendente
+- 1 × [Bastion Protector](../../cartas/parte-01.md#6eb0840488828c) — PT-BR pendente
+- 1 × [Aurelia, the Warleader](../../cartas/parte-01.md#2eb9a2bff71a6a) — PT-BR pendente
+- 1 × [Frontline Medic](../../cartas/parte-04.md#70c49c43b7da50) — PT-BR pendente
+- 1 × [Increasing Devotion](../../cartas/parte-04.md#95f160b23f6639) — PT-BR pendente
+- 1 × [Reconnaissance](../../cartas/parte-06.md#ba7fab765c72db) — PT-BR pendente
+- 1 × [Teferi's Protection](../../cartas/parte-08.md#7085338e658073)
+- 1 × [Unbreakable Formation](../../cartas/parte-09.md#09d8098f5583e9) — PT-BR pendente
+- 1 × [Karlach, Fury of Avernus](../../cartas/parte-05.md#88cf6a033bba83) — PT-BR pendente
+- 1 × [Moraug, Fury of Akoum](../../cartas/parte-05.md#c133ddf041d5c2) — PT-BR pendente
+- 1 × [Weathered Wayfarer](../../cartas/parte-09.md#e8bdbf60b3b282) — PT-BR pendente
+- 1 × [Combat Celebrant](../../cartas/parte-02.md#12e382aed82657) — PT-BR pendente
+- 1 × [World at War](../../cartas/parte-09.md#e81d95295508c0) — PT-BR pendente
+- 1 × [Boros Charm](../../cartas/parte-01.md#0e7c6391dc4595) — PT-BR pendente
+- 1 × [Flamerush Rider](../../cartas/parte-03.md#ce014f71d6c349) — PT-BR pendente
+- 1 × [Frontier Warmonger](../../cartas/parte-04.md#427e7313dce4e2) — PT-BR pendente
+- 1 × [Harsh Mentor](../../cartas/parte-04.md#d8e2e8eb62dd89) — PT-BR pendente
+- 1 × [Shared Animosity](../../cartas/parte-07.md#f564c4aa8a56bc)
+- 1 × [Zealous Conscripts](../../cartas/parte-09.md#b267f4c50ba9d8) — PT-BR pendente
+- 1 × [Supreme Verdict](../../cartas/parte-08.md#17ea312684b525) — PT-BR pendente
+- 1 × [Door of Destinies](../../cartas/parte-03.md#70a09336ee1585) — PT-BR pendente
+- 1 × [Tocasia's Welcome](../../cartas/parte-08.md#486798148a1871) — PT-BR pendente
+- 1 × [Battlefield Forge](../../cartas/parte-01.md#dc891ad7260f15) — PT-BR pendente
+- 1 × [Clifftop Retreat](../../cartas/parte-02.md#885a21157733b9) — PT-BR pendente
+- 1 × [Exotic Orchard](../../cartas/parte-03.md#befc0f08eac41f)
+- 1 × [Furycalm Snarl](../../cartas/parte-04.md#4577a9dbd013eb) — PT-BR pendente
+- 1 × [Glacial Fortress](../../cartas/parte-04.md#749ba952afeef3) — PT-BR pendente
+- 1 × [Port Town](../../cartas/parte-06.md#7af6c0531a82c1) — PT-BR pendente
+- 1 × [Prairie Stream](../../cartas/parte-06.md#d2229eb0cb1c53) — PT-BR pendente
+- 1 × [Sulfur Falls](../../cartas/parte-08.md#afbe41651f53ef) — PT-BR pendente
+- 1 × [Throne of the High City](../../cartas/parte-08.md#cb58d490d31f4e) — PT-BR pendente
+- 1 × [Windbrisk Heights](../../cartas/parte-09.md#d6e2b06e618705) — PT-BR pendente
+- 1 × [Lost to Legend](../../cartas/parte-05.md#269aaa7d871466) — PT-BR pendente
+- 1 × [Erkenbrand, Lord of Westfold](../../cartas/parte-03.md#15733afa65a852) — PT-BR pendente
+- 1 × [Generous Gift](../../cartas/parte-04.md#8a51d244301502)
+- 1 × [Fiend Hunter](../../cartas/parte-03.md#1a66b8569f1ae4) — PT-BR pendente
+- 1 × [Palace Jailer](../../cartas/parte-06.md#4425901219e222) — PT-BR pendente
+- 1 × [Path to Exile](../../cartas/parte-06.md#65ca43b75cb533)
+- 1 × [Professional Face-Breaker](../../cartas/parte-06.md#0fa1a78bb2724a)
+- 1 × [Swords to Plowshares](../../cartas/parte-08.md#d31e09c5f0b75a)
+- 1 × [Village Bell-Ringer](../../cartas/parte-09.md#0f67676b139708) — PT-BR pendente
+- 1 × [Prince Imrahil the Fair](../../cartas/parte-06.md#6e814b65d01c30) — PT-BR pendente
+- 1 × [Esper Sentinel](../../cartas/parte-03.md#fd293b2339cef4) — PT-BR pendente
+- 1 × [Théoden, King of Rohan](../../cartas/parte-08.md#cbbb15e6e401f1) — PT-BR pendente
+- 1 × [Arcane Signet](../../cartas/parte-01.md#dff3a657847f1f)
+- 1 × [Talisman of Creativity](../../cartas/parte-08.md#f4cfcbba554ec2) — PT-BR pendente
+- 1 × [Heirloom Blade](../../cartas/parte-04.md#d7e5cd38cd1b4f) — PT-BR pendente
+- 1 × [Herald's Horn](../../cartas/parte-04.md#47512cb4423698) — PT-BR pendente
+- 1 × [Sol Ring](../../cartas/parte-07.md#100ad5eeb3f43e)
+- 1 × [Talisman of Conviction](../../cartas/parte-08.md#0ee67a0d037616) — PT-BR pendente
+- 1 × [Talisman of Progress](../../cartas/parte-08.md#8a25d03a46e2e7) — PT-BR pendente
+- 1 × [Thought Vessel](../../cartas/parte-08.md#3ef009394f6b5b) — PT-BR pendente
+- 1 × [Wayfarer's Bauble](../../cartas/parte-09.md#fe37629b564fb5) — PT-BR pendente
+- 1 × [Command Tower](../../cartas/parte-02.md#601af98a33b675)
+- 1 × [Evolving Wilds](../../cartas/parte-03.md#49c1e20252b0a0)
+- 1 × [Field of Ruin](../../cartas/parte-03.md#a866ce1b3f0ecb) — PT-BR pendente
+- 1 × [Path of Ancestry](../../cartas/parte-06.md#3fdf7423976593) — PT-BR pendente
+- 1 × [Rogue's Passage](../../cartas/parte-07.md#db9491b16d0583) — PT-BR pendente
+- 1 × [Secluded Courtyard](../../cartas/parte-07.md#3fb4935586fa35) — PT-BR pendente
+- 1 × [Terramorphic Expanse](../../cartas/parte-08.md#388053997c1c0f) — PT-BR pendente
+- 1 × [Tranquil Cove](../../cartas/parte-08.md#1fd0ee8bdb6ee4) — PT-BR pendente
+- 1 × [Wind-Scarred Crag](../../cartas/parte-09.md#4094cd83202bdd) — PT-BR pendente
+- 9 × [Plains](../../cartas/parte-06.md#2f14fd616ff990)
+- 5 × [Island](../../cartas/parte-05.md#730f5017a47fd1)
+- 5 × [Mountain](../../cartas/parte-06.md#156193387bc71c)

@@ -32,3 +32,6 @@ Regras oficiais: https://magic.wizards.com/en/rules e https://magic.wizards.com/
 - [Protocolo](skills/commander-chat/references/catalog/matchmaking.md) · [Taxonomia](skills/commander-chat/references/catalog/taxonomy.json) · [Snapshot Bracket](skills/commander-chat/references/catalog/bracket-rules.json).
 - [Estatísticas privadas](stats/README.md) — não publicar dados de partida no GitHub.
 - Testes locais: python -m unittest discover -s tests -v
+
+## Inventário inicial de decks
+Consulte [decks/INVENTARIO.md](decks/INVENTARIO.md) para as famílias, versões e categorias; as listas são preservadas em TXT, prontas para revisão e exportação.
