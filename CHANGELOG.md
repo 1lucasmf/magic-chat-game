@@ -1,4 +1,10 @@
 # Changelog
+## 0.5.1 — Bracket como contexto (2026-12-23)
+- Lobby Livre por padrão; Bracket selecionado apenas filtra sorteios, escolhas específicas preservadas.
+- Removido modo treino/verificado do setup; verificação legal continua obrigatória antes da partida.
+- Classificação assistida na revisão, com EDHREC e regras oficiais vigentes; precons intactos.
+- Contexto de nível por deck e estatísticas de diferença estimada de Bracket; sem inferir causalidade.
+
 ## 0.5.0 – 2026-12-23
 - Lobby mobile-first com seleção explícita e por filtros: duelo 1+1 ou mesão 1+3, versões e pilotos independentes; revisão antes de confirmar.
 - Índice compacto com catálogo versionado, seleção sem duplicar famílias, modo treino opt-in separado de verified, checks de revisão e hash.

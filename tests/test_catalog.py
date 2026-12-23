@@ -30,7 +30,7 @@ class TestCatalog(unittest.TestCase):
  def test_insufficient(self):self.assertEqual(filt([entry("a")],count=2)["status"],"insufficient")
  def test_exclusion(self):self.assertEqual(filt([entry("a")],exclude=["a"])["eligible"],0)
  def test_duplicate_active(self):self.assertEqual(filt([entry("a"),entry("a")])["status"],"catalog_error")
- def test_stale_rules(self):self.assertEqual(filt([entry("a")],rules_version="other")["eligible"],0)
+ def test_stale_rules(self):self.assertEqual(filt([entry("a")],bracket=3,rules_version="other")["eligible"],0)
  def test_dedup_line_order(self):
   a=signature([("Cloud",1),("Forest",99)],["Cloud"])
   b=signature([("forest",98),("Forest",1),(" Cloud ",1)],["cloud"])
@@ -47,8 +47,16 @@ class TestCatalog(unittest.TestCase):
   precon=entry("cloud",2,origin="precon",active=False)|{"source_filters":{"matchmaking_preferred":True}}
   self.assertEqual(filt([base,precon],origin="precon")["selected"][0]["origin_type"],"precon")
   self.assertEqual(filt([base,precon])["eligible"],1)
-  self.assertEqual(filt([base,precon],bracket=2)["selected"][0]["origin_type"],"precon")
+  self.assertEqual(filt([base,precon],bracket=2,rules_version="2026-12-14")["selected"][0]["origin_type"],"precon")
   self.assertEqual(filt([base,precon|{"status":"pending"}],origin="precon")["eligible"],0)
+ def test_relative_bracket_stats(self):
+  a=record("a",result="loss");a["player_deck"]["bracket"]=2
+  b=record("b");b["player_deck"]["bracket"]=3
+  c=record("c");c["player_deck"]["bracket"]=None
+  r=summarize([a,b,c]);groups={g["key"][-1]:g for g in r["relative_bracket"]}
+  self.assertEqual(groups["higher_opponent"]["losses"],1)
+  self.assertEqual(groups["same_estimated_bracket"]["wins"],1)
+  self.assertEqual(groups["unknown"]["n"],1)
  def test_schemas(self):
   import jsonschema
   for p in (ROOT/"skills/commander-chat/references/catalog").glob("*.schema.json"):jsonschema.Draft202012Validator.check_schema(json.loads(p.read_text()))

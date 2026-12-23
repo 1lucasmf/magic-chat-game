@@ -7,7 +7,7 @@ from collections import Counter
 STYLES=("auto","aggro","midrange","control","combo","tempo","ramp","political")
 ORIGINS=("precon","precon_upgraded","custom","edhrec_average")
 EXPERIENCE={"difficulty":("casual","advanced","expert"),"coach":("instructive","guided","review","on_demand"),"triggers":("explicit","hint","manual"),"corrections":("learning","strict"),"view":("adaptive","full","compact")}
-PROTOCOL="0.5.0"
+PROTOCOL="0.5.1"
 def sha_bytes(b):return hashlib.sha256(b).hexdigest()
 def digest(data):return sha_bytes(json.dumps(data,sort_keys=True,ensure_ascii=False,separators=(",",":")).encode())
 def ref(e):return {"id":e["id"],"version":e["version"]}
@@ -39,11 +39,11 @@ def review(catalog,revision,request, *, rng=None, current_snapshot=None):
     rng=rng or secrets.SystemRandom()
     def fail(*errors, status="invalid"):
         return {"status":status,"errors":list(errors),"proposal":None}
-    if request.get("protocol_version")!=PROTOCOL:return fail("Versão de lobby não suportada.")
+    if request.get("protocol_version") not in (PROTOCOL,"0.5.0"):return fail("Versão de lobby não suportada.")
     if request.get("catalog_revision")!=revision:return fail("Catálogo mudou. Reabra o setup.",status="stale_catalog")
-    fmt=request.get("format");slots=request.get("opponents");mode=request.get("mode");bracket=request.get("bracket")
+    fmt=request.get("format");slots=request.get("opponents");mode=request.get("mode","auto");bracket=request.get("bracket")
     if fmt not in ("duel","multiplayer") or not isinstance(slots,list) or len(slots)!=(1 if fmt=="duel" else 3):return fail("Duelo exige 1 oponente; mesão exige 3.")
-    if mode not in ("training","verified") or type(bracket)!=int or not 1<=bracket<=5:return fail("Modo ou Bracket inválido.")
+    if mode not in ("auto","training","verified") or (bracket is not None and (type(bracket)!=int or not 1<=bracket<=5)):return fail("Modo ou Bracket inválido.")
     exp=request.get("experience",{})
     if any(exp.get(k) not in v for k,v in EXPERIENCE.items()) or exp.get("referee") is not True:return fail("Configuração de experiência inválida; árbitro obrigatório.")
     if request.get("preset") not in ("mesa_do_flavio","aprendizado","competitivo","personalizado"):return fail("Perfil inválido.")
@@ -57,17 +57,17 @@ def review(catalog,revision,request, *, rng=None, current_snapshot=None):
         return by_key.get((r.get("id"),r.get("version")))
     def reason(e,exact_choice):
         if e is None:return "Versão não encontrada."
-        if not ready(e):return "Lista ainda exige validação de estrutura, Oracle, comandantes ou legalidade."
-        a=e.get("bracket_assessment",{})
-        if not current_snapshot or a.get("rule_snapshot")!=current_snapshot:return "Snapshot de Bracket desatualizado ou não verificado."
-        floor=a.get("minimum_by_known_constraints")
-        if floor is not None and floor>bracket:return f"Piso B{floor} excede B{bracket} escolhido."
-        if mode=="verified":
-            if not (e["status"]=="verified" and a.get("status")=="confirmed" and e["validation"].get("guide_complete") is True):return "Falta revisão; selecione modo treino ou finalize a validação."
-            if a.get("estimated_bracket")!=bracket:return "Bracket confirmado diferente do solicitado."
-        else:
-            s=suggested(e)
-            if not exact_choice and s!=bracket:return "Bracket preliminar diferente do filtro."
+        if e.get("status") not in ("verified","pending") or e.get("validation",{}).get("structural") is not True:
+            return "Lista incompleta ou inválida; conferir antes de jogar."
+        # A complete selected list may need fresh Oracle review; never let a cache
+        # or incomplete Portuguese guide prevent selecting it. Initializer validates.
+        if exact_choice:return None
+        if not ready(e):return "Lista ainda exige validação de Oracle ou legalidade."
+        if bracket is not None:
+            a=e.get("bracket_assessment",{})
+            if not current_snapshot or a.get("rule_snapshot")!=current_snapshot:
+                return "Reclassificar com regras atuais antes do sorteio filtrado."
+            if suggested(e)!=bracket:return "Estimativa diferente do filtro de sorteio."
         return None
     selected=[exact(request.get("player_deck"))]; why=reason(selected[0],True)
     if why:return fail("Meu deck: "+why,status="needs_validation" if selected[0] else "invalid")
@@ -112,15 +112,33 @@ def review(catalog,revision,request, *, rng=None, current_snapshot=None):
         exact_slots[i]=active[0] if len(active)==1 else rng.choice(sorted(variants,key=lambda e:e["version"]));occupied.add(family)
     selected.extend(exact_slots[i] for i in range(len(slots)))
     warnings=[]
-    for i,e in enumerate(selected):
-        a=e["bracket_assessment"];b=suggested(e)
-        if a["status"]!="confirmed" or not e["validation"].get("guide_complete"):
-            warnings.append(f"{e['name']} / {e['version']}: treino; Bracket preliminar {b or 'não definido'}, descrição Oracle em português antes de cada interação.")
-        if b is not None and b!=bracket:warnings.append(f"{e['name']}: estimativa B{b}; mesa solicitada B{bracket}. Confirme diferença.")
-        if e.get("origin_type")=="precon" and e.get("source_filters",{}).get("precon_comparison")!="official_match":warnings.append(f"{e['name']}: precon do EDHREC; conferência oficial independente pendente.")
+    context=[]
+    for e in selected:
+        a=e.get("bracket_assessment",{})
+        current=bool(current_snapshot and a.get("rule_snapshot")==current_snapshot)
+        b=suggested(e) if current else None
+        floor=a.get("minimum_by_known_constraints") if current else None
+        context.append(dict(ref(e),estimate=b,minimum=floor,
+            assessment_status=a.get("status") if current else "stale",
+            needs_classification=not current or a.get("status")!="confirmed" or b is None,
+            game_changer_count=a.get("game_changer_count") if current else None,
+            fast_mana_count=a.get("fast_mana_count") if current else None,
+            rule_snapshot=a.get("rule_snapshot"),
+            unknown_traits=a.get("unknown_traits",[]) if current else [],
+            causes=a.get("causes",[]) if current else []))
+        if not current or b is None:
+            warnings.append(f"{e['name']} / {e['version']}: avaliar Bracket pela lista e regras atuais; falta de rótulo não impede seleção.")
+        elif a.get("status")!="confirmed":
+            warnings.append(f"{e['name']} / {e['version']}: B{b} estimado, revisar estratégia; não é garantia de poder.")
+        if not ready(e):warnings.append(f"{e['name']}: verificar Oracle, comandantes e legalidade antes de abrir; não alterar a lista.")
+        if bracket is not None and b is not None and b!=bracket:warnings.append(f"{e['name']}: estimativa B{b}; filtro de sorteio B{bracket}. Escolha explícita preservada.")
+        if e.get("origin_type")=="precon" and e.get("source_filters",{}).get("precon_comparison")!="official_match":warnings.append(f"{e['name']}: precon do EDHREC; conferência oficial independente pendente. Jogar com a lista original registrada, sem ajustes.")
+    levels=[c["estimate"] for c in context if c["estimate"] is not None]
+    if levels and max(levels)-min(levels)>=1:
+        warnings.append(f"Mesa mista B{min(levels)}–B{max(levels)} (estimativas onde disponíveis); diferença de nível pode influenciar o confronto.")
     config={"version":"0.3.0","format":fmt,"bracket":bracket,"preset":request["preset"],"experience":exp,"rules":{"variant":"commander_adapted_1v1" if fmt=="duel" else "commander_multiplayer","starting_life":request["starting_life"],"commander_damage":21,"free_mulligans":0 if fmt=="duel" else 1,"first_player_draw":fmt=="multiplayer","house_rules":[],"confirmed":False},"player_deck":ref(selected[0]),"opponent_decks":[ref(x) for x in selected[1:]],"confirmed":False}
     if request["starting_life"]!=40:config["rules"]["house_rules"].append("Vida inicial alterada por acordo.")
-    proposal={"protocol_version":PROTOCOL,"catalog_revision":revision,"mode":mode,"rules_snapshot":current_snapshot,"config":config,"opponent_pilots":[slot["pilot"] for slot in slots],"decks":[dict(ref(e),sha256=e["sha256"],deck_txt=e["deck_txt"],commanders=e["commanders"],name=e["name"]) for e in selected],"warnings":warnings}
+    proposal={"protocol_version":PROTOCOL,"catalog_revision":revision,"mode":"auto","bracket_context":context,"rules_snapshot":current_snapshot,"config":config,"selection_modes":["specific"]+[slot["mode"] for slot in slots],"opponent_pilots":[slot["pilot"] for slot in slots],"decks":[dict(ref(e),sha256=e["sha256"],deck_txt=e["deck_txt"],commanders=e["commanders"],name=e["name"]) for e in selected],"warnings":warnings}
     proposal["proposal_id"]=digest(proposal)
     return {"status":"review_required","errors":[],"proposal":proposal}
 def main():
@@ -128,6 +146,6 @@ def main():
     catalog,revision=load_catalog(a.catalog)
     if a.index:
         a.index.write_text(json.dumps(build_index(catalog,revision),ensure_ascii=False,separators=(",",":"))+"\n");return
-    if not a.request or not a.rules_snapshot:p.error("request e rules-snapshot obrigatórios; verificar fonte oficial vigente")
+    if not a.request:p.error("request obrigatório; usar rules-snapshot verificado para filtrar Bracket")
     print(json.dumps(review(catalog,revision,json.loads(a.request.read_text()),current_snapshot=a.rules_snapshot),ensure_ascii=False,indent=2))
 if __name__=="__main__":main()

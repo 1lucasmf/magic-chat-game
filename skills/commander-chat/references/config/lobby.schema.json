@@ -1,10 +1,13 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Commander Chat lobby — solicitação de revisão, não confirmação",
+  "title": "Commander Chat lobby — revisão; Bracket opcional",
   "type": "object",
   "properties": {
     "protocol_version": {
-      "const": "0.5.0"
+      "enum": [
+        "0.5.0",
+        "0.5.1"
+      ]
     },
     "catalog_revision": {
       "type": "string",
@@ -18,12 +21,18 @@
     },
     "mode": {
       "enum": [
+        "auto",
         "training",
         "verified"
-      ]
+      ],
+      "default": "auto",
+      "description": "Compatibilidade com 0.5.0; validação legal sempre obrigatória, sem modo extra na UI."
     },
     "bracket": {
-      "type": "integer",
+      "type": [
+        "integer",
+        "null"
+      ],
       "minimum": 1,
       "maximum": 5
     },
@@ -247,8 +256,6 @@
     "protocol_version",
     "catalog_revision",
     "format",
-    "mode",
-    "bracket",
     "preset",
     "experience",
     "starting_life",

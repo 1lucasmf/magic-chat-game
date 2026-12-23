@@ -1,7 +1,7 @@
 {
   "version": "0.3.0",
   "format": "duel",
-  "bracket": 3,
+  "bracket": null,
   "preset": "mesa_do_flavio",
   "experience": {
     "difficulty": "expert",
