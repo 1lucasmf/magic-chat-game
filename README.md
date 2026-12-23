@@ -1,4 +1,4 @@
-# Commander Chat v0.3.1
+# Commander Chat v0.4.0
 Plataforma não oficial de jogo e treinamento de Commander pelo chat: adversário experiente, árbitro, coach e decisões manuais. A documentação da plataforma é versionada aqui; as partidas continuam no ChatGPT. Nenhuma afiliação com Wizards of the Coast.
 
 ## Jogar
@@ -25,3 +25,10 @@ A skill é um protocolo, não um motor de regras independente. Perfis e schemas 
 Repositório público: nunca enviar ordens de grimório, mãos ocultas, checkpoints de jogo, segredos ou arquivos privados. Não copiar artes/textos integrais de cartas; referenciar originais e escrever descrições próprias. A skill instalada é uma cópia versionada e precisa ser atualizada explicitamente quando o protocolo mudar.
 
 Regras oficiais: https://magic.wizards.com/en/rules e https://magic.wizards.com/en/formats/commander.
+
+## Cadastro, matchmaking e estatísticas (v0.4)
+- Cadastro por lista TXT/MD ou link/nome de comandante no EDHREC Average Deck. Preserve lista e origem verificadas, nenhuma lista inventada.
+- Catálogo classifica Bracket, origem (precon, precon_upgraded, custom, edhrec_average), cores, tema, estilo e tags; filtra e sorteia versões elegíveis.
+- [Protocolo](skills/commander-chat/references/catalog/matchmaking.md) · [Taxonomia](skills/commander-chat/references/catalog/taxonomy.json) · [Snapshot Bracket](skills/commander-chat/references/catalog/bracket-rules.json).
+- [Estatísticas privadas](stats/README.md) — não publicar dados de partida no GitHub.
+- Testes locais: python -m unittest discover -s tests -v

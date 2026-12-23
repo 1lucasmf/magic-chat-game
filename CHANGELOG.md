@@ -1,4 +1,12 @@
 # Changelog
+## 0.4.0 – 2026-12-23
+- Cadastro por lista e EDHREC Average Deck com fonte e versão; validação estrutural e metadados.
+- Bracket com snapshot oficial de 14/12/2026, Game Changers, revisão estratégica e confiança via status.
+- Matchmaking por Bracket, origem, tema, cores, estilo, comandante e tags; sorteio de versões ativas, pool vazio explícito.
+- Perfis de piloto e taxonomia mecânica independentes da dificuldade.
+- Ledger privado e resumo estatístico por deck, oponentes, contexto, estilos e evolução; não publicar resultados.
+- Schemas do jogo v0.3.0 preservados, novos contratos catálogo/estatísticas v0.4.0.
+
 ## 0.3.1 – 2026-12-23
 - Fonte da skill Commander Chat com biblioteca versionada.
 - Catálogo, modelos TXT/JSON/MD e ficha original + explicação PT-BR.

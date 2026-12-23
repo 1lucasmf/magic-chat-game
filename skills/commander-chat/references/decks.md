@@ -11,3 +11,6 @@ Uma pasta por deck e versão: decks/<id>/<versão>/. Dentro: deck.txt (única li
 6. Cadastrar no catálogo apenas se o usuário autorizar a versão; atualizar changelog de deck em guia.md ou metadados. Listas do usuário podem ser privadas: confirmar antes de revelar dados de terceiros ou fontes privadas em repositório público.
 ## Durante jogo
 Sempre apresentar nome inglês (nome PT oficial quando disponível como alias), miniatura verificada ou link original como fallback, custo, P/T e resumo PT da habilidade relevante. Distinguir regras, interpretação e dica tática. Ao consultar carta, expandir o guia; se discrepância Oracle, pausar, corrigir e registrar data. Gatilhos devem ser reconhecidos pelo jogador conforme perfil; a descrição facilita, não automatiza decisão.
+
+## Cadastro e seleção v0.4
+Consultar catalog/matchmaking.md, catalog/catalog.schema.json, catalog/taxonomy.json e catalog/bracket-rules.json. Fonte lista ou Average Deck EDHREC; não confundir origem com nível. Catálogo só sorteia versões verificadas com bracket confirmado e vigente.

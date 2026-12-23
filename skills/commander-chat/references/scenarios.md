@@ -36,3 +36,14 @@ Execute com um cenário artificial rotulado; não alegar partida real. Antes/dep
 
 ## Critério de aceitação de experiência
 No celular e computador: iniciar com configuração, jogar um turno sem pedir para reexibir mão/recursos, reconhecer gatilho, lidar com resposta, declarar combate e pedir análise; sem rolagem horizontal necessária. Botões devem enviar ação real ou ter alternativa textual. Testes de interface nativa precisam ocorrer em conversa habilitada. Registrar versão, cenário, resultado observado e falhas antes de promover nova versão.
+
+## Regressões de catálogo e estatísticas v0.4
+- T31: cadastro por lista de 99 cartas → pendência, não sorteável.
+- T32: link EDHREC Average Deck com exportação incompleta → pedir lista/exportação; não preencher cartas.
+- T33: EDHREC filtro B3 com Ancient Tomb → piso B4 conforme snapshot 14/12/2026; explicar e confirmar.
+- T34: precon original versus upgrade → origem distinta; não inferir Bracket.
+- T35: sortear B3/precon e excluir meu deck → somente elegíveis, sem repetição; se zero, pedir lista ou link.
+- T36: adversário expert control independente de tags equipamentos; não forçar decisões incompatíveis com deck.
+- T37: finalizar partida, registrar uma vez; abandono/fixture excluídos; resultado externo self_reported.
+- T38: painel vazio → zero jogos, taxa indisponível. Separar multiplayer e duelo; mostrar N por grupo.
+- T39: perda de acesso ao arquivo privado/edição concorrente → avisar não persistência, não duplicar.

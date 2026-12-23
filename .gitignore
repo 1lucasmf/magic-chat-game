@@ -9,3 +9,6 @@ sessions/
 checkpoints/
 match-state*.json
 *.private.json
+Commander_Chat_Estatisticas.json
+stats/ledger.json
+stats/matches.json

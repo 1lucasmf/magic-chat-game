@@ -1,0 +1,125 @@
+{
+  "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+  "official_overview": "https://magic.wizards.com/en/formats/commander",
+  "effective_date": "2026-12-14",
+  "verified_at": "2026-12-23",
+  "brackets": {
+    "1": {
+      "name": "Exhibition",
+      "gc_max": 0,
+      "fast_mana_max": 0,
+      "two_card_combo": false,
+      "multiple_extra_turns": false,
+      "mass_land_denial": false,
+      "setup_turns_approx": 9
+    },
+    "2": {
+      "name": "Battlecruiser",
+      "gc_max": 0,
+      "fast_mana_max": 0,
+      "two_card_combo": false,
+      "multiple_extra_turns": false,
+      "mass_land_denial": false,
+      "setup_turns_approx": 8
+    },
+    "3": {
+      "name": "Clash",
+      "gc_max": 3,
+      "fast_mana_max": 0,
+      "two_card_combo": false,
+      "multiple_extra_turns": false,
+      "mass_land_denial": false,
+      "setup_turns_approx": 7
+    },
+    "4": {
+      "name": "High-Power",
+      "gc_max": 6,
+      "fast_mana_max": 3,
+      "two_card_combo": true,
+      "multiple_extra_turns": true,
+      "mass_land_denial": false,
+      "setup_turns_approx": 5
+    },
+    "5": {
+      "name": "Unlimited",
+      "gc_max": null,
+      "fast_mana_max": null,
+      "two_card_combo": true,
+      "multiple_extra_turns": true,
+      "mass_land_denial": true,
+      "setup_turns_approx": null
+    }
+  },
+  "game_changers": {
+    "disruption": [
+      "Aura Shards",
+      "Braids, Cabal Minion",
+      "Cyclonic Rift",
+      "Drannith Magistrate",
+      "Farewell",
+      "Fierce Guardianship",
+      "Force of Will",
+      "Glacial Chasm",
+      "Grand Arbiter Augustin IV",
+      "Humility",
+      "Narset, Parter of Veils",
+      "Notion Thief",
+      "Opposition Agent",
+      "Orcish Bowmasters",
+      "Teferi's Protection",
+      "Tergrid, God of Fright",
+      "The Tabernacle at Pendrell Vale"
+    ],
+    "tutors": [
+      "Crop Rotation",
+      "Demonic Consultation",
+      "Demonic Tutor",
+      "Enlightened Tutor",
+      "Entomb",
+      "Gamble",
+      "Gifts Ungiven",
+      "Imperial Seal",
+      "Intuition",
+      "Mystical Tutor",
+      "Natural Order",
+      "Survival of the Fittest",
+      "Tainted Pact",
+      "Vampiric Tutor",
+      "Worldly Tutor"
+    ],
+    "resource_advantage": [
+      "Bolas's Citadel",
+      "Field of the Dead",
+      "Griselbrand",
+      "Jeska's Will",
+      "Mana Drain",
+      "Necropotence",
+      "Rhystic Study",
+      "Seedborn Muse",
+      "Smothering Tithe",
+      "Sylvan Primordial",
+      "The One Ring"
+    ],
+    "permanent_fast_mana": [
+      "Ancient Tomb",
+      "Chrome Mox",
+      "Gaea's Cradle",
+      "Gemstone Caverns",
+      "Grim Monolith",
+      "Lion's Eye Diamond",
+      "Mana Vault",
+      "Mishra's Workshop",
+      "Mox Amber",
+      "Mox Diamond",
+      "Mox Opal",
+      "Serra's Sanctum"
+    ],
+    "combo_pieces": [
+      "Ad Nauseam",
+      "Displacer Kitten",
+      "Thassa's Oracle",
+      "Underworld Breach"
+    ]
+  },
+  "note": "Diretrizes de mesa, não regras de legalidade. Verificar fonte atual antes de classificar; não contar Sol Ring. Intenção e ritmo importam. Bracket 5 não implica cEDH."
+}

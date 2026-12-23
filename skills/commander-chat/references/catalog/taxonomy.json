@@ -1,0 +1,247 @@
+{
+  "version": "0.4.0",
+  "source_inspiration": "https://spellweave.app/pt-br/guides/edh-archetypes",
+  "styles": [
+    {
+      "id": "aggro",
+      "label": "Aggro",
+      "priorities": "pressiona cedo e ataca"
+    },
+    {
+      "id": "midrange",
+      "label": "Midrange",
+      "priorities": "desenvolve recursos, ameaças e respostas"
+    },
+    {
+      "id": "control",
+      "label": "Control",
+      "priorities": "administra ameaças e domina jogo longo"
+    },
+    {
+      "id": "combo",
+      "label": "Combo",
+      "priorities": "protege e monta sinergias de finalização dentro do Bracket"
+    },
+    {
+      "id": "tempo",
+      "label": "Tempo",
+      "priorities": "ameaças eficientes e interação que atrasa o adversário"
+    },
+    {
+      "id": "ramp",
+      "label": "Ramp",
+      "priorities": "acelera para ameaças grandes"
+    },
+    {
+      "id": "political",
+      "label": "Político",
+      "priorities": "adapta ataques e acordos à mesa multiplayer"
+    }
+  ],
+  "mechanic_tags": [
+    {
+      "id": "tokens",
+      "label": "Fichas"
+    },
+    {
+      "id": "aristocrats",
+      "label": "Sacrifício e morte"
+    },
+    {
+      "id": "tribal",
+      "label": "Tribo/tipo de criatura"
+    },
+    {
+      "id": "voltron",
+      "label": "Fortalecer um combatente"
+    },
+    {
+      "id": "equipment",
+      "label": "Equipamentos"
+    },
+    {
+      "id": "auras",
+      "label": "Auras"
+    },
+    {
+      "id": "stompy",
+      "label": "Criaturas grandes"
+    },
+    {
+      "id": "reanimator",
+      "label": "Reanimação"
+    },
+    {
+      "id": "graveyard",
+      "label": "Cemitério"
+    },
+    {
+      "id": "self_mill",
+      "label": "Automill"
+    },
+    {
+      "id": "mill",
+      "label": "Mill"
+    },
+    {
+      "id": "spellslinger",
+      "label": "Instantâneas e feitiços"
+    },
+    {
+      "id": "storm",
+      "label": "Cadeia de mágicas"
+    },
+    {
+      "id": "burn",
+      "label": "Dano direto"
+    },
+    {
+      "id": "wheels",
+      "label": "Troca de mãos"
+    },
+    {
+      "id": "impulse_draw",
+      "label": "Compra impulsiva"
+    },
+    {
+      "id": "blink",
+      "label": "Exílio e retorno"
+    },
+    {
+      "id": "landfall",
+      "label": "Gatilhos de terrenos"
+    },
+    {
+      "id": "lands_matter",
+      "label": "Sinergia de terrenos"
+    },
+    {
+      "id": "artifacts",
+      "label": "Artefatos"
+    },
+    {
+      "id": "enchantress",
+      "label": "Encantamentos"
+    },
+    {
+      "id": "treasure",
+      "label": "Tesouros"
+    },
+    {
+      "id": "counters",
+      "label": "Marcadores"
+    },
+    {
+      "id": "lifegain",
+      "label": "Ganho de vida"
+    },
+    {
+      "id": "superfriends",
+      "label": "Planeswalkers"
+    },
+    {
+      "id": "energy",
+      "label": "Energia"
+    },
+    {
+      "id": "vehicles",
+      "label": "Veículos"
+    },
+    {
+      "id": "sagas",
+      "label": "Sagas"
+    },
+    {
+      "id": "legends",
+      "label": "Lendárias"
+    },
+    {
+      "id": "stax",
+      "label": "Restrições de recursos"
+    },
+    {
+      "id": "discard",
+      "label": "Descarte"
+    },
+    {
+      "id": "group_slug",
+      "label": "Dano generalizado"
+    },
+    {
+      "id": "forced_combat",
+      "label": "Combate forçado"
+    },
+    {
+      "id": "pillow_fort",
+      "label": "Defesa preventiva"
+    },
+    {
+      "id": "group_hug",
+      "label": "Benefícios compartilhados"
+    },
+    {
+      "id": "infect",
+      "label": "Veneno"
+    },
+    {
+      "id": "clones",
+      "label": "Cópias"
+    },
+    {
+      "id": "extra_combat",
+      "label": "Combates adicionais"
+    },
+    {
+      "id": "mutate",
+      "label": "Mutação"
+    },
+    {
+      "id": "polymorph",
+      "label": "Transformação"
+    },
+    {
+      "id": "outlaws",
+      "label": "Fora da lei"
+    },
+    {
+      "id": "upkeep",
+      "label": "Gatilhos de manutenção"
+    },
+    {
+      "id": "big_mana",
+      "label": "Grande produção de mana"
+    }
+  ],
+  "origin_types": [
+    "precon",
+    "precon_upgraded",
+    "custom",
+    "edhrec_average"
+  ],
+  "source_types": [
+    "list",
+    "edhrec_average"
+  ],
+  "difficulty": [
+    "casual",
+    "advanced",
+    "expert"
+  ],
+  "pace": [
+    "fast",
+    "midrange",
+    "long"
+  ],
+  "win_conditions": [
+    "combat",
+    "commander_damage",
+    "value",
+    "combo",
+    "drain",
+    "burn",
+    "mill",
+    "poison",
+    "other"
+  ],
+  "note": "Estilo estratégico é distinto de tema/mecânica e dificuldade do piloto."
+}

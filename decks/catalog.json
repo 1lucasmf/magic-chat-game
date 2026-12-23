@@ -1,6 +1,5 @@
 {
-  "version": "0.3.1",
+  "version": "0.4.0",
   "entries": [],
-  "status": "Nenhum deck completo cadastrado. Importar listas reais antes de iniciar partidas.",
-  "entry_fields": ["id", "version", "name", "status", "commanders", "deck_txt", "manifest_json", "guide_md"]
+  "status": "Sem decks completos cadastrados. Importar lista real ou Average Deck do EDHREC; validar antes de sortear."
 }

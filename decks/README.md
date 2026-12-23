@@ -24,3 +24,6 @@ Cada nova versão terá sua própria pasta; não sobrescrever versões históric
 - [Modelo do guia](templates/guia.md).
 - [Modelo de metadados](templates/deck.json).
 - [Modelo TXT](templates/deck.txt).
+
+## v0.4 — Cadastro e filtros
+Importe lista ou Average Deck conforme [protocolo](../skills/commander-chat/references/catalog/matchmaking.md). O catálogo segue [schema](../skills/commander-chat/references/catalog/catalog.schema.json). A tag precon requer comparação com lista oficial original. Não inferir Bracket por origem. A versão ativa de cada deck é a única sorteável; versões antigas seguem acessíveis por escolha explícita.

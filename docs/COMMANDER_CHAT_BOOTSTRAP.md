@@ -1,4 +1,4 @@
-# Commander Chat v0.3.1 — protocolo portátil
+# Commander Chat v0.4.0 — protocolo portátil
 Este arquivo é o padrão de execução quando a árvore da skill não estiver acessível. Use-o no projeto Magic em novas conversas. Idioma português. Nenhuma lista de deck incluída. Não é motor independente nem promete persistência. Controlos nativos quando habilitados; fallback textual sempre válido.
 
 ## Inicialização obrigatória
@@ -64,3 +64,6 @@ Consultar regras e Oracle atuais quando necessário. Resumir em português sem i
 
 ## Biblioteca versionada (v0.3.1)
 Consultar https://github.com/1lucasmf/magic-chat-game/tree/main/decks e seu catálogo. Cadastrar cada versão com deck.txt (nome inglês), deck.json e guia.md (uma ficha PT-BR por carta distinta, com link original e texto explicativo de mecânicas, timing, custos, gatilhos e restrições). Usar os modelos do diretório decks/templates. Nunca publicar estados privados; versionar decks somente com autorização. Usar validação estrutural de TXT quando Python estiver disponível; regras completas ainda requerem verificação.
+
+## Evolução v0.4
+Aceitar cadastro por lista ou link/nome de comandante EDHREC Average Deck. Verificar lista completa, Oracle, banimentos, cor, comandantes, Bracket atual e guia. Classificar Bracket por restrições (conferir site oficial atual) e intenção estratégica; registrar source_bracket separado. Classificar origem precon (comparar original), precon_upgraded, custom, edhrec_average; tags de motores (tribal, tokens, equipment, treasure, control, etc.), estilo aggro/midrange/control/combo/tempo/ramp/political, ritmo e condição de vitória. No configurador, selecionar/sortear decks verificados ativos por filtros de Bracket, origem, tema, comandante, estilo/tags/cores, sem relaxar filtros silenciosamente. Pool vazio pede lista/link. Perfil de piloto auto ou estilo escolhido, independente de dificuldade. Ao terminar partido, registrar resultado privado em Commander_Chat_Estatisticas.json com ID único e versão, distinguir duelo/multiplayer/chat/EDHPlay/físico, vitórias/derrotas/empates, turnos, métricas conhecidas, aprendizados; não registrar fixtures ou abandono como derrota. O repositório público não guarda dados privados.
