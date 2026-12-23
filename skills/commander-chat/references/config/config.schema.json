@@ -1,0 +1,297 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Commander Chat — configuração",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "0.3.0"
+    },
+    "format": {
+      "enum": [
+        "duel",
+        "multiplayer"
+      ]
+    },
+    "bracket": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "preset": {
+      "enum": [
+        "mesa_do_flavio",
+        "aprendizado",
+        "competitivo",
+        "personalizado"
+      ]
+    },
+    "experience": {
+      "type": "object",
+      "properties": {
+        "difficulty": {
+          "enum": [
+            "casual",
+            "advanced",
+            "expert"
+          ]
+        },
+        "coach": {
+          "enum": [
+            "instructive",
+            "guided",
+            "review",
+            "on_demand"
+          ]
+        },
+        "triggers": {
+          "enum": [
+            "explicit",
+            "hint",
+            "manual"
+          ]
+        },
+        "corrections": {
+          "enum": [
+            "learning",
+            "strict"
+          ]
+        },
+        "view": {
+          "enum": [
+            "adaptive",
+            "full",
+            "compact"
+          ]
+        },
+        "referee": {
+          "const": true
+        }
+      },
+      "required": [
+        "difficulty",
+        "coach",
+        "triggers",
+        "corrections",
+        "view",
+        "referee"
+      ],
+      "additionalProperties": false
+    },
+    "rules": {
+      "type": "object",
+      "properties": {
+        "variant": {
+          "enum": [
+            "commander_adapted_1v1",
+            "commander_multiplayer",
+            "custom_agreed"
+          ]
+        },
+        "starting_life": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "commander_damage": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "free_mulligans": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "first_player_draw": {
+          "type": "boolean"
+        },
+        "house_rules": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "confirmed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "variant",
+        "starting_life",
+        "commander_damage",
+        "free_mulligans",
+        "first_player_draw",
+        "house_rules",
+        "confirmed"
+      ],
+      "additionalProperties": false
+    },
+    "player_deck": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "version": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "version"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "opponent_decks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 3
+    },
+    "confirmed": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "version",
+    "format",
+    "bracket",
+    "preset",
+    "experience",
+    "rules",
+    "player_deck",
+    "opponent_decks",
+    "confirmed"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "confirmed": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "player_deck": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "version": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "version"
+            ],
+            "additionalProperties": false
+          },
+          "rules": {
+            "properties": {
+              "confirmed": {
+                "const": true
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "format": {
+            "const": "duel"
+          },
+          "confirmed": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "opponent_decks": {
+            "minItems": 1,
+            "maxItems": 1
+          },
+          "rules": {
+            "properties": {
+              "variant": {
+                "enum": [
+                  "commander_adapted_1v1",
+                  "custom_agreed"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "format": {
+            "const": "multiplayer"
+          },
+          "confirmed": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "opponent_decks": {
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "rules": {
+            "properties": {
+              "variant": {
+                "enum": [
+                  "commander_multiplayer",
+                  "custom_agreed"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

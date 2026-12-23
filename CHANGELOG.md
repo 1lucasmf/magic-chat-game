@@ -1,0 +1,20 @@
+# Changelog
+## 0.3.1 – 2026-12-23
+- Fonte da skill Commander Chat com biblioteca versionada.
+- Catálogo, modelos TXT/JSON/MD e ficha original + explicação PT-BR.
+- Validador estrutural de deck TXT, sem motor de regras.
+- Schemas de protocolo permanecem v0.3.0 por compatibilidade.
+- Repositório público: não versionar informações privadas de partida.
+
+## 0.3.0 – 2026-12-23
+- Consolidação do protótipo de jogo nativo em contrato reutilizável.
+- Configurador antes de qualquer partida, com presets e seleção independente de adversário, coach, lembretes, correções e visualização.
+- Papéis distintos, agência manual, gatilhos obrigatórios preservados e pistas graduais.
+- Visualização responsiva, ações de texto/botões e controle de revisões.
+- Schemas de configuração, estado privado, visão pública, eventos e metadados de decks; cenários de regressão.
+- Instruções de projeto, bootstrap portátil e estrutura para versionamento.
+- Não inclui motor de regras, listas de decks, instalação ou publicação automática.
+## 0.2.0 – protótipo de conversa
+- Validação da apresentação com Lucas: mesa, miniaturas, mão selecionável, botões, três papéis.
+## 0.1.0 – protótipo de conversa
+- Primeira estrutura de visão completa/compacta/tática.

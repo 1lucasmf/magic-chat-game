@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commander Chat"
+  short_description: "Jogue e aprenda Commander pelo chat"
+  default_prompt: "Use $commander-chat para configurar uma nova partida de Commander."

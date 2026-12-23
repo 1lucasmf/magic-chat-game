@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evento auditável — projeção pública deve redigir segredos",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.3.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "match_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision_before": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "revision_after": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "actor": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "setup",
+        "shuffle",
+        "mulligan",
+        "draw",
+        "land",
+        "cast",
+        "activate",
+        "trigger",
+        "priority",
+        "resolve",
+        "combat",
+        "damage",
+        "zone_change",
+        "state_based",
+        "phase_change",
+        "correction",
+        "checkpoint",
+        "finish",
+        "rejected"
+      ]
+    },
+    "visibility": {
+      "enum": [
+        "private",
+        "public",
+        "actor_only"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "affected_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "before": {},
+          "after": {}
+        },
+        "required": [
+          "path",
+          "before",
+          "after"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "parent_event": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "match_id",
+    "revision_before",
+    "revision_after",
+    "actor",
+    "kind",
+    "visibility",
+    "summary",
+    "sources",
+    "affected_ids",
+    "changes",
+    "parent_event"
+  ],
+  "additionalProperties": false
+}

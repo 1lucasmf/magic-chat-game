@@ -1,0 +1,39 @@
+{
+  "version": "0.3.0",
+  "presets": {
+    "mesa_do_flavio": {
+      "label": "Mesa do Flávio",
+      "experience": {
+        "difficulty": "expert",
+        "coach": "guided",
+        "triggers": "hint",
+        "corrections": "learning",
+        "view": "adaptive",
+        "referee": true
+      }
+    },
+    "aprendizado": {
+      "label": "Aprendizado",
+      "experience": {
+        "difficulty": "advanced",
+        "coach": "instructive",
+        "triggers": "explicit",
+        "corrections": "learning",
+        "view": "adaptive",
+        "referee": true
+      }
+    },
+    "competitivo": {
+      "label": "Competitivo",
+      "experience": {
+        "difficulty": "expert",
+        "coach": "on_demand",
+        "triggers": "manual",
+        "corrections": "strict",
+        "view": "adaptive",
+        "referee": true
+      }
+    }
+  },
+  "custom_behavior": "Ao editar um campo de experiência, marcar personalizado. Ao trocar preset, aplicar todos os campos de experiência. Formato, decks e regras permanecem independentes."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "<id-do-deck>",
+  "version": "<versao>",
+  "name": "<nome>",
+  "status": "pending",
+  "bracket": null,
+  "source": "<fonte real autorizada>",
+  "verified_at": null,
+  "commanders": ["<nome original do comandante>"],
+  "cards": [],
+  "custom_agreement": false,
+  "notes": ["Modelo, não utilizar como deck jogável."]
+}

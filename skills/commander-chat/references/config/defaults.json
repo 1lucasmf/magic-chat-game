@@ -1,0 +1,26 @@
+{
+  "version": "0.3.0",
+  "format": "duel",
+  "bracket": 3,
+  "preset": "mesa_do_flavio",
+  "experience": {
+    "difficulty": "expert",
+    "coach": "guided",
+    "triggers": "hint",
+    "corrections": "learning",
+    "view": "adaptive",
+    "referee": true
+  },
+  "rules": {
+    "variant": "commander_adapted_1v1",
+    "starting_life": 40,
+    "commander_damage": 21,
+    "free_mulligans": 0,
+    "first_player_draw": false,
+    "house_rules": [],
+    "confirmed": false
+  },
+  "player_deck": null,
+  "opponent_decks": [],
+  "confirmed": false
+}

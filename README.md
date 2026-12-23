@@ -1,5 +1,27 @@
-# Commander Chat
+# Commander Chat v0.3.1
+Plataforma não oficial de jogo e treinamento de Commander pelo chat: adversário experiente, árbitro, coach e decisões manuais. A documentação da plataforma é versionada aqui; as partidas continuam no ChatGPT. Nenhuma afiliação com Wizards of the Coast.
 
-Plataforma de jogo e treinamento de Commander por meio do chat. Documentação, skill e biblioteca de decks serão organizadas neste repositório.
+## Jogar
+1. Use a skill Commander Chat (ou leia docs/COMMANDER_CHAT_BOOTSTRAP.md com as instruções de projeto).
+2. Diga **Vamos jogar Commander.** Confirme configuração, formato, decks e regras antes de iniciar.
+3. Escolha decks reais registrados ou forneça listas, sem inventar cartas. O padrão de experiência é expert/guided/hint/learning/adaptive, Bracket 3 sujeito ao acordo.
+4. A interface adapta-se a celular e computador. Controles interativos quando disponíveis, texto sempre funciona.
 
-Projeto não oficial, sem afiliação com Wizards of the Coast. Não contém motor completo de regras nem arquivos privados de partidas.
+## Organização
+- [skills/commander-chat](skills/commander-chat/SKILL.md): fonte da skill, referências, schemas e validador estrutural.
+- [decks](decks/README.md): biblioteca versionada; TXT para importar, JSON de inventário, MD para aprender.
+- [docs](docs/PROJECT_INSTRUCTIONS.md): instruções de projeto, bootstrap portátil e validação.
+- [CHANGELOG](CHANGELOG.md): histórico de evolução.
+
+## Cadastrar decks
+Ver [padrão e modelos](decks/README.md). Cada carta preserva nome original e referência verificável, com descrição própria em português. A lista TXT não contém comentários, tokens ou traduções inventadas. Use o validador com Python 3:
+
+    python skills/commander-chat/scripts/validate_deck.py decks/<id>/<versao>/deck.txt --commander "Nome original"
+
+Para múltiplos comandantes, repetir --commander. Exceções de singleton devem ser confirmadas e passadas por --allow-repeat. Valida apenas estrutura e contagem; não prova legalidade, identidade de cor, texto Oracle, Bracket ou cobertura do guia.
+
+## Limites e privacidade
+A skill é um protocolo, não um motor de regras independente. Perfis e schemas de configuração/estado mantêm versão 0.3.0. Botões dependem dos recursos da conversa. Não há garantia de isolamento técnico ou persistência privada; ao perder estado, não fabricar continuação. Esta versão não inclui decks completos. O catálogo começa vazio.
+Repositório público: nunca enviar ordens de grimório, mãos ocultas, checkpoints de jogo, segredos ou arquivos privados. Não copiar artes/textos integrais de cartas; referenciar originais e escrever descrições próprias. A skill instalada é uma cópia versionada e precisa ser atualizada explicitamente quando o protocolo mudar.
+
+Regras oficiais: https://magic.wizards.com/en/rules e https://magic.wizards.com/en/formats/commander.
