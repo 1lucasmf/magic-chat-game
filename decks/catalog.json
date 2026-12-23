@@ -2451,6 +2451,8 @@
       "colors": [
         "W",
         "U",
+        "B",
+        "R",
         "G"
       ],
       "themes": [
@@ -2463,7 +2465,8 @@
       "tags": [
         "counters",
         "tribal",
-        "legends"
+        "legends",
+        "tokens"
       ],
       "pace": "midrange",
       "win_conditions": [
@@ -2580,7 +2583,8 @@
           "Missing exact Oracle metadata: tireless provisioner",
           "Missing exact Oracle metadata: mystic remora",
           "Missing exact Oracle metadata: conclave mentor",
-          "Missing exact Oracle metadata: winding constrictor"
+          "Missing exact Oracle metadata: winding constrictor",
+          "Leonardo permite identidade de cinco cores e Partner — Character select. Ver notas oficiais TMNT: https://media.wizards.com/2026/downloads/TMT_Release_Notes_eM8Yplm3UV/u17aHk8iV1_EN_MTGTMT_ReleaseNotes_20251001.pdf#page=6. Metadados completos ainda pendentes."
         ]
       }
     }

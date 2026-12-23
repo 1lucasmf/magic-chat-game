@@ -16,7 +16,7 @@
 | [The Witcher — Chevill](witcher/referencia/deck.txt) | referencia | custom | control | B/G | B4 sugerido (piso B4) | 4 | 1 |
 | [Tidus — Counter Blitz](tidus/original/deck.txt) | original | custom | midrange | W/U/G | B3 sugerido | 3 | 1 |
 | [Ghalta — Primal Hunger](ghalta/original/deck.txt) | original | custom | ramp | G | B3 sugerido | 3 | 1 |
-| [Leonardo & Michelangelo](leonardo/original/deck.txt) | original | custom | midrange | W/U/G | B4 sugerido (piso B4) | 3 | 1 |
+| [Leonardo & Michelangelo](leonardo/original/deck.txt) | original | custom | midrange | W/U/B/R/G | B4 sugerido (piso B4) | 3 | 1 |
 
 ## Pendências
 - Completar as fichas de todas as cartas no [índice PT-BR](cartas.md); guias atuais são iniciais. A lista pública de referência não contém artes copiadas.
