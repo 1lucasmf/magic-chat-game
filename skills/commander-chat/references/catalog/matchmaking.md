@@ -19,3 +19,6 @@ Em "Vamos jogar", mostrar meu deck, adversário específico/aleatório, Bracket,
 - "quero enfrentar [comandante]": buscar catálogo primeiro; sem match oferecer Average Deck EDHREC ou pedir lista. Cadastrar antes de jogar.
 - Zero resultados/menos do que necessários: exibir filtros e quantidade, oferecer alternativas sem relaxar silenciosamente, solicitar lista/link; não fabricar adversário. Usar select_decks.py se Python disponível, sem RNG declarar escolha manual.
 - Perfil piloto auto, aggro, midrange, control, combo, tempo, ramp, political. Dificuldade casual/advanced/expert independente. Escolher perfil compatível com o deck, não fazer jogada ruim para encaixar rótulo.
+
+## v0.5 — Lobby e treino opt-in
+Usar prepare_lobby.py e o índice compacto para separar intenção de setup e proposta resolvida. Modo normal continua verified; treino permite apenas listas com estrutura, metadados, comandante e legalidade conferidos, revisão Oracle imediata e aceite explícito de pendências. Conversar sobre Bracket preliminar; sorteio de treino filtra estimativa exata e família única. Não promover para verified. A seleção concreta é congelada na proposta; nunca sortear de novo ao confirmar.

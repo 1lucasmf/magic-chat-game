@@ -1,10 +1,10 @@
-# Commander Chat v0.4.0
+# Commander Chat v0.5.0
 Plataforma não oficial de jogo e treinamento de Commander pelo chat: adversário experiente, árbitro, coach e decisões manuais. A documentação da plataforma é versionada aqui; as partidas continuam no ChatGPT. Nenhuma afiliação com Wizards of the Coast.
 
 ## Jogar
 1. Use a skill Commander Chat (ou leia docs/COMMANDER_CHAT_BOOTSTRAP.md com as instruções de projeto).
 2. Diga **Vamos jogar Commander.** Confirme configuração, formato, decks e regras antes de iniciar.
-3. Escolha decks reais registrados ou forneça listas, sem inventar cartas. O padrão de experiência é expert/guided/hint/learning/adaptive, Bracket 3 sujeito ao acordo.
+3. Escolha meu deck e um adversário (duelo) ou três adversários (mesão), por versão ou sorteio filtrado. Revise a seleção, confirme a proposta antes de abrir mãos. Escolha decks reais registrados ou forneça listas, sem inventar cartas. O padrão de experiência é expert/guided/hint/learning/adaptive, Bracket 3 sujeito ao acordo.
 4. A interface adapta-se a celular e computador. Controles interativos quando disponíveis, texto sempre funciona.
 
 ## Organização
@@ -21,7 +21,7 @@ Ver [padrão e modelos](decks/README.md). Cada carta preserva nome original e re
 Para múltiplos comandantes, repetir --commander. Exceções de singleton devem ser confirmadas e passadas por --allow-repeat. Valida apenas estrutura e contagem; não prova legalidade, identidade de cor, texto Oracle, Bracket ou cobertura do guia.
 
 ## Limites e privacidade
-A skill é um protocolo, não um motor de regras independente. Perfis e schemas de configuração/estado mantêm versão 0.3.0. Botões dependem dos recursos da conversa. Não há garantia de isolamento técnico ou persistência privada; ao perder estado, não fabricar continuação. Esta versão não inclui decks completos. O catálogo começa vazio.
+A skill é um protocolo, não um motor de regras independente. Perfis e schemas de configuração/estado mantêm versão 0.3.0. Botões dependem dos recursos da conversa. Não há garantia de isolamento técnico ou persistência privada; ao perder estado, não fabricar continuação. O catálogo inclui 45 listas versionadas (26 famílias, 16 precons), 42 com estrutura, identidade e legalidade conferidas no snapshot; guias e Brackets podem estar preliminares. Modo treino opt-in; validar fontes atuais na abertura.
 Repositório público: nunca enviar ordens de grimório, mãos ocultas, checkpoints de jogo, segredos ou arquivos privados. Não copiar artes/textos integrais de cartas; referenciar originais e escrever descrições próprias. A skill instalada é uma cópia versionada e precisa ser atualizada explicitamente quando o protocolo mudar.
 
 Regras oficiais: https://magic.wizards.com/en/rules e https://magic.wizards.com/en/formats/commander.
@@ -35,3 +35,18 @@ Regras oficiais: https://magic.wizards.com/en/rules e https://magic.wizards.com/
 
 ## Inventário inicial de decks
 Consulte [decks/INVENTARIO.md](decks/INVENTARIO.md) para as famílias, versões e categorias; as listas são preservadas em TXT, prontas para revisão e exportação.
+
+## v0.5 — Lobby, celular e cartas
+- [Lobby mobile-first](skills/commander-chat/references/interface/lobby.md) e [miniaturas reais](skills/commander-chat/references/interface/card-visuals.md).
+- [Índice compacto](decks/lobby-index.json): gerado do catálogo, revisões de lista e disponibilidade. Usar prepare_lobby.py para resolver escolhas e initialize_match.py para inicializar mão e estado privado após confirmação; não são motor completo de regras.
+- Nova conversa: escrever “Vamos jogar Commander” ou mencionar a skill Commander Chat. A experiência interativa depende do cliente; alternativa textual sempre disponível.
+
+### Snapshot da skill
+
+Para empacotar o catálogo público atualizado como fallback sem copiar dados privados:
+
+```bash
+python skills/commander-chat/scripts/build_snapshot.py . /caminho/skill/assets/catalog
+```
+
+O snapshot contém somente índice e listas TXT com hashes conferidos; o Oracle e as regras ainda devem ser verificados antes da partida.

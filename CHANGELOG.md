@@ -1,4 +1,10 @@
 # Changelog
+## 0.5.0 – 2026-12-23
+- Lobby mobile-first com seleção explícita e por filtros: duelo 1+1 ou mesão 1+3, versões e pilotos independentes; revisão antes de confirmar.
+- Índice compacto com catálogo versionado, seleção sem duplicar famílias, modo treino opt-in separado de verified, checks de revisão e hash.
+- Inicialização executável de estado privado e mão inicial por embaralhamento real, projeção pública e verificador estrutural inicial; não é motor completo de Magic.
+- Miniaturas de cartas originais, explicação PT-BR on demand, visualização responsiva e fallback por texto/link.
+
 ## 0.4.3 – 2026-12-23
 - 20 fontes EDHREC processadas: 18 versões novas (14 precons e 4 Average Decks B3), 2 duplicatas exatas reutilizadas. Total de 45 listas em 26 famílias, 16 precons.
 - Normalização de aliases impressos e cartas de múltiplas faces por Oracle, mantendo a composição e os nomes EDHREC registrados.
