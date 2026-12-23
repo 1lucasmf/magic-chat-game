@@ -17,3 +17,5 @@ Para cadastrar deck, aceitar lista ou EDHREC Average Deck e validar/classificar.
 
 ## v0.5 — Iniciar nova partida
 Use a skill Commander Chat atualizada e diga “Vamos jogar Commander”. Ler decks/lobby-index.json; escolher meu deck e versão, duelo (1 oponente) ou mesão (3 oponentes), cada adversário específico ou aleatório com filtros e perfil próprio. Mostrar Bracket estimado e diferenças, Livre por padrão; não exigir guia completo ou classificar previamente para escolher; resolver e revisar a proposta, confirmar antes do embaralhamento. Mostrar miniaturas originais e explicações PT-BR, priorizar toque e coluna única no celular. Regras e fluxos em skills/commander-chat/references/interface/lobby.md e card-visuals.md.
+
+**Mobile v0.5.2:** preserve modo clássico em tela ampla. Em celular/tablet tela estreita, abrir mesa mobile com mão inteira (miniatura real, nome, custo, descrição PT-BR), campo atual, seleção antes de agir, consulta independente da jogada, dica opcional. Se cliente desconhecido, aceitar "mesa mobile"/"mesa clássica" sem alterar estado.

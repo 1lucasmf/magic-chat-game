@@ -70,3 +70,6 @@ Aceitar cadastro por lista ou link/nome de comandante EDHREC Average Deck. Verif
 
 ## v0.5 — Iniciar nova partida
 Use a skill Commander Chat atualizada e diga “Vamos jogar Commander”. Ler decks/lobby-index.json; escolher meu deck e versão, duelo (1 oponente) ou mesão (3 oponentes), cada adversário específico ou aleatório com filtros e perfil próprio. Mostrar Bracket estimado e diferenças, Livre por padrão; não exigir guia completo ou classificar previamente para escolher; resolver e revisar a proposta, confirmar antes do embaralhamento. Mostrar miniaturas originais e explicações PT-BR, priorizar toque e coluna única no celular. Regras e fluxos em skills/commander-chat/references/interface/lobby.md e card-visuals.md.
+
+## v0.5.2 — Modo mobile sem alterar o clássico
+Se tela pequena ou pedido explícito, usar protocolo mobile: placar, campo de todos, mão própria inteira com miniaturas reais, nome/custo e efeito PT-BR, ação após inspeção de carta e escolha explícita do jogador, árbitro/pistas preservados. Coach guided mobile espera intenção/dica solicitada, não dá jogada recomendada. Em navegador/desktop amplo preservar layout clássico. Se cliente incerto, aceitar “mesa mobile” ou “mesa clássica” sem mudar estado; usar largura real quando disponível. Se imagem/interação não disponível, link verificado, descrição e comandos textuais, não prometer renderização.

@@ -1,4 +1,4 @@
-# Commander Chat v0.5.1
+# Commander Chat v0.5.2
 Plataforma não oficial de jogo e treinamento de Commander pelo chat: adversário experiente, árbitro, coach e decisões manuais. A documentação da plataforma é versionada aqui; as partidas continuam no ChatGPT. Nenhuma afiliação com Wizards of the Coast.
 
 ## Jogar
@@ -50,3 +50,6 @@ python skills/commander-chat/scripts/build_snapshot.py . /caminho/skill/assets/c
 ```
 
 O snapshot contém somente índice e listas TXT com hashes conferidos; o Oracle e as regras ainda devem ser verificados antes da partida.
+
+## v0.5.2 — Mesa mobile
+[Protocolo de autonomia e visualização mobile](skills/commander-chat/references/interface/mobile.md): mão inteira, informações neutras, consulta antes da ação, modo clássico em tela ampla. O helper prepare_mobile_view.py confere cobertura e revisão a partir de estado público. Teste real Android ainda necessário. [Estudo ChatGPT Sites](docs/SITES_FEASIBILITY.md) — sem implantação.

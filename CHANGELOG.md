@@ -1,4 +1,10 @@
 # Changelog
+## 0.5.2 — Mesa mobile e autonomia (2026-12-23)
+- Protocolo separado por apresentação, preservando modo clássico.
+- Mão toda consultável, miniaturas e explicações, seleção neutra e ação confirmada.
+- Coach guided mobile sem pilotar; árbitro e triggers mantidos.
+- Projeção mobile somente de leitura e testes de cobertura; estudo Sites, sem publicação de app.
+
 ## 0.5.1 — Bracket como contexto (2026-12-23)
 - Lobby Livre por padrão; Bracket selecionado apenas filtra sorteios, escolhas específicas preservadas.
 - Removido modo treino/verificado do setup; verificação legal continua obrigatória antes da partida.

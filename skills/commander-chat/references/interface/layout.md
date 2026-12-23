@@ -20,4 +20,7 @@ Após comando "Vamos jogar", abrir configurador com minhas opções de deck e ve
 Comando "Minhas estatísticas": ler arquivo privado, filtrar contexto/modalidade/dificuldade/período. Cards de partidas concluídas, vitórias/W-L-D, taxa de vitória, deck/versionamento, pontos de melhoria; gráfico/tabela compacta por deck e oponente com N, destaques por arquétipo/triggers desde que observados. Se nenhum jogo registrado, mostrar N=0, sem percentual e sem ranking fictício. Em multiplayer, presença do oponente não é confronto direto; separar formatos. Nunca revelar dados privados em link público.
 
 ## v0.5 — Setup funcional e miniaturas
-O [lobby](lobby.md) é a entrada obrigatória (formatos, meu deck, adversário(s), filtros, perfis, revisão, treino/verificado). A apresentação das cartas segue [card-visuals](card-visuals.md), com modo mobile-first. Modo compacto mantém miniaturas da mão; a mesa completa e o tático exibem permanentes relevantes.
+O [lobby](lobby.md) é a entrada obrigatória (formatos, meu deck, adversário(s), filtros, perfis, revisão, Bracket livre/opcional). A apresentação das cartas segue [card-visuals](card-visuals.md), com modo mobile-first. Modo compacto mantém miniaturas da mão; a mesa completa e o tático exibem permanentes relevantes.
+
+## v0.5.2 — Apresentação mobile independente
+Em tela ampla, preservar as regras de layout anteriores. Em tela estreita ou por escolha explícita, [mesa mobile](mobile.md) prevalece sobre densidade compacta/adaptativa: mão inteira com miniaturas, custo, efeito PT-BR e inspeção sem mutação, coach não recomendador antes da decisão. Se modo incerto, escolha leve Mesa mobile / Mesa clássica.
