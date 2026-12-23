@@ -1,4 +1,8 @@
 # Changelog
+## 0.4.2 – 2026-12-23
+- EDHPlay como referência das listas jogadas, EDHREC como fonte prioritária de Average Deck, sinergias e propostas de upgrades; preservar composição e acompanhar versões sem sincronização presumida.
+- Sem alteração das listas existentes ou reclassificação automática de origem/Bracket.
+
 ## 0.4.1 – 2026-12-23
 - Importação inicial de 27 listas de 100 cartas em 13 famílias, versionadas e classificadas por origem, estratégia, cores e mecânicas.
 - Catálogo com metadados Oracle, piso de Bracket e referência PT-BR compartilhada; avaliação estratégica e fichas incompletas explicitamente pendentes, sem relaxar critérios de sorteio.
