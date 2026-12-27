@@ -1,96 +1,97 @@
 1 Scarlet Witch, Chaotic Avenger
-
-1 Cascade Bluffs
+1 Sol Ring
+1 Arcane Signet
+1 Izzet Signet
+1 Talisman of Creativity
+1 Fellwar Stone
+1 Thought Vessel
+1 Swiftfoot Boots
+1 Lightning Greaves
+1 Mask of Memory
+1 Scroll Rack
+1 Faithless Looting
+1 Ponder
+1 Preordain
+1 Brainstorm
+1 Expressive Iteration
+1 Consider
+1 Big Score
+1 Unexpected Windfall
+1 Jeska's Will
+1 Mystic Remora
+1 Rhystic Study
+1 Counterspell
+1 Arcane Denial
+1 Swan Song
+1 Negate
+1 An Offer You Can't Refuse
+1 Deflecting Swat
+1 Chaos Warp
+1 Abrade
+1 Pongify
+1 Rapid Hybridization
+1 Vandalblast
+1 Cyclonic Rift
+1 Blasphemous Act
+1 Chain Reaction
+1 Reforge the Soul
+1 Mizzix's Mastery
+1 Past in Flames
+1 Treasure Cruise
+1 Dig Through Time
+1 Temporal Trespass
+1 Commit // Memory
+1 Jaya's Immolating Inferno
+1 Comet Storm
+1 Crackle with Power
+1 Aetherize
+1 Insurrection
+1 Clone Legion
+1 Through the Breach
+1 Show and Tell
+1 Galvanic Giant
+1 Storm-Kiln Artist
+1 Young Pyromancer
+1 Talrand, Sky Summoner
+1 Guttersnipe
+1 Electrostatic Field
+1 Third Path Iconoclast
+1 Birgi, God of Storytelling
+1 Goldspan Dragon
+1 Ancient Copper Dragon
+1 Terror of the Peaks
+1 Stormchaser Drake
+1 Sprite Dragon
+1 Murmuring Mystic
+1 Niv-Mizzet, Parun
+1 Archmage Emeritus
+1 Malcolm, Alluring Scoundrel
+1 Faerie Mastermind
+1 Talrand's Invocation
+1 Metallurgic Summonings
+1 Thousand-Year Storm
+1 Shark Typhoon
+1 Saheeli, Sublime Artificer
+1 Mind Stone
+1 Island
 1 Command Tower
-1 Desolate Lighthouse
-1 Fiery Islet
-6 Island
-1 Mountain
-1 Myriad Landscape
-1 Mystic Sanctuary
-1 Otawara, Soaring City
-1 Reliquary Tower
-1 Riverglide Pathway // Lavaglide Pathway
-1 Rogue's Passage
-1 Shivan Reef
-1 Sokenzan, Crucible of Defiance
-1 Spirebluff Canal
 1 Steam Vents
+1 Training Center
 1 Stormcarved Coast
 1 Sulfur Falls
+1 Spirebluff Canal
+1 Riverglide Pathway // Lavaglide Pathway
+1 Shivan Reef
+1 Cascade Bluffs
 1 Temple of Epiphany
-1 Training Center
-1 An Offer You Can't Refuse
-1 Brainstorm
-1 Consider
-1 Faithless Looting
-1 Mystic Remora
-1 Ponder
-1 Pongify
-1 Preordain
-1 Rapid Hybridization
-1 Sol Ring
-1 Swan Song
-1 Vandalblast
-1 Abrade
-1 Arcane Denial
-1 Arcane Signet
-1 Comet Storm
-1 Counterspell
-1 Crackle with Power
-1 Cyclonic Rift
-1 Electrostatic Field
-1 Expressive Iteration
-1 Faerie Mastermind
-1 Fellwar Stone
-1 Izzet Signet
-1 Jaya's Immolating Inferno
-1 Lightning Greaves
-1 Malcolm, Alluring Scoundrel
-1 Mask of Memory
-1 Mind Stone
-1 Negate
-1 Scroll Rack
-1 Sprite Dragon
-1 Stormchaser Drake
-1 Swiftfoot Boots
-1 Talisman of Creativity
-1 Third Path Iconoclast
-1 Thought Vessel
-1 Young Pyromancer
-1 Birgi, God of Storytelling // Harnfel, Horn of Bounty
-1 Chaos Warp
-1 Deflecting Swat
-1 Guttersnipe
-1 Jeska's Will
-1 Rhystic Study
-1 Saheeli, Sublime Artificer
-1 Show and Tell
-1 Archmage Emeritus
-1 Big Score
-1 Chain Reaction
-1 Galvanic Giant // Storm Reading
-1 Mizzix's Mastery
-1 Murmuring Mystic
-1 Past in Flames
-1 Storm-Kiln Artist
-1 Talrand, Sky Summoner
-1 Talrand's Invocation
-1 Unexpected Windfall
-1 Goldspan Dragon
-1 Metallurgic Summonings
-1 Reforge the Soul
-1 Terror of the Peaks
-1 Through the Breach
-1 Ancient Copper Dragon
-1 Niv-Mizzet, Parun
-1 Shark Typhoon
-1 Thousand-Year Storm
-1 Dig Through Time
-1 Insurrection
-1 Treasure Cruise
-1 Blasphemous Act
-1 Clone Legion
-1 Expropriate
-1 Commit // Memory
-1 Temporal Trespass
+1 Fiery Islet
+1 Desolate Lighthouse
+1 Reliquary Tower
+1 Rogue's Passage
+1 Mystic Sanctuary
+1 Otawara, Soaring City
+1 Sokenzan, Crucible of Defiance
+1 Myriad Landscape
+1 20 Island
+1 Mountain
+4 Island
