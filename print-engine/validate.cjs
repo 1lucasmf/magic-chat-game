@@ -11,3 +11,15 @@ for(const [deck,expected] of Object.entries({thorin:65,cloud:20,terra:24,radagas
  for(const x of c){assert(x.title&&x.name);assert(x.type||x.finish==='exhibition');assert(a[x.i]);assert(Buffer.from(a[x.i],'base64').subarray(8,12).toString()==='WEBP');assert(x.family!=='land'||x.cost.length===0);for(const t of [...x.cost,...x.body.flatMap(s=>Array.from(s.matchAll(/\{([^}]+)\}/g),m=>m[1]))])assert(t==='/'||valid(t),deck+' '+x.i+' '+t)}
  console.log(deck,expected+' cards',Math.ceil(expected/9)+' A4 pages','OK');
 }
+
+// Recomposition is a layer, not a destructive replacement of the source chunks.
+const {geometry,target}=require('./art-fit.js');
+const overrideContext={window:{}};vm.createContext(overrideContext);
+const files=fs.readdirSync(path.join(root,'art-recomposed')).filter(f=>f.endsWith('.js'));
+for(const f of files)vm.runInContext(fs.readFileSync(path.join(root,'art-recomposed',f),'utf8'),overrideContext);
+const expectedOverrides={cloud:[19,20],terra:[20],thorin:[11]};
+for(const [deck,ids] of Object.entries(expectedOverrides)){
+ const entries=overrideContext.window.ART_RECOMPOSED[deck];assert.deepEqual(Object.keys(entries).map(Number).sort((a,b)=>a-b),ids);
+ for(const id of ids){const a=entries[id],buf=Buffer.from(a.data,'base64');assert.equal(a.method,'ai-recomposition');assert.equal(buf.subarray(8,12).toString(),'WEBP');assert(a.dim[0]>=1000);const [w,h]=target('classic',false);assert(geometry(...a.dim,w,h).padding<0.025);}
+}
+assert.equal(files.length,4);console.log('4 recomposed art assets verified; original data preserved');

@@ -38,3 +38,21 @@
 .card.fullart[data-art-shape="portrait"]:not(.exhibition) .art-window img.illustration{object-fit:contain;object-position:center}
 .card.fullart[data-art-shape="portrait"]:not(.exhibition) .card-head,.card.fullart[data-art-shape="portrait"]:not(.exhibition) .type-row,.card.fullart[data-art-shape="portrait"]:not(.exhibition) .rules,.card.fullart[data-art-shape="portrait"]:not(.exhibition) .card-footer{z-index:2}
 .card.fullart[data-art-shape="portrait"]:not(.exhibition) .rules{background:rgb(19 24 24 / var(--rulesOpacity))}
+
+/* Engine 1.3: the composed artwork fills the entire fixed art window.
+   No cropped duplicate behind the focal image; the original is contained until ready. */
+.card:not(.exhibition) .art-window::before{display:none}
+.card:not(.exhibition) .art-window{background:#242927}
+.card:not(.exhibition) .art-window img.illustration{transform:none;object-fit:contain;object-position:center}
+.card[data-art-state="ready"] .art-window img.illustration{object-fit:fill;display:block;opacity:1}
+.card:is(.signature,.premium,.special):not(.fullart):not(.exhibition){background-image:linear-gradient(150deg,#292b27,#172126 55%,#323127)}
+.card.premium:not(.fullart):not(.exhibition){background-image:linear-gradient(150deg,#29263b,#142125),linear-gradient(135deg,#e5ba6d,#b0e5f7,#d5b1ed,#ffc5ce,#e3d9a2,#93dad1);background-origin:padding-box,border-box;background-clip:padding-box,border-box}
+.card:is(.signature,.premium,.special):not(.fullart):not(.exhibition)::before{display:none}
+.card.fullart[data-art-shape="portrait"]:not(.exhibition){background-image:none;background-color:#242927}
+.card.fullart[data-art-shape="portrait"]:not(.exhibition)::before{display:none}
+.card.exhibition{background-image:none!important;isolation:isolate}
+.card.exhibition .art-window{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:0;z-index:0}
+.card.exhibition .art-window img.illustration{display:block;opacity:1;transform:none;object-fit:contain}
+.card.exhibition[data-art-state="ready"] .art-window img.illustration{object-fit:fill}
+.card.exhibition strong,.card.exhibition small{position:relative;z-index:1}
+

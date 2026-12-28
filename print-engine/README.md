@@ -50,3 +50,13 @@ Referências de linguagem: PipGlyph (editor, pips, ajuste de texto, tipos de car
 - Mantém dados, artes, 63 × 88 mm, sangria 2 mm, nove por A4 e histórico Git. Sem PDF nesta fase.
 
 O acabamento Arte inteira é reservado à proporção de retrato; artes horizontais exibem automaticamente o Showcase, evitando que as caixas encubram o assunto principal.
+
+## Engine 1.3 — arte de ponta a ponta
+
+- Retoma a grade e a tipografia 1.2 sem alterar as listas ou os arquivos de arte originais. A janela de arte é preenchida em A4, catálogo e edição individual, preservando a proporção e todos os pixels da imagem de origem na região central.
+- O compositor local usa extensão refletida da textura periférica (sem fundo duplicado desfocado). Imagens que exigem mais de 16% de complemento são sinalizadas na Conferência para revisão artística; isso não equivale a reconstrução de detalhes perdidos no PDF. Sem distorção deliberada do tema central.
+- Quatro artes recuperadas da sessão de recomposição por IA: Cloud 20 (comandante), Cloud 19 (Floresta), Terra 20 (Montanha), Thorin 11 (Sinete Boros). Os ativos alternativos estão em `art-recomposed/`; são independentes e reversíveis, e as fontes anteriores permanecem no Git. As proporções são próximas à janela 760 × 462, e os ativos foram codificados para WebP de 1024 px de largura.
+- A opção Arte inteira continua limitada a retratos; exibições usam sua própria área completa. O zoom da arte não recorta mais a imagem; os controles de enquadramento posicionam a fonte na extensão.
+- A impressão pelo botão da oficina espera todas as composições e sinaliza artes ilegíveis. Os avisos de grande extensão ainda exigem inspeção humana (39 cartas calculadas com a geometria do conjunto original após substituição das quatro artes); não houve outpainting IA individual das 217 peças.
+- Testes: `node art-fit.test.cjs` (geometria) e `node validate.cjs` (dados, símbolos e integridade dos ativos de recomposição). A prova visual do navegador e a impressão física continuam necessárias.
+
