@@ -1,4 +1,8 @@
 # Changelog
+## Hub 1.0.1 — 2026-12-28
+- Corrige URLs dinâmicas e parâmetros de versão para navegação por HTMLPreview; links de guia, Deck Lab e Card Studio mantêm contexto.
+- Renderização do Hub e comparação de Cloud verificadas no navegador; testes unitários para links parametrizados.
+
 ## Hub 1.0.0 — 2026-12-28
 - Portal e entradas dos cinco módulos; Performance transversal.
 - Magic Core: 16 snapshots EDHPlay versionados sem trocar ativos históricos; 61 versões/31 famílias. Referência física a confirmar.

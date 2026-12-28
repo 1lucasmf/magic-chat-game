@@ -1,5 +1,5 @@
 (()=>{'use strict';const $=id=>document.getElementById(id),D=window.MAGIC_DATA,C=window.MagicCore;if(!D||!C){$('metadata').textContent='Catálogo indisponível. Abra a página em um servidor local ou no portal publicado.';return;}
-const entries=D.entries;const query=new URLSearchParams(location.search);let pasted=null,report='',epoch=0;
+const entries=D.entries;const query={get:key=>C.queryParam(location.href,key)};let pasted=null,report='',epoch=0;
 function fill(select){for(const e of entries){const o=document.createElement('option');o.value=e.ref;o.textContent=e.name+' · '+e.version+(e.ready?'':' · pendente');select.append(o)}}
 fill($('base'));fill($('candidate'));const requested=C.entry(D,query.get('deck'));const profile=D.profiles.find(p=>p.id===requested?.id)||D.profiles[0];$('candidate').value=requested?.ref||C.ref(profile.online);$('base').value=C.ref(profile.matchmaking_default)||$('candidate').value;
 function rowlist(id,rows){const el=$(id);el.replaceChildren();for(const [name,n] of rows){const li=document.createElement('li');li.textContent=n+' × '+name;el.append(li)}if(!rows.length)el.textContent='Nenhuma alteração.'}
