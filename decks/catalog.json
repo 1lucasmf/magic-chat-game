@@ -4382,7 +4382,1387 @@
           "22/94 fichas PT-BR iniciais; completar e revisar antes de verified."
         ]
       }
+    },
+    {
+      "id": "cloud",
+      "version": "edhplay-2026-12-28",
+      "name": "Cloud Equipado",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Cloud, Ex-SOLDIER"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Cloud_Equipado.txt",
+        "list_fingerprint": "fbbb9b19399eb4728c4f81f7fc7edd64828f0b4bb8f651069066c6010748165d",
+        "composition_fingerprint": "4f3113e464df024c9a231ed4339db48f712e73e58444d61562d656fbd7216b1b",
+        "commander_fingerprint": "2fd917ebf174410622d0dc2bc185961b99178c4a09f543aeba85fde9f7baa29c",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "4ba0876c87dd1d43d70585c554b2f676f19c0d974767dd13bdfad125139818b8",
+      "colors": [
+        "W",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Final Fantasy VII"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [],
+      "tags": [
+        "equipment",
+        "voltron",
+        "treasure",
+        "artifacts",
+        "extra_combat"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Enlightened Tutor": [
+            "tutors"
+          ],
+          "Jeska's Will": [
+            "resource_advantage"
+          ],
+          "Smothering Tithe": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Cloud_Equipado.txt",
+      "manifest_json": "decks/cloud/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/cloud/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
+    },
+    {
+      "id": "terra",
+      "version": "edhplay-2026-12-28",
+      "name": "Terra Nostra",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Terra, Herald of Hope"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Terra_Nostra.txt",
+        "list_fingerprint": "12c90f7f0106f913c4146ee543c24d0ffe5811fc88c1466d6cdeeeaef99ca7c1",
+        "composition_fingerprint": "b3ca5977293bbad6f7971640c9fadcb32f344e132db548062c7342ef076e51e2",
+        "commander_fingerprint": "e4c372f70a1ad077fc479ad82be84f3bc857ed81cee9baeaa7080b23b33de56a",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "1e432e2a3b0039908a9afc3fae89c1e3d2b3803d3200d8c03b32ba9f055bed1f",
+      "colors": [
+        "W",
+        "B",
+        "R"
+      ],
+      "themes": [
+        "Final Fantasy VI"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [],
+      "tags": [
+        "reanimator",
+        "graveyard",
+        "self_mill",
+        "aristocrats"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Farewell": [
+            "disruption"
+          ],
+          "Jeska's Will": [
+            "resource_advantage"
+          ],
+          "Smothering Tithe": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Terra_Nostra.txt",
+      "manifest_json": "decks/terra/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/terra/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
+    },
+    {
+      "id": "thorin",
+      "version": "edhplay-2026-12-28",
+      "name": "Thorin — Tesouros de Erebor",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Thorin, King of Durin's Folk"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Thorin_Tesouros_de_Erebor.txt",
+        "list_fingerprint": "cb51e7a8166bf4d30a5d0e6febe8d676a52a4719362e8e895361fb2f45dec317",
+        "composition_fingerprint": "31381bbf91f809007c4dc6b3c3094debdd80f0af6d2e3d71f240f92da8e3fbef",
+        "commander_fingerprint": "15b3d3e9d36b6508001132be3bafbfd7dda4b23cc7f1ae93303aa3df92a1ef0d",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "216920d132c7651c972006c1090ccf8b03830e772bfd7b53ff8b66586abefaff",
+      "colors": [
+        "W",
+        "R"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [],
+      "tags": [
+        "tribal",
+        "treasure",
+        "artifacts",
+        "tokens",
+        "legends"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Farewell": [
+            "disruption"
+          ],
+          "Teferi's Protection": [
+            "disruption"
+          ],
+          "Smothering Tithe": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Thorin_Tesouros_de_Erebor.txt",
+      "manifest_json": "decks/thorin/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/thorin/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
+    },
+    {
+      "id": "radagast",
+      "version": "edhplay-2026-12-28",
+      "name": "Radagast — Conselho dos Magos",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Radagast, Wizard of Wilds"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Radagast_Conselho_dos_Magos.txt",
+        "list_fingerprint": "d82e3e89b06a6922d557abfebad5c2b5cdda402719f1cfe06f2a4ea25a4efb1a",
+        "composition_fingerprint": "80b6fc335584bc5da3e788487d748e32214ac095a600629034aedd26f24af61f",
+        "commander_fingerprint": "9d80e0a05afa7357de6441ec46203dda78d25eb61714b1251929f7fc1f2e0fe6",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "95273460314c9e414019a7b47b6704d73f6c8c14b2bcb35988caa503277f903a",
+      "colors": [
+        "U",
+        "G"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "ramp",
+      "secondary_styles": [],
+      "tags": [
+        "tokens",
+        "stompy",
+        "big_mana"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Cyclonic Rift": [
+            "disruption"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Radagast_Conselho_dos_Magos.txt",
+      "manifest_json": "decks/radagast/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/radagast/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
+    },
+    {
+      "id": "kratos",
+      "version": "edhplay-2026-12-28",
+      "name": "Cleiton!",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Kratos, God of War"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Cleiton_Kratos.txt",
+        "list_fingerprint": "b2368d198cf79c0d2fa4f7683a6aebc84e153316aae82ae30b196e5b9be97c9a",
+        "composition_fingerprint": "917d572ac0bc50254b684a8f73f1b345f0006a7ccfe1bb1cfc83e2abf11e60ab",
+        "commander_fingerprint": "4f3681ec3b20608afce82964902a4d74868f2f354edfe95018c219ab805e8d9e",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "f55a32854a375554f8cda61090bd671ce74562f22f0ec61bef3f30ff3e49102a",
+      "colors": [
+        "R"
+      ],
+      "themes": [],
+      "primary_style": "aggro",
+      "secondary_styles": [],
+      "tags": [],
+      "pace": "fast",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Jeska's Will": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Cleiton_Kratos.txt",
+      "manifest_json": "decks/kratos/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/kratos/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
+    },
+    {
+      "id": "cosmic-spider-man",
+      "version": "edhplay-2026-12-28",
+      "name": "Cosmic Spider-Man",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Cosmic Spider-Man"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Cosmic_Spider_Man.txt",
+        "list_fingerprint": "317e355605df4d3676e903349648988b4664c94eb5430646af8ab0e5688105dc",
+        "composition_fingerprint": "a8abc889bd10228643ea224cbc9a504e592c6dd3404f7885ef659fe2a7f073a9",
+        "commander_fingerprint": "315a5057ab6745262e8ed4a288aa43b3b04c340070becf00e37bae0be2e1558c",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "57fede3d8626c57c52c713f3a02bfbe32e1db30b149913a6415c8afe8b33be9b",
+      "colors": [
+        "W",
+        "U",
+        "B",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Marvel Spider-Man"
+      ],
+      "primary_style": "aggro",
+      "secondary_styles": [],
+      "tags": [
+        "tribal",
+        "lifegain",
+        "legends"
+      ],
+      "pace": "fast",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Cyclonic Rift": [
+            "disruption"
+          ],
+          "Teferi's Protection": [
+            "disruption"
+          ],
+          "Rhystic Study": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Cosmic_Spider_Man.txt",
+      "manifest_json": "decks/cosmic-spider-man/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/cosmic-spider-man/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
+    },
+    {
+      "id": "doom-prevails",
+      "version": "edhplay-2026-12-28",
+      "name": "Doctor Doom",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Doctor Doom, King of Latveria"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Doctor_Doom.txt",
+        "list_fingerprint": "6af03c26bc2178b2c88791c2a02997b291b68819592ff2c47645a602afdb4551",
+        "composition_fingerprint": "beacad81af804e1a912617e2fbfce53fd5814369f2ec245d52349554abb27658",
+        "commander_fingerprint": "5ad4a4b97c290a979c7612e7ad760808d203d9b0fc3bb641d5ed083bbf80eb6f",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "42a49b9977a25391e3acd25501e79ec05d5ba5eced70cdd283a41046ec0e5aa0",
+      "colors": [
+        "U",
+        "B",
+        "R"
+      ],
+      "themes": [
+        "Marvel"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [],
+      "tags": [
+        "tribal",
+        "discard",
+        "graveyard",
+        "burn"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "The One Ring": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Doctor_Doom.txt",
+      "manifest_json": "decks/doom-prevails/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/doom-prevails/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
+    },
+    {
+      "id": "scarlet-chaos",
+      "version": "edhplay-2026-12-28",
+      "name": "Feiticeira do Caos",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Scarlet Witch, Chaotic Avenger"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Feiticeira_do_Chaos.txt",
+        "list_fingerprint": "df6d75650fcbfbdacd45d71585860c6c2a5601326c6179e9652287dea738c7f1",
+        "composition_fingerprint": "43c4068488c3b06d36ec5c6b46c60d505cf51db4cd3c7b913569546a9534a0a2",
+        "commander_fingerprint": "d52bdb1e969409ea5b7e52261b073a8f2bffea492d7233c8fb04c2f47ba6b04b",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "1303bfd82814af0a0d89a3f6c20d1435d3e03be25a681343deb5e55201a2ec79",
+      "colors": [
+        "U",
+        "R"
+      ],
+      "themes": [],
+      "primary_style": "tempo",
+      "secondary_styles": [],
+      "tags": [],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Cyclonic Rift": [
+            "disruption"
+          ],
+          "Jeska's Will": [
+            "resource_advantage"
+          ],
+          "Rhystic Study": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Feiticeira_do_Chaos.txt",
+      "manifest_json": "decks/scarlet-chaos/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/scarlet-chaos/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
+    },
+    {
+      "id": "scarlet-witch",
+      "version": "edhplay-2026-12-28",
+      "name": "Feiticeira Scarlet",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "The Scarlet Witch"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Feiticeira_Scarlet.txt",
+        "list_fingerprint": "911cb7170ca4c5284e9bb98f1dd7e03866d41c1e212368d3723a2826757864c9",
+        "composition_fingerprint": "6e65f688d297e005da4a22750ab43d16f32af58ea6c8d84b22b608d8a44d0945",
+        "commander_fingerprint": "35cc9d74db57e1368980443dab0ab6a52067a2f06fb4434eb9a405a58fb8d6e9",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "dd2d0c5bf1b00ffee36e14a002e0d7057cf81cd694bcc2d56a9733d2eea5a441",
+      "colors": [
+        "R"
+      ],
+      "themes": [],
+      "primary_style": "ramp",
+      "secondary_styles": [],
+      "tags": [],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Jeska's Will": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Feiticeira_Scarlet.txt",
+      "manifest_json": "decks/scarlet-witch/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/scarlet-witch/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
+    },
+    {
+      "id": "edward-kenway",
+      "version": "edhplay-2026-12-28",
+      "name": "He’s a Pirate!",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Edward Kenway"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Hes_a_Pirate_Edward_Kenway.txt",
+        "list_fingerprint": "b2b77de6a91a250895bfc9825259f061b3234e1d61df5ca0c70350f6a5419a36",
+        "composition_fingerprint": "0fe57598d7f81b6f0fcc4d4ac5f193650d661240f0c1b134a3dd6290f06a018e",
+        "commander_fingerprint": "8b4a880611712a746cc5f2780b7cb9fc8986b0f1506dca3115e5905ac0f55434",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "5b33ff2d509c642e6fe453df08e34a06bc5486de58cadeb4521e861e700685a9",
+      "colors": [
+        "U",
+        "B",
+        "R"
+      ],
+      "themes": [
+        "Assassin’s Creed"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [],
+      "tags": [
+        "vehicles",
+        "treasure",
+        "artifacts",
+        "tribal"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Cyclonic Rift": [
+            "disruption"
+          ],
+          "Jeska's Will": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 2,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "2 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Hes_a_Pirate_Edward_Kenway.txt",
+      "manifest_json": "decks/edward-kenway/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/edward-kenway/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
+    },
+    {
+      "id": "hulk",
+      "version": "edhplay-2026-12-28",
+      "name": "Hulk Smash",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Bruce Banner // The Incredible Hulk"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Hulk_Smash.txt",
+        "list_fingerprint": "9194dda3626680d7d0b1f905efa8822b17bd7d5dbfd849b2c6dc0db3b0e95b74",
+        "composition_fingerprint": "6b1d168879774c63da8199f3a47b89e2aa0af273e7c905e0fca3e3af80ad61e2",
+        "commander_fingerprint": "d1222aca80dba7f7318c6d150a2bb126b169f8bd1fc22c0d032fd5440d3f00e3",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "67eafa2825ec5577866e9e5a3125bcd49bd8f2a6ce42c1ad45bea5f8116a6f34",
+      "colors": [
+        "U",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Marvel"
+      ],
+      "primary_style": "ramp",
+      "secondary_styles": [],
+      "tags": [
+        "stompy",
+        "big_mana",
+        "extra_combat",
+        "counters"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Worldly Tutor": [
+            "tutors"
+          ],
+          "Rhystic Study": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 2,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "2 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Hulk_Smash.txt",
+      "manifest_json": "decks/hulk/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/hulk/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
+    },
+    {
+      "id": "muadib",
+      "version": "edhplay-2026-12-28",
+      "name": "Muadib de Arrakis",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Muad'Dib, Prophet Foretold"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Muadib_de_Arrakis.txt",
+        "list_fingerprint": "5e1008de948579e6cbb4ebedc94fbec8e3c576c9322289b10a6e152ff1091518",
+        "composition_fingerprint": "d6a796e9e2f9a1bf8ea98f3aa708b3dc0fb8b08adc2a885eff16541171e233f7",
+        "commander_fingerprint": "5f8eb704d35be6213d519e0f18c14b398bc78201b415dcf0172f43978b25a7e6",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "61ba74fbde7362a3c454556c1f516d8bcc2ee7fa9860fa0f2ab19421593caa5e",
+      "colors": [
+        "U",
+        "R",
+        "G"
+      ],
+      "themes": [],
+      "primary_style": "ramp",
+      "secondary_styles": [],
+      "tags": [],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Crop Rotation": [
+            "tutors"
+          ],
+          "Field of the Dead": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 2,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "2 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Muadib_de_Arrakis.txt",
+      "manifest_json": "decks/muadib/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/muadib/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
+    },
+    {
+      "id": "ratonhaketon",
+      "version": "edhplay-2026-12-28",
+      "name": "Ratonhnhaké꞉ton… manucu!",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Ratonhnhaké꞉ton"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Ratonhnaketon_Manucu.txt",
+        "list_fingerprint": "a9ce39480d28b66bd443d87851fce59040195d2cee76426ac25684cd28b01448",
+        "composition_fingerprint": "809b95f4aaa942e294106b0983745e30d75df88e8307207bd5bed8ecd5f38e11",
+        "commander_fingerprint": "1dfea4a52d0e944d34383cc31e69917824bbc1b77e969d0a68646b9e418434cf",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "c5fea80ac8b728f64c299ed662cfc3dc8f6e547a3391782f0f2b4561da8f740f",
+      "colors": [
+        "W",
+        "U",
+        "B"
+      ],
+      "themes": [],
+      "primary_style": "aggro",
+      "secondary_styles": [],
+      "tags": [],
+      "pace": "fast",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Teferi's Protection": [
+            "disruption"
+          ],
+          "Entomb": [
+            "tutors"
+          ]
+        },
+        "game_changer_count": 2,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "2 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Ratonhnaketon_Manucu.txt",
+      "manifest_json": "decks/ratonhaketon/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/ratonhaketon/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
+    },
+    {
+      "id": "rohan",
+      "version": "edhplay-2026-12-28",
+      "name": "Rohan",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Éowyn, Shieldmaiden"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Rohan.txt",
+        "list_fingerprint": "385699e5ec92fb5704e730a19762a663314b1473c39966ab2145baf1b9a24402",
+        "composition_fingerprint": "12110ef685ce8c541e5a25a97385187f191514290ecce567d7ca87a5e99c2d7c",
+        "commander_fingerprint": "1c3babc040cac73a9b5a2ef85ab8b4806999c165a5b38e8ca414d30a27bbeb25",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "f175c7b15bb5cc57b4a7a7bd47e73e456fafbd1019a38ef7200fafd103504113",
+      "colors": [
+        "W",
+        "U",
+        "R"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "aggro",
+      "secondary_styles": [],
+      "tags": [
+        "tribal",
+        "tokens",
+        "extra_combat",
+        "legends"
+      ],
+      "pace": "fast",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Teferi's Protection": [
+            "disruption"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Rohan.txt",
+      "manifest_json": "decks/rohan/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/rohan/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
+    },
+    {
+      "id": "smaug",
+      "version": "edhplay-2026-12-28",
+      "name": "Smaug — Tesouros e Fogo",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Smaug the Impenetrable"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Smaug_Tesouros_e_Fogo.txt",
+        "list_fingerprint": "cd22aec44b3be82183cc504be98f63d072b007edd1b9d002459d7b360f439ea2",
+        "composition_fingerprint": "d35c63debae2dcecf6cf842cd518c4ed9cb24fafb539a0a1fc8ac0f236c40bee",
+        "commander_fingerprint": "7673a86f52313292673532d2ef1a57f8420c330752a27d8c6fff36ded6f84309",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "643ce92eacb65b4bbfb9b0e7455d47da413e99e3d9c57e80c77df05bb31d3941",
+      "colors": [
+        "B",
+        "R"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [],
+      "tags": [
+        "treasure",
+        "artifacts",
+        "burn",
+        "big_mana"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Jeska's Will": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Smaug_Tesouros_e_Fogo.txt",
+      "manifest_json": "decks/smaug/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/smaug/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
+    },
+    {
+      "id": "leonardo",
+      "version": "edhplay-2026-12-28",
+      "name": "Santa Tartaruga",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Leonardo, the Balance",
+        "Michelangelo, the Heart"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-28",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/lucas-edhplay-b3/Santa_Tartaruga_Leonardo_Michelangelo.txt",
+        "list_fingerprint": "924024c7f18d37440b92a0e5a9f03af9512a518f4eb15bf70e3ccae846f1c48a",
+        "composition_fingerprint": "1c8280816d5164acae0de1e7ee2ff2e7958e4d43a4bbcaf8590c4ddf8a26ddfa",
+        "commander_fingerprint": "4005dd5c3f326cfbe13398d45c9425cb9e22cdba39dfd029d1415b850e861320",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "03443e85e859e7017894345b788895aad2b642d3ef34679220f541bb3795e13a",
+      "colors": [
+        "W",
+        "U",
+        "B",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "TMNT"
+      ],
+      "primary_style": "aggro",
+      "secondary_styles": [],
+      "tags": [
+        "counters",
+        "tribal",
+        "legends",
+        "tokens"
+      ],
+      "pace": "fast",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Smothering Tithe": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/lucas-edhplay-b3/Santa_Tartaruga_Leonardo_Michelangelo.txt",
+      "manifest_json": "decks/leonardo/edhplay-2026-12-28/deck.json",
+      "guide_md": "decks/leonardo/edhplay-2026-12-28/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-28",
+        "notes": [
+          "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+          "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+          "Não representa confirmação da composição física."
+        ]
+      }
     }
   ],
-  "status": "45 listas de 100 cartas, 26 famílias. Importação EDHREC: 18 novas versões e 2 correspondências exatas reutilizadas. Brackets e guias preliminares, sorteio normal somente verified."
+  "status": "61 listas, 31 famílias; 16 snapshots EDHPlay registrados como pending, sem alterar ativos históricos."
 }

@@ -1,4 +1,10 @@
 # Changelog
+## Hub 1.0.0 — 2026-12-28
+- Portal e entradas dos cinco módulos; Performance transversal.
+- Magic Core: 16 snapshots EDHPlay versionados sem trocar ativos históricos; 61 versões/31 famílias. Referência física a confirmar.
+- Guias: renderer, estilo e dados estratégicos compartilhados; pesquisa contextual informa pertencimento à lista e limites.
+- Deck Lab: comparação por nome/quantidade, lista temporária, exportação e consulta opcional de metadados.
+- AGENTS, arquitetura, workflow, roadmap e testes de integração. URLs antigas preservadas. Arena 0.5.2 e Card Studio 1.3.1 mantidos.
 ## 0.5.2 — Mesa mobile e autonomia (2026-12-23)
 - Protocolo separado por apresentação, preservando modo clássico.
 - Mão toda consultável, miniaturas e explicações, seleção neutra e ação confirmada.

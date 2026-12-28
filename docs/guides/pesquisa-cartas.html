@@ -26,25 +26,8 @@
 </section>
 </main>
 <div class="card-lightbox" id="lightbox"><button id="close">×</button><img id="large" alt=""></div>
+<script src="../../core/catalog.web.js"></script><script src="../../core/magic-core.js"></script><script src="assets/pilot-data.js"></script>
 <script>
-const advice={
-cloud:['Equipamentos e ataques','Cloud cresce quando os equipamentos já estão em campo. Prepare a mesa antes de baixar o comandante.','Priorize equipamentos baratos, Sigarda’s Aid e motores de compra. Evite expor Cloud sem proteção ou sem poder equipá-lo.'],
-kratos:['Ímpeto e dano','Kratos quer atacar imediatamente e transformar combate em pressão.','Desenvolva várias ameaças e não concentre tudo em uma única criatura.'],
-spider:['Aranhas e marcadores','Cosmic Spider-Man funciona melhor com uma teia já desenvolvida.','Corrija as cinco cores, coloque Aranhas pequenas e ataque com evasão.'],
-doom:['Vilões, artefatos e fichas','Doctor Doom converte uma mesa preparada em presença e recursos.','Baixe artefatos e vilões antes de lançar Doom.'],
-witch:['Mágicas e exílio','Scarlet Witch, Chaotic Avenger recompensa ataques e mágicas bem escolhidas.','Mantenha mana para interação e organize o topo antes do turno decisivo.'],
-scarlet:['Mágicas grandes e dano','The Scarlet Witch é uma ameaça de explosão com bastante mana.','Aumente o poder dela e proteja a sequência final.'],
-edward:['Piratas, veículos e Tesouros','Edward transforma ataques conectados em cartas e Tesouros.','Ataque primeiro com criaturas evasivas e use os Tesouros para manter o ritmo.'],
-hulk:['Ramp e criaturas enormes','Bruce Banner é uma peça de preparação; virar Hulk é uma decisão estratégica.','Não o use como bloqueador descartável se puder sobreviver. Espere ter mana, proteção ou impacto real para transformá-lo.'],
-muadib:['Terrenos e landfall','Muad’Dib transforma o cemitério de terrenos em novas entradas e gatilhos.','Planeje turnos com várias entradas de terreno e não recupere o cemitério cedo demais.'],
-radagast:['Criaturas grandes e valor','Radagast converte criaturas grandes em fichas e vantagem.','Acelere antes de baixar as ameaças caras e proteja os motores de compra.'],
-raton:['Assassinos, equipamentos e cemitério','Ratonhnhaké꞉ton usa ataques evasivos e o cemitério como segunda mão.','Prepare o cemitério e ataque somente quando puder conectar.'],
-rohan:['Humanos, fichas e combates','Éowyn transforma uma companhia de Humanos em um exército crescente.','Use Reconnaissance para atacar com segurança e preserve o exército.'],
-turtles:['Marcadores e equipe','Leonardo e Michelangelo fazem as criaturas crescerem juntas.','Distribua marcadores para não perder tudo com uma única remoção.'],
-smaug:['Dragões e Tesouros','Smaug transforma Tesouros sacrificados em uma avalanche de recursos.','Baixe os multiplicadores antes de tentar a grande conversão.'],
-terra:['Cemitério e reanimação','Terra usa criaturas mortas como combustível para novas jogadas.','Escolha o que deve morrer e não exile o cemitério por valor pequeno.'],
-thorin:['Anões e Tesouros','Thorin é mais forte quando entra sobre uma mesa já preparada.','Gere Tesouros e desenvolva Anões antes de lançá-lo.']
-};
 const aliases={'ignición de chandra':"Chandra's Ignition",'anillo único':'The One Ring','sol ring':'Sol Ring','espadas em arados':'Swords to Plowshares','passagem do ladrão':"Rogue's Passage",'vontade de jeska':"Jeska's Will",'proteção de teferi':"Teferi's Protection"};
 const $=x=>document.querySelector(x), deck=$('#deck'), name=$('#name'), status=$('#status'), result=$('#result'), box=$('#lightbox'), large=$('#large');
 function textPt(t){return t.replace(/\bWhenever\b/g,'Toda vez que').replace(/\bWhen\b/g,'Quando').replace(/\bIf\b/g,'Se').replace(/\buntil end of turn\b/gi,'até o final do turno');}
@@ -54,9 +37,9 @@ async function search(){
  try{
   let r=await fetch('https://api.scryfall.com/cards/named?fuzzy='+encodeURIComponent(query));
   if(!r.ok)throw new Error('not found'); const c=await r.json();
-  const img=c.image_uris?.normal||c.card_faces?.[0]?.image_uris?.normal; const a=advice[deck.value]||['Estratégia do deck','Use a carta conforme o plano geral do deck.','Evite gastar a carta sem uma razão clara.'];
-  result.innerHTML='<div class="result"><div>'+ (img?'<img id="card-image" src="'+img+'" alt="'+c.name+'">':'') +'</div><div><span class="eyebrow">'+c.type_line+'</span><h2>'+c.name+'</h2><p><strong>O que ela faz:</strong><br>'+textPt(c.oracle_text||'Texto não disponível.')+'</p><p><strong>No deck '+a[0]+':</strong><br>'+a[1]+'</p><p><strong>Como usar:</strong><br>'+a[2]+'</p><span class="pill">'+(c.mana_cost||'')+'</span><span class="pill">'+(c.rarity||'')+'</span></div></div>';
-  if(img)$('#card-image').onclick=()=>{large.src=img;box.classList.add('open')}; status.textContent='Carta encontrada. A explicação de estratégia é contextual ao deck selecionado.';
+  const img=c.image_uris?.normal||c.card_faces?.[0]?.image_uris?.normal; const p=window.MAGIC_DATA?.profiles.find(x=>x.key===deck.value), e=p&&MagicCore.entry(MAGIC_DATA,MagicCore.ref(p.online)); const a=[decks[deck.value]?.title||'Deck',advice[deck.value]?.plan||'Consulte o plano geral.',advice[deck.value]?.avoid||'Avalie o custo e a sinergia.'];
+  result.innerHTML='<div class="result"><div>'+ (img?'<img id="card-image" src="'+img+'" alt="'+c.name+'">':'') +'</div><div><span class="eyebrow">'+c.type_line+'</span><h2>'+c.name+'</h2><p><strong>Texto de referência (tradução parcial):</strong><br>'+textPt(c.oracle_text||'Texto não disponível.')+'</p><p><strong>No deck '+a[0]+':</strong><br>'+a[1]+'</p><p><strong>Como usar:</strong><br>'+a[2]+'</p><span class="pill">'+(c.mana_cost||'')+'</span><span class="pill">'+(c.rarity||'')+'</span></div></div>';
+  if(e){const note=document.createElement('p');note.textContent=(MagicCore.tally(e.cards).has(MagicCore.normalize(c.name))?'Consta por nome exato':'Não consta por nome exato')+' na versão '+e.version+'. Abaixo, contexto geral do deck, não uma análise individual por IA.';result.prepend(note);} if(img)$('#card-image').onclick=()=>{large.src=img;box.classList.add('open')}; status.textContent='Carta encontrada. O contexto é geral do deck; a tradução é parcial, não uma análise individual.';
  }catch(e){status.textContent='Não encontrei essa carta. Tente o nome em inglês ou uma grafia mais próxima.'}
 }
 $('#search').onclick=search;name.addEventListener('keydown',e=>{if(e.key==='Enter')search()});$('#close').onclick=()=>box.classList.remove('open');box.onclick=e=>{if(e.target===box)box.classList.remove('open')};

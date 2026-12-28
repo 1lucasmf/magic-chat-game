@@ -1,3 +1,6 @@
+# Bootstrap portátil — referência histórica
+A versão vigente é o [SKILL.md v0.5.2](../skills/commander-chat/SKILL.md). Use também [AGENTS](../AGENTS.md) e [core/collection.json](../core/collection.json). Os detalhes abaixo são históricos; em conflito use o protocolo vigente.
+
 # Commander Chat v0.4.0 — protocolo portátil
 Este arquivo é o padrão de execução quando a árvore da skill não estiver acessível. Use-o no projeto Magic em novas conversas. Idioma português. Nenhuma lista de deck incluída. Não é motor independente nem promete persistência. Controlos nativos quando habilitados; fallback textual sempre válido.
 

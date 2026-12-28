@@ -1,0 +1,4 @@
+interface:
+  display_name: "Magic Project"
+  short_description: "Orquestrar os módulos e versões do projeto Magic"
+  default_prompt: "Use $magic-project para retomar o módulo correto do projeto Magic."

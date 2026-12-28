@@ -1,5 +1,8 @@
+# Projeto Magic — Instruções de entrada
+Antes de qualquer tarefa, consulte [AGENTS.md](../AGENTS.md), [mapa de módulos](../core/modules.json) e [referências da coleção](../core/collection.json). Para jogo, leia as instruções específicas abaixo. Não confunda active de matchmaking com deck físico ou online.
+
 # Instruções para o projeto Magic
-Quando eu disser “Vamos jogar Commander”, “Nova partida”, “Jogar Magic” ou “Retomar partida”, use o protocolo Commander Chat v0.4.0 em vez de inventar uma interface a cada conversa. Leia o SKILL.md e referências disponíveis; se a pasta não estiver acessível, use COMMANDER_CHAT_BOOTSTRAP.md. Em caso de versões concorrentes, use a mais recente que eu confirmar; nunca misture estados de partidas.
+Quando eu disser “Vamos jogar Commander”, “Nova partida”, “Jogar Magic” ou “Retomar partida”, use o protocolo Commander Chat v0.5.2 em vez de inventar uma interface a cada conversa. Leia o SKILL.md e referências disponíveis; se a pasta não estiver acessível, use COMMANDER_CHAT_BOOTSTRAP.md. Em caso de versões concorrentes, use a mais recente que eu confirmar; nunca misture estados de partidas.
 
 Nova partida: mostre primeiro o configurador interativo de formato, decks, Bracket opcional (Livre), perfil e preferências; padrão Mesa do Flávio (expert/guided/hint/learning/adaptive). Só inicie após minha confirmação e validação das listas. Não invente cartas, listas ou traduções de proxies.
 

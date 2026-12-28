@@ -1,0 +1,700 @@
+{
+  "id": "ratonhaketon",
+  "version": "edhplay-2026-12-28",
+  "name": "Ratonhnhaké꞉ton… manucu!",
+  "status": "pending",
+  "bracket": null,
+  "source": "decks/lucas-edhplay-b3/Ratonhnaketon_Manucu.txt",
+  "verified_at": null,
+  "commanders": [
+    "Ratonhnhaké꞉ton"
+  ],
+  "cards": [
+    {
+      "name": "Ratonhnhaké꞉ton",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "commander"
+    },
+    {
+      "name": "Arcane Sanctum",
+      "count": 1,
+      "oracle_id": "7d7cf15c-06b9-4062-a1eb-32614c458a3b",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Bojuka Bog",
+      "count": 1,
+      "oracle_id": "04b7362d-0490-4cb0-b5d7-2a7732f659ce",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Buried Ruin",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Choked Estuary",
+      "count": 1,
+      "oracle_id": "d473b507-8c33-4118-bc10-b0a268776074",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Command Tower",
+      "count": 1,
+      "oracle_id": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Drowned Catacomb",
+      "count": 1,
+      "oracle_id": "819fc966-434e-470f-91e9-a38df974ad17",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Exotic Orchard",
+      "count": 1,
+      "oracle_id": "27b047e3-0d41-45e2-98e9-9391d7923a1e",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Glacial Fortress",
+      "count": 1,
+      "oracle_id": "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Godless Shrine",
+      "count": 1,
+      "oracle_id": "73864fcc-1bde-4bc0-831e-2b93e546e417",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Hallowed Fountain",
+      "count": 1,
+      "oracle_id": "f1750962-a87c-49f6-b731-02ae971ac6ea",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Island",
+      "count": 6,
+      "oracle_id": "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Isolated Chapel",
+      "count": 1,
+      "oracle_id": "7e5d9efe-48a9-434b-bb09-056e0e09cc9a",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Morphic Pool",
+      "count": 1,
+      "oracle_id": "bd004c9d-771e-4e63-a97d-a2259c096af8",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Plains",
+      "count": 6,
+      "oracle_id": "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Port Town",
+      "count": 1,
+      "oracle_id": "458d2b12-f578-4392-98d3-c3bc83f316c4",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Raffine's Tower",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Rogue's Passage",
+      "count": 1,
+      "oracle_id": "f29dc596-2121-4421-8463-15f6c2e8b9b3",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sea of Clouds",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Seachrome Coast",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Swamp",
+      "count": 6,
+      "oracle_id": "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Temple of Deceit",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Temple of Enlightenment",
+      "count": 1,
+      "oracle_id": "89f43e27-790b-4ca1-8ba7-0882b31e0783",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Temple of Silence",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Vault of Champions",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Watery Grave",
+      "count": 1,
+      "oracle_id": "fc9ec820-4245-4a96-b009-5308a818ca58",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "An Offer You Can't Refuse",
+      "count": 1,
+      "oracle_id": "234a734b-ba28-4f1b-9d01-3c3e7d516590",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Consider",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Entomb",
+      "count": 1,
+      "oracle_id": "299fc083-0834-4064-8344-f895aff68867",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Esper Sentinel",
+      "count": 1,
+      "oracle_id": "5def9f38-0a0b-4e8d-9f9d-29dcb46520b4",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Path to Exile",
+      "count": 1,
+      "oracle_id": "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Shadowspear",
+      "count": 1,
+      "oracle_id": "8b27326f-e7b8-4a4d-b589-df459246d19a",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Skullclamp",
+      "count": 1,
+      "oracle_id": "65986c1b-8e51-4604-b685-d82fa7d1263a",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sol Ring",
+      "count": 1,
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Steelshaper's Gift",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Swan Song",
+      "count": 1,
+      "oracle_id": "8ddfc283-c9b4-41a5-af88-cf0068e986cc",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Swords to Plowshares",
+      "count": 1,
+      "oracle_id": "b1544f21-7e98-461b-aed5-e748b0168c52",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Wayfarer's Bauble",
+      "count": 1,
+      "oracle_id": "31f15274-301b-47c5-ba19-0ced04520878",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Animate Dead",
+      "count": 1,
+      "oracle_id": "c0d8fef4-65f4-4769-982d-b397d2b7e977",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Arcane Signet",
+      "count": 1,
+      "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Azorius Signet",
+      "count": 1,
+      "oracle_id": "e018773f-95b3-49a3-9674-6f04ddef2092",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Baleful Strix",
+      "count": 1,
+      "oracle_id": "37688720-03de-4eca-a82d-a0afe8d58adc",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Basim Ibn Ishaq",
+      "count": 1,
+      "oracle_id": "8a70bde5-c514-4dcf-919a-48bdd1c17768",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Counterspell",
+      "count": 1,
+      "oracle_id": "cc187110-1148-4090-bbb8-e205694a39f5",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Dance of the Dead",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Dauthi Voidwalker",
+      "count": 1,
+      "oracle_id": "f1c2dbe2-fbe0-4058-bdf1-91d1b1832786",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Desmond Miles",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Dimir Signet",
+      "count": 1,
+      "oracle_id": "7d881c57-0bd9-4c57-aa4a-b10808b86143",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Evie Frye",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Faithful Mending",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Fellwar Stone",
+      "count": 1,
+      "oracle_id": "95560508-7ac9-4be9-8a3f-3c7d5b52807b",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Go for the Throat",
+      "count": 1,
+      "oracle_id": "2f092562-9e17-43cd-aeb8-d0567f99363e",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Lightning Greaves",
+      "count": 1,
+      "oracle_id": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Mask of Memory",
+      "count": 1,
+      "oracle_id": "d6b2c998-a226-426c-a40d-6e6007041bfe",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Open the Armory",
+      "count": 1,
+      "oracle_id": "2ecf7771-8061-4710-ad2e-80b092ae0b4b",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Puresteel Paladin",
+      "count": 1,
+      "oracle_id": "74a62c7b-4753-4af2-b7a1-9a4ae8988801",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sram, Senior Edificer",
+      "count": 1,
+      "oracle_id": "7e00b0cd-d212-4604-ba07-da21f4fe00b0",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Stoneforge Mystic",
+      "count": 1,
+      "oracle_id": "358789f9-7d87-411d-919e-d597da665cbd",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "count": 1,
+      "oracle_id": "c8b143ad-43ec-4e0d-a440-e348daa31391",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sword of the Animist",
+      "count": 1,
+      "oracle_id": "d79cbc61-6c15-48ea-bbba-3cffb819ccba",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Talisman of Dominance",
+      "count": 1,
+      "oracle_id": "4c0a0448-b9d6-43a0-8549-64066dac63f0",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Talisman of Progress",
+      "count": 1,
+      "oracle_id": "00e35322-1a9a-41e3-9ce1-359c8eaa3bc7",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Unmarked Grave",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Anguished Unmaking",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Codsworth, Handy Helper",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Emry, Lurker of the Loch",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Frantic Search",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Loyal Inventor",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Lydia Frye",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Raffine, Scheming Seer",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sevinne's Reclamation",
+      "count": 1,
+      "oracle_id": "1b9f9f5b-8712-4f00-90cb-1b7b9970eccc",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Teferi's Protection",
+      "count": 1,
+      "oracle_id": "0d4ecdb1-ec90-497f-a7a4-1c68092b8757",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "The Revelations of Ezio",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Thirst for Knowledge",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Victimize",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Void Rend",
+      "count": 1,
+      "oracle_id": "713f16db-95ec-479e-a48c-7a69f7668d7f",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Etrata, the Silencer",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Kamiz, Obscura Oculus",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Ramses, Assassin Lord",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Restart Sequence",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Arna Kennerüd, Skycaptain",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Danitha, Benalia's Hope",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Ezio, Blade of Vengeance",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Living Death",
+      "count": 1,
+      "oracle_id": "9e6a3df4-67a3-452e-a6ef-f04dbadb21ef",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Disciples of Gix",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    }
+  ],
+  "custom_agreement": false,
+  "notes": [
+    "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+    "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+    "Não representa confirmação da composição física."
+  ]
+}

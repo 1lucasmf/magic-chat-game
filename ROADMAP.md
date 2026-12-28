@@ -1,0 +1,13 @@
+# Roadmap
+## Entrega Hub 1.0 — 28/12/2026
+- Fundação: mapa de módulos, AGENTS, README, contratos e ciclo de vida.
+- Core: 16 snapshots EDHPlay registrados, versão explícita por contexto; catálogo 61/31. Projeções compartilhadas e validação de hashes.
+- Modularização: entradas apps/, guias em renderer único, Deck Lab com comparação/TXT, Arena e Card Studio ligados ao inventário sem mudar suas regras/arte.
+- Portal: página inicial responsiva com seis acessos e coleção de 16 decks.
+## Próximas melhorias (não prometer já implementadas)
+- Confirmar quais listas estão em sleeves, online e em impressão; associar versão exata a cada prova.
+- Verificar Oracle/aliases, comandantes e legalidade dos 16 snapshots e guias carta a carta.
+- Expandir Deck Lab com métricas funcionais/curva após validação das respostas da API e revisão de papéis das cartas; recomendações estratégicas somente com evidência.
+- Testar a experiência real Android e links HTMLPreview no ambiente do usuário; considerar habilitar hospedagem estática no GitHub Pages.
+- Refinar tags e quiz com a taxonomia central, e migrar apenas diretórios que tragam benefício comprovado.
+- Performance: registrar partidas reais no ledger privado, validar retomada e estatísticas; não migrar dados privados ao Git.

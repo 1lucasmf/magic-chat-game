@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-28",
+  "profiles": [
+    {
+      "key": "cloud",
+      "id": "cloud",
+      "name": "Cloud Equipado",
+      "online": {
+        "id": "cloud",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": {
+        "id": "cloud",
+        "version": "precon-4-trocas"
+      },
+      "guide": "docs/guides/decks/cloud.html",
+      "studio": {
+        "deck": "cloud",
+        "scope": "upgrades",
+        "version_confirmed": false
+      }
+    },
+    {
+      "key": "terra",
+      "id": "terra",
+      "name": "Terra Nostra",
+      "online": {
+        "id": "terra",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": {
+        "id": "terra",
+        "version": "precon-original"
+      },
+      "guide": "docs/guides/decks/terra.html",
+      "studio": {
+        "deck": "terra",
+        "scope": "upgrades",
+        "version_confirmed": false
+      }
+    },
+    {
+      "key": "thorin",
+      "id": "thorin",
+      "name": "Thorin — Tesouros de Erebor",
+      "online": {
+        "id": "thorin",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": {
+        "id": "thorin",
+        "version": "v4-tesouros"
+      },
+      "guide": "docs/guides/decks/thorin.html",
+      "studio": {
+        "deck": "thorin",
+        "scope": "nonland-proof",
+        "version_confirmed": false
+      }
+    },
+    {
+      "key": "radagast",
+      "id": "radagast",
+      "name": "Radagast — Conselho dos Magos",
+      "online": {
+        "id": "radagast",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": {
+        "id": "radagast",
+        "version": "elite-v2"
+      },
+      "guide": "docs/guides/decks/radagast.html",
+      "studio": {
+        "deck": "radagast",
+        "scope": "full-proof",
+        "version_confirmed": false
+      }
+    },
+    {
+      "key": "kratos",
+      "id": "kratos",
+      "name": "Cleiton!",
+      "online": {
+        "id": "kratos",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": null,
+      "guide": "docs/guides/decks/kratos.html",
+      "studio": null
+    },
+    {
+      "key": "spider",
+      "id": "cosmic-spider-man",
+      "name": "Cosmic Spider-Man",
+      "online": {
+        "id": "cosmic-spider-man",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": {
+        "id": "cosmic-spider-man",
+        "version": "edhrec-average-b3"
+      },
+      "guide": "docs/guides/decks/cosmic-spider-man.html",
+      "studio": null
+    },
+    {
+      "key": "doom",
+      "id": "doom-prevails",
+      "name": "Doctor Doom",
+      "online": {
+        "id": "doom-prevails",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": {
+        "id": "doom-prevails",
+        "version": "precon-original"
+      },
+      "guide": "docs/guides/decks/doctor-doom.html",
+      "studio": null
+    },
+    {
+      "key": "witch",
+      "id": "scarlet-chaos",
+      "name": "Feiticeira do Caos",
+      "online": {
+        "id": "scarlet-chaos",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": null,
+      "guide": "docs/guides/decks/feiticeira-caos.html",
+      "studio": null
+    },
+    {
+      "key": "scarlet",
+      "id": "scarlet-witch",
+      "name": "Feiticeira Scarlet",
+      "online": {
+        "id": "scarlet-witch",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": null,
+      "guide": "docs/guides/decks/feiticeira-scarlet.html",
+      "studio": null
+    },
+    {
+      "key": "edward",
+      "id": "edward-kenway",
+      "name": "He’s a Pirate!",
+      "online": {
+        "id": "edward-kenway",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": {
+        "id": "edward-kenway",
+        "version": "edhrec-average-b3"
+      },
+      "guide": "docs/guides/decks/edward.html",
+      "studio": null
+    },
+    {
+      "key": "hulk",
+      "id": "hulk",
+      "name": "Hulk Smash",
+      "online": {
+        "id": "hulk",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": {
+        "id": "hulk",
+        "version": "b3-v1"
+      },
+      "guide": "docs/guides/decks/hulk.html",
+      "studio": null
+    },
+    {
+      "key": "muadib",
+      "id": "muadib",
+      "name": "Muadib de Arrakis",
+      "online": {
+        "id": "muadib",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": null,
+      "guide": "docs/guides/decks/muadib.html",
+      "studio": null
+    },
+    {
+      "key": "raton",
+      "id": "ratonhaketon",
+      "name": "Ratonhnhaké꞉ton… manucu!",
+      "online": {
+        "id": "ratonhaketon",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": null,
+      "guide": "docs/guides/decks/ratonhaketon.html",
+      "studio": null
+    },
+    {
+      "key": "rohan",
+      "id": "rohan",
+      "name": "Rohan",
+      "online": {
+        "id": "rohan",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": {
+        "id": "rohan",
+        "version": "b3-v1"
+      },
+      "guide": "docs/guides/decks/rohan.html",
+      "studio": null
+    },
+    {
+      "key": "smaug",
+      "id": "smaug",
+      "name": "Smaug — Tesouros e Fogo",
+      "online": {
+        "id": "smaug",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": {
+        "id": "smaug",
+        "version": "b3-v1"
+      },
+      "guide": "docs/guides/decks/smaug.html",
+      "studio": null
+    },
+    {
+      "key": "turtles",
+      "id": "leonardo",
+      "name": "Santa Tartaruga",
+      "online": {
+        "id": "leonardo",
+        "version": "edhplay-2026-12-28"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": {
+        "id": "leonardo",
+        "version": "original"
+      },
+      "guide": "docs/guides/decks/santa-tartaruga.html",
+      "studio": null
+    }
+  ]
+}

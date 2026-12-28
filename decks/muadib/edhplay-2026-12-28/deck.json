@@ -1,0 +1,692 @@
+{
+  "id": "muadib",
+  "version": "edhplay-2026-12-28",
+  "name": "Muadib de Arrakis",
+  "status": "pending",
+  "bracket": null,
+  "source": "decks/lucas-edhplay-b3/Muadib_de_Arrakis.txt",
+  "verified_at": null,
+  "commanders": [
+    "Muad'Dib, Prophet Foretold"
+  ],
+  "cards": [
+    {
+      "name": "Muad'Dib, Prophet Foretold",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "commander"
+    },
+    {
+      "name": "Blighted Woodland",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Boseiju, Who Endures",
+      "count": 1,
+      "oracle_id": "bf1341dd-41a3-49f6-87ec-63170dde4324",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Breeding Pool",
+      "count": 1,
+      "oracle_id": "20283c4a-f1f0-42f0-bc08-6da87474426b",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Cinder Glade",
+      "count": 1,
+      "oracle_id": "dfac0258-e148-4d7d-8ded-fc2466d9caa6",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Command Tower",
+      "count": 1,
+      "oracle_id": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Dunes of the Dead",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Exotic Orchard",
+      "count": 1,
+      "oracle_id": "27b047e3-0d41-45e2-98e9-9391d7923a1e",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Field of the Dead",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Forest",
+      "count": 10,
+      "oracle_id": "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Hinterland Harbor",
+      "count": 1,
+      "oracle_id": "fb5a3403-7f0b-406c-8c4f-d693be010ca6",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Island",
+      "count": 5,
+      "oracle_id": "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Karplusan Forest",
+      "count": 1,
+      "oracle_id": "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Ketria Triome",
+      "count": 1,
+      "oracle_id": "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Mountain",
+      "count": 4,
+      "oracle_id": "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Myriad Landscape",
+      "count": 1,
+      "oracle_id": "2549bc57-9ffb-4053-9f10-f2a5f792b845",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "count": 1,
+      "oracle_id": "e9b6a394-691c-425a-9307-76d8edc7375e",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Rejuvenating Springs",
+      "count": 1,
+      "oracle_id": "d1620449-930a-4895-a143-fd2a0a3c8b17",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Rootbound Crag",
+      "count": 1,
+      "oracle_id": "9516c4c1-d72d-434f-97e1-6a862434a169",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Shivan Reef",
+      "count": 1,
+      "oracle_id": "0fe16212-66c3-4e45-a641-7391e9b2e304",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Spire Garden",
+      "count": 1,
+      "oracle_id": "45fe016e-1a09-410c-bbe3-4663ba06c5b7",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Steam Vents",
+      "count": 1,
+      "oracle_id": "17039058-822d-409f-938c-b727a366ba63",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Stomping Ground",
+      "count": 1,
+      "oracle_id": "16052b52-ade1-406f-a06b-ce7ea607fb63",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sulfur Falls",
+      "count": 1,
+      "oracle_id": "6a6c5e17-6465-4a1f-9d63-8a3ce2edc522",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Training Center",
+      "count": 1,
+      "oracle_id": "e3570ac7-c593-40e3-bbd6-ec3da6d8158d",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Yavimaya Coast",
+      "count": 1,
+      "oracle_id": "40b36bc6-c185-4bda-99e7-0118953c2c97",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Birds of Paradise",
+      "count": 1,
+      "oracle_id": "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Crop Rotation",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Dragon's Rage Channeler",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Exploration",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Faithless Looting",
+      "count": 1,
+      "oracle_id": "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Hedron Crab",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Noxious Revival",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sol Ring",
+      "count": 1,
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Swan Song",
+      "count": 1,
+      "oracle_id": "8ddfc283-c9b4-41a5-af88-cf0068e986cc",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Wayfarer's Bauble",
+      "count": 1,
+      "oracle_id": "31f15274-301b-47c5-ba19-0ced04520878",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Aftermath Analyst",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Arcane Signet",
+      "count": 1,
+      "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Counterspell",
+      "count": 1,
+      "oracle_id": "cc187110-1148-4090-bbb8-e205694a39f5",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Explore",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Farseek",
+      "count": 1,
+      "oracle_id": "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Growth Spiral",
+      "count": 1,
+      "oracle_id": "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Gruul Signet",
+      "count": 1,
+      "oracle_id": "d36e0c9f-c025-4dfe-9644-9cad2461ce38",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Heroic Intervention",
+      "count": 1,
+      "oracle_id": "24882fa2-3fe9-4c1b-aa3d-0e6488b9db27",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Life from the Loam",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Lotus Cobra",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Nature's Lore",
+      "count": 1,
+      "oracle_id": "78826359-fe63-44ad-adc4-a17ffcd710e4",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sabotender",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Simic Signet",
+      "count": 1,
+      "oracle_id": "44503105-3e13-408d-a44f-37d503c61d72",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Talisman of Curiosity",
+      "count": 1,
+      "oracle_id": "8c34b089-aad1-476e-958a-3077bf1bbb51",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Talisman of Impulse",
+      "count": 1,
+      "oracle_id": "f2ccc9e8-8e92-4f8c-8728-8c748630e0dd",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Three Visits",
+      "count": 1,
+      "oracle_id": "1b882a0e-0ede-4d1a-bd1a-9b7cffbcde8e",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Azusa, Lost but Seeking",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Beast Within",
+      "count": 1,
+      "oracle_id": "7735eeba-693b-47e2-bd51-414379cf1016",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Chaos Warp",
+      "count": 1,
+      "oracle_id": "07a0cba9-8768-4fd9-a3d5-b0f83b4bf8e8",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Cultivate",
+      "count": 1,
+      "oracle_id": "8b755881-a72d-4e21-a369-d2924eb4585a",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Dryad of the Ilysian Grove",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Dune Chanter",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Eternal Witness",
+      "count": 1,
+      "oracle_id": "30b24e8e-3b0e-4d8e-90f3-f66eb7c1858c",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Kodama's Reach",
+      "count": 1,
+      "oracle_id": "1593ea18-2f2f-4ab4-83fb-6ccc0bec8a90",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Ramunap Excavator",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Scute Swarm",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Six",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Spelunking",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Tannuk, Memorial Ensign",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "The Lost and the Damned",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Tireless Provisioner",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Tireless Tracker",
+      "count": 1,
+      "oracle_id": "e6555cca-e608-4c87-b835-9cd47fd1f543",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Valakut Exploration",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Conduit of Worlds",
+      "count": 1,
+      "oracle_id": "ed14be15-8f8d-4fe3-a147-f5da8ed873bf",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Desert Warfare",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Oracle of Mul Daya",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Splendid Reclamation",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Chani, Blade of Sietch Tabr",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Return of the Wildspeaker",
+      "count": 1,
+      "oracle_id": "2b76f9e9-cd28-4eaf-8674-215c34263f96",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Tatyova, Benthic Druid",
+      "count": 1,
+      "oracle_id": "0715e860-3b3b-4331-9718-207973e94fee",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Aesi, Tyrant of Gyre Strait",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Ancient Greenwarden",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Rampaging Baloths",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Avenger of Zendikar",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Omnath, Locus of Rage",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sandwurm Convergence",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Blasphemous Act",
+      "count": 1,
+      "oracle_id": "7a2484a9-04fd-41a0-8224-610c1c07ed10",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Shai-Hulud",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    }
+  ],
+  "custom_agreement": false,
+  "notes": [
+    "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+    "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+    "Não representa confirmação da composição física."
+  ]
+}

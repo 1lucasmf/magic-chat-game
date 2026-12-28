@@ -1,4 +1,23 @@
-# Commander Chat v0.5.2
+# Magic Commander Hub 1.0
+
+Portal pessoal de aprendizado, treino, evolução e produção de decks — sem backend obrigatório.
+
+[**Abrir portal**](https://htmlpreview.github.io/?https://github.com/1lucasmf/magic-chat-game/blob/main/index.html) · [Arquitetura](docs/architecture/ARCHITECTURE.md) · [Roadmap](ROADMAP.md) · [Instruções de trabalho](AGENTS.md) · [Skill Magic Project](skills/magic-project/SKILL.md)
+
+| Módulo | Acesso |
+|---|---|
+| Academy | [Aprender Commander](apps/academy/index.html) |
+| Deck Lab | [Comparar e analisar versões](apps/deck-lab/index.html) |
+| Deck Guides | [Pilotagem e pesquisa](apps/deck-guides/index.html) |
+| Arena | [Jogo via chat](apps/arena/index.html) |
+| Card Studio | [Oficina de impressão](apps/card-studio/index.html) |
+| Performance | [Histórico privado](apps/arena/index.html#performance) |
+
+**Magic Core:** [catálogo](decks/catalog.json), [coleção contextual](core/collection.json), [contratos](core/README.md), [ciclo de vida](docs/workflows/DECK_LIFECYCLE.md). 61 versões, 31 famílias; 16 snapshots EDHPlay pendentes de validação, 45 históricos preservados. Fonte do deck físico a confirmar.
+
+Rodar localmente: `python -m http.server 8000`, navegar para `http://localhost:8000/`. Atualizar projeções: `python tools/build_core.py`.
+
+## Commander Chat v0.5.2 — documentação específica histórica
 Plataforma não oficial de jogo e treinamento de Commander pelo chat: adversário experiente, árbitro, coach e decisões manuais. A documentação da plataforma é versionada aqui; as partidas continuam no ChatGPT. Nenhuma afiliação com Wizards of the Coast.
 
 ## Jogar
@@ -21,7 +40,7 @@ Ver [padrão e modelos](decks/README.md). Cada carta preserva nome original e re
 Para múltiplos comandantes, repetir --commander. Exceções de singleton devem ser confirmadas e passadas por --allow-repeat. Valida apenas estrutura e contagem; não prova legalidade, identidade de cor, texto Oracle, Bracket ou cobertura do guia.
 
 ## Limites e privacidade
-A skill é um protocolo, não um motor de regras independente. Perfis e schemas de configuração/estado mantêm versão 0.3.0. Botões dependem dos recursos da conversa. Não há garantia de isolamento técnico ou persistência privada; ao perder estado, não fabricar continuação. O catálogo inclui 45 listas versionadas (26 famílias, 16 precons), 42 com estrutura, identidade e legalidade conferidas no snapshot; guias e Brackets podem estar preliminares. Bracket informativo; validar fontes atuais e legalidade na abertura.
+A skill é um protocolo, não um motor de regras independente. Perfis e schemas de configuração/estado mantêm versão 0.3.0. Botões dependem dos recursos da conversa. Não há garantia de isolamento técnico ou persistência privada; ao perder estado, não fabricar continuação. O catálogo histórico contém 45 listas (26 famílias, 16 precons), 42 com verificações registradas no snapshot; os 16 novos registros EDHPlay estão pendentes; guias e Brackets podem estar preliminares. Bracket informativo; validar fontes atuais e legalidade na abertura.
 Repositório público: nunca enviar ordens de grimório, mãos ocultas, checkpoints de jogo, segredos ou arquivos privados. Não copiar artes/textos integrais de cartas; referenciar originais e escrever descrições próprias. A skill instalada é uma cópia versionada e precisa ser atualizada explicitamente quando o protocolo mudar.
 
 Regras oficiais: https://magic.wizards.com/en/rules e https://magic.wizards.com/en/formats/commander.

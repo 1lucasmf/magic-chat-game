@@ -1,0 +1,740 @@
+{
+  "id": "scarlet-witch",
+  "version": "edhplay-2026-12-28",
+  "name": "Feiticeira Scarlet",
+  "status": "pending",
+  "bracket": null,
+  "source": "decks/lucas-edhplay-b3/Feiticeira_Scarlet.txt",
+  "verified_at": null,
+  "commanders": [
+    "The Scarlet Witch"
+  ],
+  "cards": [
+    {
+      "name": "The Scarlet Witch",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "commander"
+    },
+    {
+      "name": "Buried Ruin",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Castle Embereth",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Den of the Bugbear",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Dwarven Mine",
+      "count": 1,
+      "oracle_id": "74ed0bd3-ac31-41a4-8220-d8e7c8c1c437",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Forgotten Cave",
+      "count": 1,
+      "oracle_id": "394c6de5-7957-4a0b-a6b9-ee0c707cd022",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Hanweir Battlements",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Inventors' Fair",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Mountain",
+      "count": 11,
+      "oracle_id": "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Myriad Landscape",
+      "count": 1,
+      "oracle_id": "2549bc57-9ffb-4053-9f10-f2a5f792b845",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Rogue's Passage",
+      "count": 1,
+      "oracle_id": "f29dc596-2121-4421-8463-15f6c2e8b9b3",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sokenzan, Crucible of Defiance",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Spinerock Knoll",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Temple of the False God",
+      "count": 1,
+      "oracle_id": "cfdd5dc6-593e-495a-8cfe-3a56b3c4c7df",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Valakut, the Molten Pinnacle",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "War Room",
+      "count": 1,
+      "oracle_id": "71c52bf5-2a5d-488e-8b15-7ef290e4b77d",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Earthquake",
+      "count": 1,
+      "oracle_id": "9a40614b-50a3-422c-849e-53c8b7d3d204",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Faithless Looting",
+      "count": 1,
+      "oracle_id": "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Flame Slash",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Light Up the Night",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Lightning Bolt",
+      "count": 1,
+      "oracle_id": "4457ed35-7c10-48c8-9776-456485fdf070",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Play with Fire",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Shadowspear",
+      "count": 1,
+      "oracle_id": "8b27326f-e7b8-4a4d-b589-df459246d19a",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Skullclamp",
+      "count": 1,
+      "oracle_id": "65986c1b-8e51-4604-b685-d82fa7d1263a",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sol Ring",
+      "count": 1,
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Vandalblast",
+      "count": 1,
+      "oracle_id": "3567c3c8-b3c7-45b7-935b-b1fdbc973720",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Abrade",
+      "count": 1,
+      "oracle_id": "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Arcane Signet",
+      "count": 1,
+      "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Comet Storm",
+      "count": 1,
+      "oracle_id": "9c2b262b-53c0-41a1-8f1a-0c336453d4bf",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Commune with Lava",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Crackle with Power",
+      "count": 1,
+      "oracle_id": "273f5483-b67e-4dd6-bba8-c0a047fa34d7",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Fellwar Stone",
+      "count": 1,
+      "oracle_id": "95560508-7ac9-4be9-8a3f-3c7d5b52807b",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Idol of Oblivion",
+      "count": 1,
+      "oracle_id": "c232d974-9c65-4bce-b045-e5a7cc0c62e0",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Impact Tremors",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Jaya's Immolating Inferno",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Lightning Greaves",
+      "count": 1,
+      "oracle_id": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Mind Stone",
+      "count": 1,
+      "oracle_id": "c97361b5-af16-4a7b-af85-a429dbaf4ad2",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Reckless Impulse",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Ruby Medallion",
+      "count": 1,
+      "oracle_id": "0c367958-729e-416d-988b-098e90e7a1fd",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "count": 1,
+      "oracle_id": "c8b143ad-43ec-4e0d-a440-e348daa31391",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Thrill of Possibility",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Wild Magic Surge",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Wrenn's Resolve",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Young Pyromancer",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Chandra, Dressed to Kill",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Chaos Warp",
+      "count": 1,
+      "oracle_id": "07a0cba9-8768-4fd9-a3d5-b0f83b4bf8e8",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Deflecting Swat",
+      "count": 1,
+      "oracle_id": "ae120613-97d6-4393-b39d-c3e6c076f5d6",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Guttersnipe",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Jeska, Thrice Reborn",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Jeska's Will",
+      "count": 1,
+      "oracle_id": "0fd114c4-092b-4e28-b0dc-ef529f3bc73e",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Light Up the Stage",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Professional Face-Breaker",
+      "count": 1,
+      "oracle_id": "04152e7a-969c-4858-841b-0a569a9fc1bf",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Seize the Spoils",
+      "count": 1,
+      "oracle_id": "58f83528-9110-4895-b5ea-51b90af30a8d",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Valakut Awakening // Valakut Stoneforge",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Anger",
+      "count": 1,
+      "oracle_id": "eaabd151-2160-4bff-82c0-3fa88659be98",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Atsushi, the Blazing Sky",
+      "count": 1,
+      "oracle_id": "535f405d-94df-4f45-aedc-b331103720b7",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Big Score",
+      "count": 1,
+      "oracle_id": "a5cbd257-c836-493e-bb1a-76242619dea2",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Bolt Bend",
+      "count": 1,
+      "oracle_id": "c20a96f7-aa5a-4c15-b8b1-806685c99b27",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Chain Reaction",
+      "count": 1,
+      "oracle_id": "086b2564-9114-4ba2-94fd-b490f98f38a7",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Chandra, Torch of Defiance",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Mizzix's Mastery",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Outpost Siege",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Past in Flames",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Purphoros, God of the Forge",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Storm-Kiln Artist",
+      "count": 1,
+      "oracle_id": "a145ff8c-5812-4bcb-bd16-9839dc25121d",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Treasonous Ogre",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Unexpected Windfall",
+      "count": 1,
+      "oracle_id": "498c10c9-253d-4b15-b48c-1509381b17e8",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Bonehoard Dracosaur",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Chandra's Ignition",
+      "count": 1,
+      "oracle_id": "f61680da-606e-4d16-b0a0-361aa5210901",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Dictate of the Twin Gods",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Glorybringer",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Goldspan Dragon",
+      "count": 1,
+      "oracle_id": "716b3ea2-45b7-4a8f-af72-de7f4e510eff",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Kazuul, Tyrant of the Cliffs",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Neheb, the Eternal",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Reforge the Soul",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Stolen Strategy",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Terror of the Peaks",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Volcanic Torrent",
+      "count": 1,
+      "oracle_id": "ec2968fb-163d-4907-862b-b84a1f167833",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Ancient Copper Dragon",
+      "count": 1,
+      "oracle_id": "48daee9d-ddaf-410f-8c3a-12fa1064ab56",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Fiery Emancipation",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Inferno Titan",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Mob Rule",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Warstorm Surge",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Balefire Dragon",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Dragon Mage",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Skyline Despot",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Star of Extinction",
+      "count": 1,
+      "oracle_id": "48220e6c-5752-46e0-9b7f-f0eef274d929",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Insurrection",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Blasphemous Act",
+      "count": 1,
+      "oracle_id": "7a2484a9-04fd-41a0-8224-610c1c07ed10",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    }
+  ],
+  "custom_agreement": false,
+  "notes": [
+    "Snapshot da lista EDHPlay já presente no repositório; data de registro, não data de exportação confirmada.",
+    "Identidades Oracle reaproveitadas por nome exato quando inequívocas; legalidade, aliases novos, cor e comandantes requerem revisão.",
+    "Não representa confirmação da composição física."
+  ]
+}

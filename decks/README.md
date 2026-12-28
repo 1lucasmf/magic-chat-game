@@ -39,3 +39,6 @@ Veja [inventário](INVENTARIO.md) e [índice de cartas PT-BR](cartas.md). As 27 
 
 ## Importação EDHREC e prevenção de duplicatas
 [Registro da importação](IMPORTACAO_EDHREC_2026-12-23.md): 20 listas recuperadas, 18 novas, duas idênticas reutilizadas. Antes de cadastrar, execute `scripts/compare_decks.py` após normalizar nomes/aliases Oracle confirmados. Compare composição (quantidade de cada carta) e comandantes, ignorando a ordem. Igualdade exata: reutilize a versão e anexe a nova evidência de fonte; mesmas cartas com outra zona de comando: alternativa de pilotagem, não duplicação física; mesmo comandante e lista diferente: variante da mesma família. Nunca misture versões.
+
+## Hub 1.0 — Contexto e projeções
+A composição é referenciada por `deck_txt` no catálogo. As 16 listas EDHPlay originais permanecem em `lucas-edhplay-b3/`; seus manifests e guias versionados ficam nas pastas das famílias, sem duplicar TXT. Veja [coleção contextual](../core/collection.json). `active` não é a versão física. Após edição autorizada, execute `python tools/build_core.py`.

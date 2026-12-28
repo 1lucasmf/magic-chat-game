@@ -5,6 +5,11 @@ description: Conduzir e retomar partidas de Commander no ChatGPT com configuraç
 
 # Commander Chat v0.5.2
 
+## Integração com Magic Hub
+- Para solicitações sobre a coleção pessoal, consulte `core/collection.json` no repositório antes de escolher uma versão: online EDHPlay, versão física confirmada ou experimental são contextos distintos. `active` é apenas curadoria de matchmaking. As 16 versões EDHPlay registradas ainda requerem validação, e não devem entrar automaticamente no sorteio. Se o usuário indicar versão física não confirmada, peça a referência.
+- Para arquitetura, impressão, guias ou tuning, leia `AGENTS.md` e encaminhe ao módulo correspondente; não invente um fluxo paralelo.
+
+
 ## Iniciar jogo (mobile-first)
 - Ao receber novo jogo, abrir imediatamente o [lobby v0.5.1](references/interface/lobby.md): Duelo 1x1 ou Mesão de quatro (1+3), meu deck e versões do catálogo, escolha específica/aleatória independente para cada adversário, Bracket opcional (Livre padrão) e os perfis já combinados. Mostrar controles reais no chat quando disponíveis, com texto equivalente. Ler índice atual `decks/lobby-index.json` no GitHub, ou snapshot em `assets/catalog/decks/lobby-index.json` se indisponível; nunca inventar cards.
 - Enviar seleção via [contrato do lobby](references/config/lobby.schema.json); usar `scripts/prepare_lobby.py` para revisão, resolver sorteios sem duplicidade e conservar proposta exata. Não exibir seletor treino/verificado. Bracket é informativo; apenas filtra sorteio quando solicitado, jamais bloqueia escolha explícita. Avaliar Bracket de lista desconhecida sem pedir ao usuário que classifique: usar [classificação](references/catalog/matchmaking.md), EDHREC e regras oficiais. Mostrar classificação estimada, razões e ressalvas; classificação incerta/guia incompleto não impede partida legal. Confirmar explicitamente as versões, diferenças, regras e perfis antes de embaralhar. Usar `scripts/initialize_match.py` com metadados atuais para criar mãos iniciais privadas e projeção pública quando Python disponível; não apresentar um motor completo nem acesso técnico isolado aos papéis.

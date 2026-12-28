@@ -1,0 +1,23 @@
+# Magic Commander Hub — arquitetura 1.0
+## Decisão
+Monorepo modular estático, sem framework ou backend obrigatório. Núcleo compartilhado de dados e contratos, cinco experiências e Performance transversal. A estrutura original permanece como implementação canônica de cada módulo já existente; apps/ são pontos de entrada, não cópias. A migração física de diretórios não tem benefício suficiente para quebrar links, imports e snapshots.
+| Módulo | Entrada | Fonte |
+|---|---|---|
+| Hub | index.html | apps/hub |
+| Academy | apps/academy/index.html | docs_index.html e páginas históricas |
+| Deck Lab | apps/deck-lab/index.html | apps/deck-lab + core |
+| Deck Guides | apps/deck-guides/index.html | docs/guides/assets (renderer e dados estratégicos únicos) |
+| Arena | apps/arena/index.html | skills/commander-chat (protocolo de treino, não motor de jogo) |
+| Card Studio | apps/card-studio/index.html | print-engine (provas e editor) |
+| Performance | apps/arena/index.html#performance | stats (somente modelo público) |
+## Dados
+decks/catalog.json -> deck_txt e manifest_json; core/collection.json -> referências id@version por contexto; tools/build_core.py -> core/catalog.web.js + decks/lobby-index.json. Guias e Hub usam as referências online. Arena continua usando o catálogo, com verificações pré-partida. Deck Lab compara qualquer entrada. Studio recebe apenas o identificador da prova visual; prova não equivale a versão de composição física.
+## Estado reconciliado
+45 registros anteriores preservados. 16 exports existentes de EDHPlay passam a versionar separadamente, total 61 registros/31 famílias. A data 2026-12-28 marca apenas o registro. O TXT continua no caminho original; manifests/guia específico ficam na pasta de versão. Não inventar data de exportação, nem sincronização com EDHPlay. Identidades Oracle por nome exato inequívoco reaproveitadas; demais pendentes. Os quatro decks físicos precisam de conferência com Lucas antes de vincular a uma versão. Os snapshots online têm origem e objetivo B3 informativos e são inelegíveis a seleção automática até revisão. O status pending não é erro nem aprovação; é obrigação de verificar.
+## Reuso e compatibilidade
+Cards de consulta: identidade, regras e aliases separados de orientação por deck e tratamento visual. Os 17 HTML de guias (16 decks + entrada parametrizada) preservam URLs e delegam ao renderer único. O Deck Lab analisa diferença localmente; curva/tipos dependem de consulta opcional e cobertura Scryfall. Sem afirmar qualidade estratégica por métricas. A navegação estática preserva o portal antigo para a Academy. Links internos relativos funcionam ao servir a raiz; HTMLPreview é uma conveniência externa, não hospedagem própria controlada. Preferir GitHub Pages se habilitado pelo dono; não presumir.
+## Acordos de evolução
+1. Um commit revisável por mudança lógica; versão por módulo; registrar decisão/documentação.
+2. Dados fonte e projeções geradas devem passar testes antes de publicar.
+3. Nenhuma reescrita de arte aprovada, lista antiga, nem estado privado.
+4. Para dados externos desatualizados, consultar fonte e indicar data/confiança. Nenhuma API paga obrigatória.
