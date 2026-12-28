@@ -62,3 +62,8 @@ O acabamento Arte inteira é reservado à proporção de retrato; artes horizont
 
 
 HTMLPreview: a versão 1.3 resolve o deck a partir do URL aninhado e carrega os arquivos de dados como JSON validado, evitando falhas de MIME ao anexar scripts dinâmicos do GitHub. O caminho local continua funcionando sem rede.
+
+## Engine 1.3.1 — peças de exibição sem moldura
+- As peças de exibição (Thorin 65, Terra 24 e Radagast 101) agora mostram somente a ilustração até as bordas, sem títulos, legendas, molduras ou sombras sobre a imagem. O nome permanece no modal e na identificação acessível.
+- Terra e Thorin tiveram suas molduras e textos incorporados removidos com retoque por IA; os arquivos-fonte anteriores seguem intactos. Radagast reutiliza a arte limpa já existente.
+- As cartas jogáveis e seus layouts, as guias de corte e a grade A4 não sofreram alterações.

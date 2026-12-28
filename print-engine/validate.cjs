@@ -17,9 +17,9 @@ const {geometry,target}=require('./art-fit.js');
 const overrideContext={window:{}};vm.createContext(overrideContext);
 const files=fs.readdirSync(path.join(root,'art-recomposed')).filter(f=>f.endsWith('.js'));
 for(const f of files)vm.runInContext(fs.readFileSync(path.join(root,'art-recomposed',f),'utf8'),overrideContext);
-const expectedOverrides={cloud:[19,20],terra:[20],thorin:[11]};
+const expectedOverrides={cloud:[19,20],terra:[20,24],thorin:[11,65]};
 for(const [deck,ids] of Object.entries(expectedOverrides)){
  const entries=overrideContext.window.ART_RECOMPOSED[deck];assert.deepEqual(Object.keys(entries).map(Number).sort((a,b)=>a-b),ids);
- for(const id of ids){const a=entries[id],buf=Buffer.from(a.data,'base64');assert.equal(a.method,'ai-recomposition');assert.equal(buf.subarray(8,12).toString(),'WEBP');assert(a.dim[0]>=1000);const [w,h]=target('classic',false);assert(geometry(...a.dim,w,h).padding<0.025);}
+ for(const id of ids){const a=entries[id],buf=Buffer.from(a.data,'base64');assert.equal(a.method,'ai-recomposition');assert.equal(buf.subarray(8,12).toString(),'WEBP');assert(a.dim[0]>=1000);const exhibition=(deck==='terra'&&id===24)||(deck==='thorin'&&id===65);const [w,h]=target(exhibition?'exhibition':'classic',exhibition);assert(geometry(...a.dim,w,h).padding<0.025);}
 }
-assert.equal(files.length,4);console.log('4 recomposed art assets verified; original data preserved');
+assert.equal(files.length,6);console.log('6 recomposed art assets verified; original data preserved');

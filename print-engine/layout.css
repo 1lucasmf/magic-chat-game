@@ -50,9 +50,9 @@
 .card:is(.signature,.premium,.special):not(.fullart):not(.exhibition)::before{display:none}
 .card.fullart[data-art-shape="portrait"]:not(.exhibition){background-image:none;background-color:#242927}
 .card.fullart[data-art-shape="portrait"]:not(.exhibition)::before{display:none}
-.card.exhibition{background-image:none!important;isolation:isolate}
+.card.exhibition{background-image:none!important;isolation:isolate;border:0!important;padding:0!important;box-shadow:none!important;outline:0}
 .card.exhibition .art-window{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:0;z-index:0}
 .card.exhibition .art-window img.illustration{display:block;opacity:1;transform:none;object-fit:contain}
 .card.exhibition[data-art-state="ready"] .art-window img.illustration{object-fit:fill}
-.card.exhibition strong,.card.exhibition small{position:relative;z-index:1}
+.card.exhibition::before,.card.exhibition::after{display:none!important}
 
