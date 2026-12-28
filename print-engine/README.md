@@ -60,3 +60,5 @@ O acabamento Arte inteira é reservado à proporção de retrato; artes horizont
 - A impressão pelo botão da oficina espera todas as composições e sinaliza artes ilegíveis. Os avisos de grande extensão ainda exigem inspeção humana (39 cartas calculadas com a geometria do conjunto original após substituição das quatro artes); não houve outpainting IA individual das 217 peças.
 - Testes: `node art-fit.test.cjs` (geometria) e `node validate.cjs` (dados, símbolos e integridade dos ativos de recomposição). A prova visual do navegador e a impressão física continuam necessárias.
 
+
+HTMLPreview: a versão 1.3 resolve o deck a partir do URL aninhado e carrega os arquivos de dados como JSON validado, evitando falhas de MIME ao anexar scripts dinâmicos do GitHub. O caminho local continua funcionando sem rede.

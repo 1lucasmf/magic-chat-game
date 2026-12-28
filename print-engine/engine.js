@@ -1,9 +1,27 @@
 (()=>{'use strict';
 const $=id=>document.getElementById(id),esc=MANA.esc,norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),configs={thorin:{label:'Thorin · V4 Tesouros',scope:'64 jogáveis sem terrenos + 1 exibição',path:'../decks/thorin/v4-tesouros/print/hybrid-h1/',chunks:11,legacy:true},cloud:{label:'Cloud · Upgrades',scope:'19 upgrades + comandante',path:'decks/cloud/',chunks:7},terra:{label:'Terra · Upgrades',scope:'23 upgrades + 1 exibição',path:'decks/terra/',chunks:9},radagast:{label:'Radagast · Conselho dos Magos',scope:'100 cartas + 1 exibição + 7 fichas',path:'decks/radagast/',chunks:20}};
-const key=new URLSearchParams(location.search).get('deck')||'thorin',deck=configs[key]?key:'thorin',cfg=configs[deck],storage='deck-engine:v1:'+deck;let source=[],all=[],art={},overrides={},selected=null,mode='a4';const pendingArt=new Set();
+const isPreview=location.hostname==='htmlpreview.github.io';
+function selectedDeck(){try{const query=isPreview?new URL(location.search.slice(1)).search:location.search;return new URLSearchParams(query).get('deck')||'thorin'}catch(e){return 'thorin'}}
+const key=selectedDeck(),deck=configs[key]?key:'thorin',cfg=configs[deck],storage='deck-engine:v1:'+deck;let source=[],all=[],art={},overrides={},selected=null,mode='a4';const pendingArt=new Set();
 const allowed={title:v=>typeof v==='string'&&v.trim()&&v.length<140,body:v=>Array.isArray(v)&&v.length<80&&v.every(t=>typeof t==='string'&&t.length<1000),color:v=>['w','u','b','r','g','multi','neutral'].includes(v),finish:v=>['classic','basic','special','premium','signature','fullart','exhibition'].includes(v),anchorX:v=>Number.isFinite(+v)&&+v>=0&&+v<=100,anchor:v=>Number.isFinite(+v)&&+v>=0&&+v<=100,artZoom:v=>Number.isFinite(+v)&&+v>=75&&+v<=150,font:v=>Number.isFinite(+v)&&+v>=6.8&&+v<=8.6,opacity:v=>Number.isFinite(+v)&&+v>=65&&+v<=100};function clean(o){const out={};for(const [k,v] of Object.entries(o||{}))if(allowed[k]?.(v))out[k]=v;return out}
 function safeOverrides(o){const out={};for(const c of source)if(o?.[c.i]){const v=clean(o[c.i]);if(c.finish==='exhibition'){delete v.body;delete v.finish}if(c.family==='land'){delete v.finish;if(c.finish==='basic')delete v.color}out[c.i]=v}return out}
-function loadScript(url){return new Promise((resolve,reject)=>{let el=document.createElement('script');el.src=url;el.onload=resolve;el.onerror=()=>reject(Error('Não foi possível carregar '+url));document.head.append(el)})}
+async function loadScript(url){
+ // HTMLPreview renders the repository's static scripts itself. Dynamically inserted
+ // raw GitHub scripts can be rejected as text/plain; retrieve and parse data only.
+ if(isPreview){
+   const base=document.querySelector('script[src$="/engine.js"],script[src="engine.js"]')?.src;
+   if(!base)throw Error('Localização do gerador indisponível');
+   const resolved=new URL(url,base);const response=await fetch(resolved.href);
+   if(!response.ok)throw Error('Não foi possível carregar '+url+' ('+response.status+')');
+   const data=await response.text();
+   const cards=data.match(/^\s*window\.(THORIN|DECK)_CARDS\s*=\s*(\[[\s\S]*\])\s*;?\s*$/);
+   const artChunk=data.match(/^\s*Object\.assign\(window\.(THORIN|DECK)_ART,\s*(\{[\s\S]*\})\s*\)\s*;?\s*$/);
+   if(cards){window[cards[1]+'_CARDS']=JSON.parse(cards[2]);return}
+   if(artChunk){Object.assign(window[artChunk[1]+'_ART'],JSON.parse(artChunk[2]));return}
+   throw Error('Formato de dados não reconhecido: '+url);
+ }
+ return new Promise((resolve,reject)=>{let el=document.createElement('script');el.src=url;el.onload=resolve;el.onerror=()=>reject(Error('Não foi possível carregar '+url));document.head.append(el)})
+}
 function update(){all=source.map(c=>({...c,...overrides[c.i],cost:c.family==='land'||c.family==='token'?[]:c.cost}));$('total').textContent=all.length;$('scope').textContent=cfg.scope}
 function save(){try{localStorage.setItem(storage,JSON.stringify(overrides));$('status').textContent='Ajustes salvos neste navegador.'}catch(e){$('status').textContent='Armazenamento indisponível. Exporte o JSON agora.'}}
 const kind={creature:['Criatura','M4 19l8-15 8 15M8 14h8'],artifact:['Artefato','M12 3l8 5v8l-8 5-8-5V8z M4 8l8 5 8-5 M12 13v8'],instant:['Instantânea','M13 3L5 14h7l-1 7 8-12h-7z'],enchantment:['Encantamento','M12 3l3 6 6 3-6 3-3 6-3-6-6-3 6-3z'],sorcery:['Feitiço','M5 19c0-9 14-9 14-15M5 5h5M5 9h3M16 19h3'],land:['Terreno','M3 18l6-10 4 6 3-4 5 8z'],token:['Ficha','M6 6h12v12H6z M9 9h6v6H9z'],planeswalker:['Planeswalker','M3 6l5 12 4-15 4 15 5-12'],saga:['Saga','M4 4h7v16H4z M13 4h7v16h-7z']};
