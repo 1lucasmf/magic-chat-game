@@ -1,0 +1,40 @@
+
+/* Engine 1.2 — fixed print geometry, not responsive card contents.
+   Every playable card uses the same five grid rows. Only the preview zoom changes. */
+.card:not(.exhibition),.card:is(.signature,.premium,.special):not(.exhibition){
+ display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:9.2mm 35mm 5.2mm minmax(0,1fr) 5.1mm;
+ align-items:stretch;gap:.65mm;border-width:1.15mm;padding:1.65mm;
+}
+.card:not(.exhibition) .card-head{grid-row:1;min-height:0;max-height:none;height:100%;align-items:center;overflow:visible;padding:.65mm .9mm}
+.card:not(.exhibition) .namebox{min-height:0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-start;overflow:hidden}
+.card:not(.exhibition) .name{flex:none;white-space:nowrap;overflow-wrap:anywhere;line-height:1.06}
+.card:not(.exhibition) .en{flex:none;white-space:nowrap;line-height:1.1;margin-top:.35mm}
+.card:not(.exhibition) .mana-cost{max-width:23mm;align-self:center}
+.card:not(.exhibition) .art-window{grid-row:2;min-height:0!important;max-height:none;height:100%;position:relative;isolation:isolate;background:#242927;overflow:hidden}
+.card:not(.exhibition) .art-window::before{content:"";position:absolute;inset:-3mm;z-index:-1;background-image:var(--art);background-position:center;background-size:cover;filter:blur(3.5px) brightness(.68) saturate(.9)}
+.card:not(.exhibition) .art-window img.illustration{object-fit:contain;opacity:1;transform:scale(clamp(.75,var(--artzoom),1));object-position:var(--anchorX) var(--anchor);transform-origin:center;border:0;filter:none}
+.card:not(.exhibition) .type-row{grid-row:3;height:100%;min-height:0;max-height:none;padding:.55mm .8mm;align-items:center;overflow:hidden}
+.card:not(.exhibition) .type-row span:first-child{white-space:normal;line-height:1.1;overflow-wrap:anywhere}
+.card:not(.exhibition) .rules{grid-row:4;display:block;height:100%;min-height:0!important;max-height:none;overflow:hidden;padding:1.15mm 1.4mm;line-height:1.13}
+.card:not(.exhibition) .rules p{margin:0 0 .5mm}.card:not(.exhibition) .rules p:last-child{margin:0}
+.card:not(.exhibition) .rules .mana{width:1.22em;height:1.22em;font-size:.91em;vertical-align:-.19em}
+.card:not(.exhibition) .card-footer{grid-row:5;min-height:0;height:100%;margin:0}
+.card:not(.exhibition) .card-footer .label{overflow-wrap:anywhere}
+.card:not(.exhibition) .pt{min-width:10mm;font-size:10pt}
+.card.basic .rules{display:grid;place-items:center}
+.card.basic .rules .mana{width:12mm;height:12mm;font-size:16pt;vertical-align:baseline}
+.card.token .rules:empty{display:block;background:linear-gradient(150deg,var(--paper),var(--light))}
+.card:not(.exhibition) .rules .keyword{font-weight:700;color:inherit}
+.card:is(.signature,.premium,.special) .rules .keyword{color:#ffe4a8}
+.card.premium .rules .keyword{color:#ded8ff}
+.card:is(.signature,.premium,.special):not(.exhibition) .art-window{background:transparent}
+.card:is(.signature,.premium,.special):not(.exhibition) .art-window::before{opacity:.65}
+.card.exhibition{background-size:contain;background-repeat:no-repeat;background-color:#141a18}
+ /* Full-art variant: a portrait image uses the complete card, with the same field grid floating over it. */
+.card.fullart:not(.exhibition){background-image:linear-gradient(160deg,#10171930,#12171b90),var(--art);background-size:cover,cover}
+.card.fullart:not(.exhibition)::before{backdrop-filter:blur(6px)}
+.card.fullart:not(.exhibition) .art-window{position:absolute;inset:0;width:100%;height:100%;z-index:0;border:0;border-radius:0}
+.card.fullart:not(.exhibition) .art-window::before{opacity:.45}
+.card.fullart:not(.exhibition) .art-window img.illustration{object-fit:contain;object-position:center}
+.card.fullart:not(.exhibition) .card-head,.card.fullart:not(.exhibition) .type-row,.card.fullart:not(.exhibition) .rules,.card.fullart:not(.exhibition) .card-footer{z-index:2}
+.card.fullart:not(.exhibition) .rules{background:rgb(19 24 24 / var(--rulesOpacity))}
