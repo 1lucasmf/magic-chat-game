@@ -53,3 +53,7 @@ O snapshot contém somente índice e listas TXT com hashes conferidos; o Oracle 
 
 ## v0.5.2 — Mesa mobile
 [Protocolo de autonomia e visualização mobile](skills/commander-chat/references/interface/mobile.md): mão inteira, informações neutras, consulta antes da ação, modo clássico em tela ampla. O helper prepare_mobile_view.py confere cobertura e revisão a partir de estado público. Teste real Android ainda necessário. [Estudo ChatGPT Sites](docs/SITES_FEASIBILITY.md) — sem implantação.
+
+## Provas de impressão HTML
+- [Fluxo HTML primeiro](docs/PRINT_HTML_WORKFLOW.md) — fonte editável, versionada; PDF somente após aprovação.
+- [Thorin V4 · Híbrido H1](https://htmlpreview.github.io/?https://github.com/1lucasmf/magic-chat-game/blob/main/decks/thorin/v4-tesouros/print/hybrid-h1/index.html) — 64 cartas jogáveis não-terreno e peça de exibição.
