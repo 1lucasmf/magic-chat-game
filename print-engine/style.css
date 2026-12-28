@@ -15,3 +15,5 @@
 .card.signature .art-window,.card.premium .art-window,.card.special .art-window{background:rgba(12,16,17,.18);overflow:hidden}
 .card.signature .art-window img.illustration,.card.premium .art-window img.illustration,.card.special .art-window img.illustration{opacity:1;object-fit:contain;background:transparent;border:0;filter:none}
 .card.classic .rules,.card.basic .rules{flex:1 0 auto}.card.classic .art-window{flex:1 1 29mm}
+/* Soft extended background avoids duplicated faces around the uncropped focal art. */
+.card.signature:before,.card.premium:before,.card.special:before{content:'';display:block;position:absolute;inset:0;z-index:0;pointer-events:none;background:rgba(13,19,20,.42);backdrop-filter:blur(4px);opacity:1}
