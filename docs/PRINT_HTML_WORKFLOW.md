@@ -28,3 +28,13 @@ O documento de impressão consolidado de Radagast V7 continua como referência d
 
 ## Engine 1.0 — oficina compartilhada
 A partir da edição de 27/12/2026, use [Oficina de Decks](../print-engine/index.html) para as quatro provas. O motor é único, com catálogo, ícones próprios, variantes de acabamento, editor individual, relatório e paginação. A edição anterior H1 continua intacta. Exportar ajustes JSON para versionar posteriormente; a edição no navegador não grava no Git automaticamente. As quatro listas de jogo não são alteradas. Cloud e Terra são apenas upgrades/peças incluídas; Thorin H1 não reimprime os terrenos; Radagast tem 108 peças. Conferir resumos de regras com a referência original e validar o corte físico antes de imprimir. Teste de integridade: `node print-engine/validate.cjs`. Não gerar PDF até aprovação.
+
+## Engine 1.1 — sistema visual editorial
+
+Referências de linguagem: PipGlyph (editor, pips, ajuste de texto, tipos de carta); os dois modelos comunitários Figma indicados pelo usuário (hierarquia, campos e variantes). Não incorpora os arquivos, código, fontes ou molduras proprietários desses projetos. A implementação utiliza geometrias originais em CSS e SVG, fontes serifadas do sistema e as ilustrações existentes.
+
+- Componentes: título/custo, arte, faixa de tipo, regras e rodapé/poder. Medidas em mm, caixas independentes, contraste e tipografia hierarquizada. Múltiplas opções em linhas separadas.
+- Cor de mana determina a paleta; artefatos incolores têm base metálica neutra; terrenos não têm custo no título; básicos usam símbolo de produção em destaque. Multicolor usa tonalidades das cores presentes.
+- Acabamentos independentes: clássico, showcase, premium iridescente (simulação digital), assinatura do comandante e básico. Raridade só quando registrada na fonte, sem atribuir raridades oficiais não confirmadas.
+- Reuso integral das listas e ilustrações; edição individual, conferência, A4 63 × 88 mm e sangria 2 mm preservadas. Artes horizontais em destaque são contidas para reduzir recorte; não são novas artes verticais.
+- Fontes e símbolos não dependem de serviços externos. Conferência visual no navegador e prova física continuam obrigatórias antes da impressão.

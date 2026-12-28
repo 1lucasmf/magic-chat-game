@@ -30,3 +30,13 @@ Nenhuma moldura, selo, fonte ou símbolo oficial foi copiado dos templates. Cart
 
 ## Histórico
 1.0 — motor comum, migração dos quatro conjuntos, edição local, preflight, HTML-first. Provas H1 e PDFs anteriores intactos.
+
+## Engine 1.1 — sistema visual editorial
+
+Referências de linguagem: PipGlyph (editor, pips, ajuste de texto, tipos de carta); os dois modelos comunitários Figma indicados pelo usuário (hierarquia, campos e variantes). Não incorpora os arquivos, código, fontes ou molduras proprietários desses projetos. A implementação utiliza geometrias originais em CSS e SVG, fontes serifadas do sistema e as ilustrações existentes.
+
+- Componentes: título/custo, arte, faixa de tipo, regras e rodapé/poder. Medidas em mm, caixas independentes, contraste e tipografia hierarquizada. Múltiplas opções em linhas separadas.
+- Cor de mana determina a paleta; artefatos incolores têm base metálica neutra; terrenos não têm custo no título; básicos usam símbolo de produção em destaque. Multicolor usa tonalidades das cores presentes.
+- Acabamentos independentes: clássico, showcase, premium iridescente (simulação digital), assinatura do comandante e básico. Raridade só quando registrada na fonte, sem atribuir raridades oficiais não confirmadas.
+- Reuso integral das listas e ilustrações; edição individual, conferência, A4 63 × 88 mm e sangria 2 mm preservadas. Artes horizontais em destaque são contidas para reduzir recorte; não são novas artes verticais.
+- Fontes e símbolos não dependem de serviços externos. Conferência visual no navegador e prova física continuam obrigatórias antes da impressão.
