@@ -24,3 +24,7 @@ A partir da prova Thorin H1 (27/12/2026), o HTML é o arquivo-mestre do projeto 
 [Política de playtest da Wizards](https://magic.wizards.com/en/news/announcements/proxies-policy-and-communication-2016-01-14) · [Política de conteúdo de fã](https://company.wizards.com/pt-BR/legal/fancontentpolicy).
 
 O documento de impressão consolidado de Radagast V7 continua como referência de qualidade e dimensões. H1 é uma alternativa de acabamento mais familiar e menos ornamentada. Não altera a lista V4 nem os PDFs anteriores.
+
+
+## Engine 1.0 — oficina compartilhada
+A partir da edição de 27/12/2026, use [Oficina de Decks](../print-engine/index.html) para as quatro provas. O motor é único, com catálogo, ícones próprios, variantes de acabamento, editor individual, relatório e paginação. A edição anterior H1 continua intacta. Exportar ajustes JSON para versionar posteriormente; a edição no navegador não grava no Git automaticamente. As quatro listas de jogo não são alteradas. Cloud e Terra são apenas upgrades/peças incluídas; Thorin H1 não reimprime os terrenos; Radagast tem 108 peças. Conferir resumos de regras com a referência original e validar o corte físico antes de imprimir. Teste de integridade: `node print-engine/validate.cjs`. Não gerar PDF até aprovação.
