@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pesquisa de Cartas — Commander do Lucas</title>
+<link rel="stylesheet" href="assets/guide.css">
+<style>
+.search-hero{padding:2rem 0 1rem}.search-hero h1{font-size:clamp(2rem,6vw,4rem);margin:.3rem 0}.search-hero p{color:var(--muted);max-width:720px}
+.search-box{display:grid;grid-template-columns:1fr 230px auto;gap:.7rem;margin:1.2rem 0}
+.search-box input,.search-box select,.search-box button{font:inherit;padding:.8rem 1rem;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.search-box button{background:var(--accent);color:#111;border:0;font-weight:800;cursor:pointer}
+.result{display:grid;grid-template-columns:220px 1fr;gap:1.3rem;align-items:start}.result img{width:100%;border-radius:12px;cursor:zoom-in;box-shadow:0 12px 28px #0006}.result h2{margin-top:0}.result p{color:var(--muted);line-height:1.65}.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.35rem .65rem;margin:.2rem;font-size:.8rem}
+.card-lightbox{position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;padding:1rem;background:#000d;backdrop-filter:blur(5px)}.card-lightbox.open{display:flex}.card-lightbox img{max-width:min(92vw,430px);max-height:88vh;border-radius:14px}.card-lightbox button{position:absolute;top:1rem;right:1rem;border:1px solid #fff6;border-radius:999px;background:#161d27;color:#fff;font-size:1.4rem;width:2.6rem;height:2.6rem}
+@media(max-width:650px){.search-box{grid-template-columns:1fr}.result{grid-template-columns:130px 1fr}.result h2{font-size:1.2rem}}
+</style>
+</head>
+<body>
+<header class="site-header"><div><span class="eyebrow">FERRAMENTA GRATUITA</span><h1>Pesquisa de cartas</h1><p>Digite o nome em inglês ou português. Escolha o deck para entender o que a carta faz e por que ela pode ser importante naquela estratégia.</p></div></header>
+<main class="page-shell">
+<a class="back" href="index.html">← Índice dos decks</a>
+<section class="guide-section">
+<div class="search-box"><input id="name" autocomplete="off" placeholder="Ex.: Chandra's Ignition ou Ignición de Chandra"><select id="deck"><option value="cloud">Cloud Equipado</option><option value="kratos">Cleiton!</option><option value="spider">Cosmic Spider-Man</option><option value="doom">Doctor Doom</option><option value="witch">Feiticeira do Caos</option><option value="scarlet">Feiticeira Scarlet</option><option value="edward">He’s a Pirate!</option><option value="hulk">Hulk Smash</option><option value="muadib">Muadib de Arrakis</option><option value="radagast">Radagast</option><option value="raton">Ratonhnhaké꞉ton</option><option value="rohan">Rohan</option><option value="turtles">Santa Tartaruga</option><option value="smaug">Smaug</option><option value="terra">Terra Nostra</option><option value="thorin">Thorin</option></select><button id="search">Pesquisar</button></div>
+<p id="status" class="tip">A pesquisa consulta o Scryfall diretamente. Não exige cadastro nem chave de API.</p>
+<div id="result"></div>
+</section>
+</main>
+<div class="card-lightbox" id="lightbox"><button id="close">×</button><img id="large" alt=""></div>
+<script>
+const advice={
+cloud:['Equipamentos e ataques','Cloud cresce quando os equipamentos já estão em campo. Prepare a mesa antes de baixar o comandante.','Priorize equipamentos baratos, Sigarda’s Aid e motores de compra. Evite expor Cloud sem proteção ou sem poder equipá-lo.'],
+kratos:['Ímpeto e dano','Kratos quer atacar imediatamente e transformar combate em pressão.','Desenvolva várias ameaças e não concentre tudo em uma única criatura.'],
+spider:['Aranhas e marcadores','Cosmic Spider-Man funciona melhor com uma teia já desenvolvida.','Corrija as cinco cores, coloque Aranhas pequenas e ataque com evasão.'],
+doom:['Vilões, artefatos e fichas','Doctor Doom converte uma mesa preparada em presença e recursos.','Baixe artefatos e vilões antes de lançar Doom.'],
+witch:['Mágicas e exílio','Scarlet Witch, Chaotic Avenger recompensa ataques e mágicas bem escolhidas.','Mantenha mana para interação e organize o topo antes do turno decisivo.'],
+scarlet:['Mágicas grandes e dano','The Scarlet Witch é uma ameaça de explosão com bastante mana.','Aumente o poder dela e proteja a sequência final.'],
+edward:['Piratas, veículos e Tesouros','Edward transforma ataques conectados em cartas e Tesouros.','Ataque primeiro com criaturas evasivas e use os Tesouros para manter o ritmo.'],
+hulk:['Ramp e criaturas enormes','Bruce Banner é uma peça de preparação; virar Hulk é uma decisão estratégica.','Não o use como bloqueador descartável se puder sobreviver. Espere ter mana, proteção ou impacto real para transformá-lo.'],
+muadib:['Terrenos e landfall','Muad’Dib transforma o cemitério de terrenos em novas entradas e gatilhos.','Planeje turnos com várias entradas de terreno e não recupere o cemitério cedo demais.'],
+radagast:['Criaturas grandes e valor','Radagast converte criaturas grandes em fichas e vantagem.','Acelere antes de baixar as ameaças caras e proteja os motores de compra.'],
+raton:['Assassinos, equipamentos e cemitério','Ratonhnhaké꞉ton usa ataques evasivos e o cemitério como segunda mão.','Prepare o cemitério e ataque somente quando puder conectar.'],
+rohan:['Humanos, fichas e combates','Éowyn transforma uma companhia de Humanos em um exército crescente.','Use Reconnaissance para atacar com segurança e preserve o exército.'],
+turtles:['Marcadores e equipe','Leonardo e Michelangelo fazem as criaturas crescerem juntas.','Distribua marcadores para não perder tudo com uma única remoção.'],
+smaug:['Dragões e Tesouros','Smaug transforma Tesouros sacrificados em uma avalanche de recursos.','Baixe os multiplicadores antes de tentar a grande conversão.'],
+terra:['Cemitério e reanimação','Terra usa criaturas mortas como combustível para novas jogadas.','Escolha o que deve morrer e não exile o cemitério por valor pequeno.'],
+thorin:['Anões e Tesouros','Thorin é mais forte quando entra sobre uma mesa já preparada.','Gere Tesouros e desenvolva Anões antes de lançá-lo.']
+};
+const aliases={'ignición de chandra':"Chandra's Ignition",'anillo único':'The One Ring','sol ring':'Sol Ring','espadas em arados':'Swords to Plowshares','passagem do ladrão':"Rogue's Passage",'vontade de jeska':"Jeska's Will",'proteção de teferi':"Teferi's Protection"};
+const $=x=>document.querySelector(x), deck=$('#deck'), name=$('#name'), status=$('#status'), result=$('#result'), box=$('#lightbox'), large=$('#large');
+function textPt(t){return t.replace(/\bWhenever\b/g,'Toda vez que').replace(/\bWhen\b/g,'Quando').replace(/\bIf\b/g,'Se').replace(/\buntil end of turn\b/gi,'até o final do turno');}
+async function search(){
+ const raw=name.value.trim(); if(!raw)return;
+ const query=aliases[raw.toLowerCase()]||raw; status.textContent='Buscando a carta…'; result.innerHTML='';
+ try{
+  let r=await fetch('https://api.scryfall.com/cards/named?fuzzy='+encodeURIComponent(query));
+  if(!r.ok)throw new Error('not found'); const c=await r.json();
+  const img=c.image_uris?.normal||c.card_faces?.[0]?.image_uris?.normal; const a=advice[deck.value]||['Estratégia do deck','Use a carta conforme o plano geral do deck.','Evite gastar a carta sem uma razão clara.'];
+  result.innerHTML='<div class="result"><div>'+ (img?'<img id="card-image" src="'+img+'" alt="'+c.name+'">':'') +'</div><div><span class="eyebrow">'+c.type_line+'</span><h2>'+c.name+'</h2><p><strong>O que ela faz:</strong><br>'+textPt(c.oracle_text||'Texto não disponível.')+'</p><p><strong>No deck '+a[0]+':</strong><br>'+a[1]+'</p><p><strong>Como usar:</strong><br>'+a[2]+'</p><span class="pill">'+(c.mana_cost||'')+'</span><span class="pill">'+(c.rarity||'')+'</span></div></div>';
+  if(img)$('#card-image').onclick=()=>{large.src=img;box.classList.add('open')}; status.textContent='Carta encontrada. A explicação de estratégia é contextual ao deck selecionado.';
+ }catch(e){status.textContent='Não encontrei essa carta. Tente o nome em inglês ou uma grafia mais próxima.'}
+}
+$('#search').onclick=search;name.addEventListener('keydown',e=>{if(e.key==='Enter')search()});$('#close').onclick=()=>box.classList.remove('open');box.onclick=e=>{if(e.target===box)box.classList.remove('open')};
+</script>
+</body></html>
