@@ -1,0 +1,26 @@
+# Fluxo de produção de decks — HTML primeiro
+
+A partir da prova Thorin H1 (27/12/2026), o HTML é o arquivo-mestre do projeto de impressão. O PDF passa a ser apenas uma exportação após aprovação do usuário, nunca a fonte a ser editada.
+
+## Estrutura
+- `decks/<deck>/<versão>/deck.txt`: lista de importação, independente do design.
+- `decks/<deck>/<versão>/print/<edição-visual>/index.html`: prova navegável e imprimível.
+- `cards.js` ou fonte de dados própria: títulos PT/EN, custos, tipo, valores, texto de teste, referência original, classificação visual.
+- `art-*.js` ou pasta de ativos: ilustrações próprias aprovadas, versionadas e reutilizadas somente na mesma carta. Não incorporar imagens oficiais de cartas.
+- `style.css` e `app.js`: composição, visualização e impressão. Reutilizar o sistema em futuras versões quando apropriado, sem duplicar artes desnecessariamente.
+- README da edição: composição, origem dos dados, limitações, parâmetros de impressão e histórico.
+
+## Aprovação
+1. Confirmar escopo, lista e exclusões. Preservar os decks e artes aprovados.
+2. HTML responsivo: visualização A4 e catálogo individual, busca PT/EN e ampliação clicável. Link para o original no Scryfall ou outra referência verificável, exclusivamente para consulta.
+3. Padrão híbrido inicial: aproximadamente 80% Classic (funcional), 15% tratamentos especiais, 5% premium/Signature. Ajustar a necessidade, sem confundir tratamento editorial com raridade oficial.
+4. Diferenciar cores de mana, famílias mecânicas e acabamento; símbolos próprios e identificação de não oficial; terreno nunca tem custo no título. Reservar destaque para cartas decisivas.
+5. Prova A4 em 100%, 63×88 mm, sangria 2 mm, R3, grade 3×3, guias até extremidades, campos de texto seguros. Verificar carregamento, contagem, detalhes, regras e overflow.
+6. Confirmar a política de cartas de teste da Wizards (uso pessoal não comercial, fora de eventos sancionados, sem tentar reproduzir cartas oficiais). Banco de imagens não equivale a autorização para redistribuir. Não publicar cópias oficiais, selos, verso ou arte oficial no repositório. Manter identificação não oficial.
+7. Entregar link de prévia e caminho no Git. Não gerar PDF sem pedido/aprovação; quando solicitado, exportar exatamente a edição HTML validada e fazer prova física a 100%.
+
+## Referência
+[Thorin V4 — Híbrido H1](../decks/thorin/v4-tesouros/print/hybrid-h1/index.html).
+[Política de playtest da Wizards](https://magic.wizards.com/en/news/announcements/proxies-policy-and-communication-2016-01-14) · [Política de conteúdo de fã](https://company.wizards.com/pt-BR/legal/fancontentpolicy).
+
+O documento de impressão consolidado de Radagast V7 continua como referência de qualidade e dimensões. H1 é uma alternativa de acabamento mais familiar e menos ornamentada. Não altera a lista V4 nem os PDFs anteriores.
