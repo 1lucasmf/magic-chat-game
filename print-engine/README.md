@@ -48,3 +48,5 @@ Referências de linguagem: PipGlyph (editor, pips, ajuste de texto, tipos de car
 - Ajuste tipográfico em passos de 0,15 pt, até 6,0 pt para regras longas; tamanhos inferiores a 6,8 pt geram aviso na conferência. Se o conteúdo ainda não couber, bloquear a impressão em vez de cortar ou alterar regras.
 - Palavras-chave e modificadores de poder/resistência destacados em negrito, sem reescrever o texto e sem modificar símbolos de mana. A cor e a raridade continuam independentes.
 - Mantém dados, artes, 63 × 88 mm, sangria 2 mm, nove por A4 e histórico Git. Sem PDF nesta fase.
+
+O acabamento Arte inteira é reservado à proporção de retrato; artes horizontais exibem automaticamente o Showcase, evitando que as caixas encubram o assunto principal.
