@@ -27,3 +27,6 @@ Cards de consulta: identidade, regras e aliases separados de orientação por de
 
 ## Arena Web 0.7 — Confronto de Rotas (2026-12-29)
 Jogo experimental original de três rotas, separado de Commander Chat 0.5.2 e da POC 0.6. `duel-engine.cjs` é autoridade para ações legais/transições; IA local usa mesa pública e própria mão; `duel-adapter.cjs` reduz o contexto e valida IDs da IA; `server.mjs` mantém endpoints históricos e oferece `/api/duel` opt-in. HTML autônomo gerado por `build-duel.cjs`, fonte separada de UI/estilo/artes. Partidas persistidas apenas no navegador se escolhido. Nenhum contrato central, deck ou dado pessoal mudou. O Hub 1.0.3 direciona o acesso experimental ao novo duelo; URLs anteriores permanecem válidas.
+
+## Arena Web 0.7.1 — lobby de decks versionados
+O gerador `tools/build_core.py` produz `apps/arena/poc/commander-lobby.html` a partir do índice e da coleção, contendo apenas metadados e referências aos TXT/manifestos. A configuração de duelo aponta versões explícitas e esquema de lobby 0.5.1; revisão/embaralhamento continuam no fluxo Commander Chat. O motor original e suas listas sintéticas não mudaram. A página está acessível pelo Hub 1.0.4, Arena e lobby visual, sem duplicar listas ou assumir física/legalidade.
