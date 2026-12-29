@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "modules": [
-    {"id":"hub","title":"Magic Commander Hub","entry":"index.html","source":"apps/hub","version":"1.0.1"},
+    {"id":"hub","title":"Magic Commander Hub","entry":"index.html","source":"apps/hub","version":"1.0.2"},
     {"id":"academy","title":"Commander Academy","entry":"apps/academy/index.html","source":"docs_index.html","version":"1.0.0","legacy":["indice.html","docs_index.html","docs/guia-magic-commander.html","estilo-do-jogador.html"]},
     {"id":"deck-lab","title":"Deck Lab","entry":"apps/deck-lab/index.html","source":"apps/deck-lab","version":"1.0.0"},
     {"id":"deck-guides","title":"Deck Guides","entry":"apps/deck-guides/index.html","source":"docs/guides","version":"1.0.0"},
