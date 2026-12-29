@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import vm from 'node:vm';import {sanitize,parseReply,makeServer} from './server.mjs';
+const html=readFileSync(new URL('./index.html',import.meta.url),'utf8');
+const source=html.split('<script>')[1].split('const $=')[0];
+const context=vm.createContext({});vm.runInContext(source+'\nthis.testAPI={fresh,applyAction,CARDS,MOVES};',context);
+const {fresh,applyAction,CARDS}=context.testAPI;
+test('ação defensiva e reação válida',()=>{let s=applyAction(fresh(),CARDS[0],'strike');assert.equal(s.hp,11);assert.equal(s.opp,10);assert.equal(s.round,2);assert.throws(()=>applyAction(s,CARDS[0],'strike'));});
+test('cartas, recuperação, finalização em três rodadas',()=>{let s=applyAction(fresh(),CARDS[2],'strike');assert.equal(s.hp,9);s=applyAction(s,CARDS[1],'hold');assert.equal(s.hp,12);s=applyAction(s,null,'guard');assert.equal(s.done,true);assert.throws(()=>applyAction(s,null,'hold'));});
+test('rejeita resposta sem ação válida',()=>{assert.throws(()=>parseReply('{"message":"ok","move":"inventar"}','move'));assert.deepEqual(parseReply('{"message":"ok","move":"strike"}','move'),{message:'ok',move:'strike'});assert.deepEqual(parseReply('{"message":"conectado"}','probe'),{message:'conectado'});});
+test('sanitização de entrada',()=>{const r=sanitize({kind:'ask',message:'ok',card:null,state:fresh()});assert.equal(r.kind,'ask');assert.throws(()=>sanitize({kind:'move',card:'x',state:fresh()}));});
+test('servidor local: HTML e SDK opt-in',async()=>{const server=makeServer();await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));try{const u='http://127.0.0.1:'+server.address().port;const r=await fetch(u);assert.equal(r.status,200);assert.match(await r.text(),/Arena Web/);const p=await fetch(u+'/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind:'probe'})});assert.equal(p.status,503);}finally{await new Promise(resolve=>server.close(resolve));}});
