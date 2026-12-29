@@ -1,4 +1,10 @@
 # Changelog
+## Arena Web 0.7 / Hub 1.0.3 — 2026-12-29
+- Duelo tático original de três rotas, 13 tipos de cartas próprias e baralhos de 22; ações alternadas, foco, combate, escudos, dano persistente, descarte, desgaste e resultados.
+- Mesa desktop/tablet com ambos os campos, mão, baralhos, cemitério, inspeção, diário, guia local, retomada privada e IA tática Expert/Normal.
+- Copilot opt-in com visão reduzida e validação de ação; falhas pausam, sem fallback silencioso; endpoint real pendente de autenticação do proprietário.
+- 11 testes novos + 5 históricos aprovados, 100 duelos simulados íntegros e interações verificadas em 1440×900, 1024×768 e 820×1180; menu direto atualizado; POC e Arena anteriores preservadas.
+
 ## Hub 1.0.2 — 2026-12-28
 - Acesso direto à Arena Web POC no menu inicial, preservando Arena clássica; navegação HTMLPreview usa o resolvedor de URLs compartilhado. Hospedagem Pages e acesso Android ainda pendentes de confirmação.
 
