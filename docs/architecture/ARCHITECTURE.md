@@ -24,3 +24,6 @@ Cards de consulta: identidade, regras e aliases separados de orientação por de
 
 ## Experimento Arena Web 0.6.0-poc
 `apps/arena/poc/` é uma prova isolada de interação e integração SDK, com HTML autônomo e servidor opcional local. A Arena clássica 0.5.2 continua fonte de protocolo; nenhum deck ou contrato central mudou. Cartas/estado sintéticos, não partidas de Magic. O adaptador só executa após opt-in, usa modo empty, não disponibiliza ferramentas e valida reações em uma lista fechada. O gate é a autenticação e teste do proprietário, sem compromisso de hospedagem ou cobrança.
+
+## Arena Web 0.7 — Confronto de Rotas (2026-12-29)
+Jogo experimental original de três rotas, separado de Commander Chat 0.5.2 e da POC 0.6. `duel-engine.cjs` é autoridade para ações legais/transições; IA local usa mesa pública e própria mão; `duel-adapter.cjs` reduz o contexto e valida IDs da IA; `server.mjs` mantém endpoints históricos e oferece `/api/duel` opt-in. HTML autônomo gerado por `build-duel.cjs`, fonte separada de UI/estilo/artes. Partidas persistidas apenas no navegador se escolhido. Nenhum contrato central, deck ou dado pessoal mudou. O Hub 1.0.3 direciona o acesso experimental ao novo duelo; URLs anteriores permanecem válidas.
