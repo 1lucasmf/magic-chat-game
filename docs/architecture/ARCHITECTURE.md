@@ -21,3 +21,6 @@ Cards de consulta: identidade, regras e aliases separados de orientação por de
 2. Dados fonte e projeções geradas devem passar testes antes de publicar.
 3. Nenhuma reescrita de arte aprovada, lista antiga, nem estado privado.
 4. Para dados externos desatualizados, consultar fonte e indicar data/confiança. Nenhuma API paga obrigatória.
+
+## Experimento Arena Web 0.6.0-poc
+`apps/arena/poc/` é uma prova isolada de interação e integração SDK, com HTML autônomo e servidor opcional local. A Arena clássica 0.5.2 continua fonte de protocolo; nenhum deck ou contrato central mudou. Cartas/estado sintéticos, não partidas de Magic. O adaptador só executa após opt-in, usa modo empty, não disponibiliza ferramentas e valida reações em uma lista fechada. O gate é a autenticação e teste do proprietário, sem compromisso de hospedagem ou cobrança.
