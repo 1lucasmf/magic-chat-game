@@ -4,6 +4,9 @@
 - Core: 16 snapshots EDHPlay registrados, versão explícita por contexto; catálogo 61/31. Projeções compartilhadas e validação de hashes.
 - Modularização: entradas apps/, guias em renderer único, Deck Lab com comparação/TXT, Arena e Card Studio ligados ao inventário sem mudar suas regras/arte.
 - Portal: página inicial responsiva com seis acessos e coleção de 16 decks.
+## Arena Web 0.7.1 — lobby de decks salvos
+- [Seleção de versões Commander](apps/arena/poc/commander-lobby.html) por ambos os lados, com handoff explícito para o protocolo Commander Chat. Sem execução de regras Commander no motor original.
+
 ## Arena Web 0.7 — duelo original e experimento Copilot SDK
 - [Confronto de Rotas](apps/arena/poc/duel.html): motor tático original com regras completas desse duelo, interface desktop/tablet, IA local e adaptador Copilot opt-in. Não é motor Commander.
 - Gate do 0.7: validar experiência no dispositivo real; testar autenticação, latência e consumo Copilot. Preservar protocolos e decks existentes.
