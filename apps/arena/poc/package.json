@@ -1,0 +1,1 @@
+{"name":"commander-arena-copilot-poc","version":"0.6.0-poc","private":true,"type":"module","scripts":{"start":"node server.mjs","test":"node --test test.mjs"},"engines":{"node":">=22"},"dependencies":{"@microsoft/copilot-sdk":"2.0.16"}}
