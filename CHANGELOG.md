@@ -1,4 +1,8 @@
 # Changelog
+## Arena Web 0.7.1 / Hub 1.0.4 — 2026-12-29
+- Lobby dos decks Commander registrados: 61 versões/31 famílias e 16 referências online, seleção independente, status, links canônicos e proposta de configuração 0.5.1 para Commander Chat. Não aplica listas reais ao motor original.
+- Projeção regenerada por build_core, teste de integridade e navegação no Hub/Arena/POC; regras e listas anteriores preservadas.
+
 ## Arena Web 0.7 / Hub 1.0.3 — 2026-12-29
 - Duelo tático original de três rotas, 13 tipos de cartas próprias e baralhos de 22; ações alternadas, foco, combate, escudos, dano persistente, descarte, desgaste e resultados.
 - Mesa desktop/tablet com ambos os campos, mão, baralhos, cemitério, inspeção, diário, guia local, retomada privada e IA tática Expert/Normal.
