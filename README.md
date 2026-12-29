@@ -9,7 +9,7 @@ Portal pessoal de aprendizado, treino, evolução e produção de decks — sem 
 | Academy | [Aprender Commander](apps/academy/index.html) |
 | Deck Lab | [Comparar e analisar versões](apps/deck-lab/index.html) |
 | Deck Guides | [Pilotagem e pesquisa](apps/deck-guides/index.html) |
-| Arena | [Jogo via chat](apps/arena/index.html) · [POC visual Web](apps/arena/poc/index.html) |
+| Arena | [Jogo via chat](apps/arena/index.html) · [Arena Web · Duelo contra IA](apps/arena/poc/duel.html) · [POC histórica](apps/arena/poc/index.html) |
 | Card Studio | [Oficina de impressão](apps/card-studio/index.html) |
 | Performance | [Histórico privado](apps/arena/index.html#performance) |
 
