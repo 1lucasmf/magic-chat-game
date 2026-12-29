@@ -1,4 +1,7 @@
 # Changelog
+## Hub 1.0.2 — 2026-12-28
+- Acesso direto à Arena Web POC no menu inicial, preservando Arena clássica; navegação HTMLPreview usa o resolvedor de URLs compartilhado. Hospedagem Pages e acesso Android ainda pendentes de confirmação.
+
 ## Arena Web 0.6.0-poc — 2026-12-28
 - Laboratório isolado em `apps/arena/poc/`, com três cartas e ilustrações originais, chat, inspeção ampliada, modo local e navegação mobile.
 - Adapter opcional `@microsoft/copilot-sdk` 2.0.16, sucessor do SDK GitHub; modo empty, resposta JSON validada, nenhum fallback silencioso. Sem backend obrigatório ou mudança de cartas/decks.
