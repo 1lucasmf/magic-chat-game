@@ -60,8 +60,8 @@ async function readBody(req){let data='';for await(const chunk of req){data+=chu
 export function makeServer(){
  return http.createServer(async(req,res)=>{
   const path=new URL(req.url,'http://localhost').pathname;
-  if(req.method==='GET'&&(path==='/'||path==='/index.html'||path==='/duel.html')){
-   res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','X-Frame-Options':'DENY'});res.end(await readFile(new URL(path==='/duel.html'?'./duel.html':'./index.html',import.meta.url)));return;
+  if(req.method==='GET'&&(path==='/'||path==='/index.html'||path==='/duel.html'||path==='/commander-lobby.html')){
+   res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','X-Frame-Options':'DENY'});res.end(await readFile(new URL(path==='/duel.html'?'./duel.html':path==='/commander-lobby.html'?'./commander-lobby.html':'./index.html',import.meta.url)));return;
   }
   if(!['/api/chat','/api/duel'].includes(path)||req.method!=='POST'){reply(res,404,{error:'Rota inexistente.'});return;}
   if(req.headers.origin&&req.headers.origin!==('http://'+req.headers.host)){reply(res,403,{error:'Origem não autorizada.'});return;}
