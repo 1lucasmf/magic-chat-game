@@ -4,6 +4,10 @@
 - Core: 16 snapshots EDHPlay registrados, versão explícita por contexto; catálogo 61/31. Projeções compartilhadas e validação de hashes.
 - Modularização: entradas apps/, guias em renderer único, Deck Lab com comparação/TXT, Arena e Card Studio ligados ao inventário sem mudar suas regras/arte.
 - Portal: página inicial responsiva com seis acessos e coleção de 16 decks.
+## Arena Web — experimento Copilot SDK
+- [Prova de conceito e instruções](apps/arena/poc/README.md), modo visual local e adapter SDK opcional; sem mexer na Arena 0.5.2.
+- Próximo gate: autenticar Copilot no computador do proprietário, medir latência/consumo e validar interação no Android. Não promover a partida real até esse aceite.
+
 ## Próximas melhorias (não prometer já implementadas)
 - Confirmar quais listas estão em sleeves, online e em impressão; associar versão exata a cada prova.
 - Verificar Oracle/aliases, comandantes e legalidade dos 16 snapshots e guias carta a carta.
