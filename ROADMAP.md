@@ -4,7 +4,9 @@
 - Core: 16 snapshots EDHPlay registrados, versão explícita por contexto; catálogo 61/31. Projeções compartilhadas e validação de hashes.
 - Modularização: entradas apps/, guias em renderer único, Deck Lab com comparação/TXT, Arena e Card Studio ligados ao inventário sem mudar suas regras/arte.
 - Portal: página inicial responsiva com seis acessos e coleção de 16 decks.
-## Arena Web — experimento Copilot SDK
+## Arena Web 0.7 — duelo original e experimento Copilot SDK
+- [Confronto de Rotas](apps/arena/poc/duel.html): motor tático original com regras completas desse duelo, interface desktop/tablet, IA local e adaptador Copilot opt-in. Não é motor Commander.
+- Gate do 0.7: validar experiência no dispositivo real; testar autenticação, latência e consumo Copilot. Preservar protocolos e decks existentes.
 - [Acesso direto pelo Hub](index.html) e [prova de conceito e instruções](apps/arena/poc/README.md), modo visual local e adapter SDK opcional; sem mexer na Arena 0.5.2.
 - Próximo gate: autenticar Copilot no computador do proprietário, medir latência/consumo e validar interação no Android. Não promover a partida real até esse aceite.
 
