@@ -6,10 +6,10 @@ from build_core import generate, render_commander_lobby
 class CoreTest(unittest.TestCase):
  def test_catalog_and_projection(self):
   data,index=generate()
-  self.assertEqual(len(data['entries']),61)
-  self.assertEqual(len(data['profiles']),16)
+  self.assertEqual(len(data['entries']),62)
+  self.assertEqual(len(data['profiles']),17)
   self.assertEqual(index,json.loads((ROOT/'decks/lobby-index.json').read_text()))
-  self.assertEqual(len(set(e['id'] for e in data['entries'])),31)
+  self.assertEqual(len(set(e['id'] for e in data['entries'])),32)
   self.assertIn(json.dumps(data,ensure_ascii=False,separators=(',',':')), (ROOT/'core/catalog.web.js').read_text())
  def test_collection_context(self):
   data,_=generate(); versions={e['ref']:e for e in data['entries']}

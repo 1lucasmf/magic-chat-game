@@ -117,3 +117,6 @@
 - [edward-kenway / edhrec-average-b3](edward-kenway/edhrec-average-b3/deck.txt) — 1 GC, piso B3; preferencial; pending.
 - [turtle-power / edhrec-average-b3](turtle-power/edhrec-average-b3/deck.txt) — 1 GC, piso B3; variante; pending.
 - [leonardo / edhrec-average-b3](leonardo/edhrec-average-b3/deck.txt) — 1 GC, piso B3; variante; pending.
+
+## Referência online — 2026-12-30
+- [Wolverine — Arma X](wolverine/online-v1/deck.txt) — online-v1, Gruul, Aggro / Voltron / Fight, alvo B3 alto (3 Game Changers), 100 cartas; importação EDHPlay e metadados pendentes. [Guia ilustrado](../docs/guides/decks/wolverine.html).

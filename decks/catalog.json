@@ -5762,7 +5762,103 @@
           "Não representa confirmação da composição física."
         ]
       }
+    },
+    {
+      "id": "wolverine",
+      "version": "online-v1",
+      "name": "Wolverine — Arma X",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Wolverine, Best There Is"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-30",
+      "source_filters": {
+        "collection_role": "online_candidate",
+        "source_path": "decks/wolverine/online-v1/deck.txt",
+        "list_fingerprint": "30def1537d099b026cb47a3f1e17fc9b6056ede673443dabdfd3a553b887187f",
+        "composition_fingerprint": "a7bd44c0fb32c9386af7c8f01e189d4e9523fa760798c9a4346ffd81535c4c0f",
+        "commander_fingerprint": "8a9cbb00f737c4958ac44f3573b6407d1bffc8f79fba6c101149b94d884c808a",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "58f5f7f4340bc9d652e4caac916ac5fb7355704345c8c8fb6ef346c0baf01d8d",
+      "colors": [
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Marvel",
+        "X-Men"
+      ],
+      "primary_style": "aggro",
+      "secondary_styles": [
+        "tempo"
+      ],
+      "tags": [
+        "voltron",
+        "equipment",
+        "counters",
+        "auras"
+      ],
+      "pace": "fast",
+      "win_conditions": [
+        "commander_damage",
+        "combat",
+        "burn"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-30",
+        "game_changers": {
+          "Gamble": [
+            "tutors"
+          ],
+          "Worldly Tutor": [
+            "tutors"
+          ],
+          "Jeska's Will": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Voltron aggro/fight, 3 Game Changers, sem combos infinitos intencionais; meta B3 alto, ritmo a confirmar em partida.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/wolverine/online-v1/deck.txt",
+      "manifest_json": "decks/wolverine/online-v1/deck.json",
+      "guide_md": "decks/wolverine/online-v1/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-30",
+        "notes": [
+          "Lista proposta em chat e aprovada para registro online em 2026-12-30; importação efetiva no EDHPlay ainda não confirmada.",
+          "100 cartas, identidade pretendida Gruul; identidades Oracle existentes reaproveitadas por nome inequívoco. Auditoria integral de Oracle e legalidade pendente.",
+          "Não representa deck físico nem habilita sorteio automático."
+        ]
+      }
     }
   ],
-  "status": "61 listas, 31 famílias; 16 snapshots EDHPlay registrados como pending, sem alterar ativos históricos."
+  "status": "62 listas, 32 famílias; 16 snapshots EDHPlay e 1 novo candidato online registrados como pending."
 }

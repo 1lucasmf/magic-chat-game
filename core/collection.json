@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-30",
   "profiles": [
     {
       "key": "cloud",
@@ -305,6 +305,22 @@
         "version": "original"
       },
       "guide": "docs/guides/decks/santa-tartaruga.html",
+      "studio": null
+    },
+    {
+      "key": "wolverine",
+      "id": "wolverine",
+      "name": "Wolverine — Arma X",
+      "online": {
+        "id": "wolverine",
+        "version": "online-v1"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": null,
+      "guide": "docs/guides/decks/wolverine.html",
       "studio": null
     }
   ]
