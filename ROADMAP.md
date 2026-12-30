@@ -1,4 +1,7 @@
 # Roadmap
+## Deck Guides 1.0.1 — 30/12/2026
+- Wolverine — Arma X (online-v1), 62 versões/32 famílias e 17 referências online; guia ilustrado e lista canônica. Confirmar importação EDHPlay, auditagem Oracle e desempenho em partida antes de promover o status.
+
 ## Entrega Hub 1.0 — 28/12/2026
 - Fundação: mapa de módulos, AGENTS, README, contratos e ciclo de vida.
 - Core: 16 snapshots EDHPlay registrados, versão explícita por contexto; catálogo 61/31. Projeções compartilhadas e validação de hashes.

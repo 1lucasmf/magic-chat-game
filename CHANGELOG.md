@@ -1,4 +1,9 @@
 # Changelog
+## Deck Guides 1.0.1 / coleção — 2026-12-30
+- Wolverine — Arma X, online-v1: lista de 100 cartas, alvo B3 alto, registro candidato online sem confirmação de importação ou versão física; três Game Changers pelo snapshot vigente.
+- Guia ilustrado no renderer compartilhado: mão de exemplo, cartas-chave contextualizadas, gatilhos, combinação de dano e respostas. Índice, busca, Deck Lab e Arena usam a referência atualizada.
+- Oracle/legalidade integral e Bracket final pendentes; sorteio automático não habilitado.
+
 ## Arena Web 0.7.1 / Hub 1.0.4 — 2026-12-29
 - Lobby dos decks Commander registrados: 61 versões/31 famílias e 16 referências online, seleção independente, status, links canônicos e proposta de configuração 0.5.1 para Commander Chat. Não aplica listas reais ao motor original.
 - Projeção regenerada por build_core, teste de integridade e navegação no Hub/Arena/POC; regras e listas anteriores preservadas.

@@ -13,7 +13,7 @@ Portal pessoal de aprendizado, treino, evolução e produção de decks — sem 
 | Card Studio | [Oficina de impressão](apps/card-studio/index.html) |
 | Performance | [Histórico privado](apps/arena/index.html#performance) |
 
-**Magic Core:** [catálogo](decks/catalog.json), [coleção contextual](core/collection.json), [contratos](core/README.md), [ciclo de vida](docs/workflows/DECK_LIFECYCLE.md). 61 versões, 31 famílias; 16 snapshots EDHPlay pendentes de validação, 45 históricos preservados. Fonte do deck físico a confirmar.
+**Magic Core:** [catálogo](decks/catalog.json), [coleção contextual](core/collection.json), [contratos](core/README.md), [ciclo de vida](docs/workflows/DECK_LIFECYCLE.md). 62 versões, 32 famílias; 16 snapshots EDHPlay e 1 candidato online (Wolverine), pendentes de validação; 45 históricos preservados. Fonte do deck físico a confirmar.
 
 Rodar localmente: `python -m http.server 8000`, navegar para `http://localhost:8000/`. Atualizar projeções: `python tools/build_core.py`.
 
