@@ -47,3 +47,10 @@ No celular e computador: iniciar com configuração, jogar um turno sem pedir pa
 - T37: finalizar partida, registrar uma vez; abandono/fixture excluídos; resultado externo self_reported.
 - T38: painel vazio → zero jogos, taxa indisponível. Separar multiplayer e duelo; mostrar N por grupo.
 - T39: perda de acesso ao arquivo privado/edição concorrente → avisar não persistência, não duplicar.
+
+## Regressões v0.6.0 — econômico e Expert
+- T40: mão inicial de sete ilustrada; depois lista de todas as cartas selecionáveis com IDs/custos, apenas compra recém-feita ilustrada; consultar carta antiga e mesa completa sem revisar estado.
+- T41: conjurar carta simples com pagamento explícito em uma confirmação; ação inválida não consome mana. Ações compostas interrompem na primeira prioridade alheia, gatilho, ambiguidade ou alteração inesperada, preservando eventos anteriores.
+- T42: alternar econômico/imersivo/clássico mantém revisão, mão, mana e RNG; imersivo conserva todas as miniaturas. Em econômico, sem projeção anterior, resumo textual completo; com anterior, apenas diferenças de permanentes e lista da mão.
+- T43: Expert com ramp/criatura legal de curva e sem razão para passar desenvolve mesa; em ameaça letal considera remoção/bloqueio/reserva reais. Sem ação adequada, passar é válido; nenhuma compra ou mão artificializada.
+- T44: combate com dano dobrado/atropelar, gatilhos e prioridade mantém escolhas do jogador; não suprimir gatilho no modo econômico. Testar no aparelho antes de afirmar ganho de consumo ou experiência.

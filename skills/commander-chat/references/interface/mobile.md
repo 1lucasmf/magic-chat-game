@@ -1,7 +1,9 @@
-# Mobile — mesa de cartas, não sugestões de jogadas (v0.5.2)
+# Mobile imersivo — mesa de cartas (v0.5.2, preservada)
+
+Este contrato aplica-se somente ao modo imersivo. O padrão mobile v0.6.0 é [econômico](economical.md); alternar por comando não muda o estado.
 
 ## Seleção da apresentação
-Preservar layout e comportamento v0.5.1 em navegador/desktop de tela ampla. Não trocar presets, regras, listas ou matchmaking. Em tela estreita/celular/tablet em retrato, aplicar este protocolo. Preferir capacidade e largura real da interface a inferir aplicativo a partir de texto; não confundir navegador móvel com desktop. Se o cliente expõe informação explícita, usar apenas como indicação. Se indisponível, oferecer no cabeçalho **Mesa mobile | Mesa clássica**, sem nova etapa obrigatória no setup; manter a preferência nesta partida. "Modo celular", "mesa mobile", "modo clássico", "voltar ao desktop" mudam só apresentação, nunca estado, revisão ou RNG. Quando suportado adaptar por largura (~360px, coluna única); não afirmar identificação automática confiável do cliente.
+Preservar layout e comportamento v0.5.1 em navegador/desktop de tela ampla. Não trocar presets, regras, listas ou matchmaking. Em tela estreita/celular/tablet em retrato, aplicar este protocolo. Ao escolher explicitamente o modo imersivo, preferir capacidade e largura real da interface a inferir aplicativo a partir de texto; não confundir navegador móvel com desktop. Se o cliente expõe informação explícita, usar apenas como indicação. Se indisponível, oferecer no cabeçalho **Econômico | Imersivo | Clássico**, sem nova etapa obrigatória no setup; manter a preferência nesta partida. "Modo imersivo", "modo econômico", "modo clássico", "voltar ao desktop" mudam só apresentação, nunca estado, revisão ou RNG. Quando suportado adaptar por largura (~360px, coluna única); não afirmar identificação automática confiável do cliente.
 
 ## Quadro de decisão obrigatório (a cada janela do jogador)
 Uma resposta atual, poucos textos narrativos, estrutura estável. O chat não é tabuleiro fixo: reconstruir da última revisão. A visão pública é a única fonte.

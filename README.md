@@ -17,14 +17,14 @@ Portal pessoal de aprendizado, treino, evolução e produção de decks — sem 
 
 Rodar localmente: `python -m http.server 8000`, navegar para `http://localhost:8000/`. Atualizar projeções: `python tools/build_core.py`.
 
-## Commander Chat v0.5.2 — documentação específica histórica
+## Commander Chat v0.6.0 — modo econômico
 Plataforma não oficial de jogo e treinamento de Commander pelo chat: adversário experiente, árbitro, coach e decisões manuais. A documentação da plataforma é versionada aqui; as partidas continuam no ChatGPT. Nenhuma afiliação com Wizards of the Coast.
 
 ## Jogar
 1. Use a skill Commander Chat (ou leia docs/COMMANDER_CHAT_BOOTSTRAP.md com as instruções de projeto).
 2. Diga **Vamos jogar Commander.** Confirme configuração, formato, decks e regras antes de iniciar.
 3. Escolha meu deck e um adversário (duelo) ou três adversários (mesão), por versão ou sorteio filtrado. Revise a seleção, confirme a proposta antes de abrir mãos. Escolha decks reais registrados ou forneça listas, sem inventar cartas. O padrão de experiência é expert/guided/hint/learning/adaptive, Bracket Livre por padrão, filtro de sorteio opcional.
-4. A interface adapta-se a celular e computador. Controles interativos quando disponíveis, texto sempre funciona.
+4. No celular, use o modo econômico (padrão), com mão selecionável em lista, compras ilustradas e detalhes sob demanda. Alternar para imersivo preserva a experiência v0.5.2; clássico continua disponível no desktop. Controles interativos quando disponíveis, texto sempre funciona.
 
 ## Organização
 - [skills/commander-chat](skills/commander-chat/SKILL.md): fonte da skill, referências, schemas e validador estrutural.

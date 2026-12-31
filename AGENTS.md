@@ -5,6 +5,6 @@ Antes de implementar qualquer tarefa, leia README.md e docs/architecture/ARCHITE
 - Mudança de composição = nova versão imutável; comparar fingerprints, não substituir versões antigas. Atualize guias, catálogo e projeções com python tools/build_core.py, revise os deltas e execute testes.
 - Cards: identidade pelo Oracle ID verificado, aliases registrados; dados comuns uma vez, explicação estratégica no contexto do deck, arte visual independente. Não publicar arte/texto oficial integral nem conteúdo pessoal; manter links.
 - Academy, Deck Lab, Deck Guides, Arena, Card Studio têm entradas em apps/. O portal é index.html. Endereços históricos continuam válidos; preserve links e versões. Não alterar layout de impressão sem pedido.
-- Commander Chat: use skills/commander-chat/SKILL.md (0.5.2) e protocolos específicos; não inventar estado ou cartas. Não publicar mãos, ordem de grimório, checkpoints ou resultados pessoais.
+- Commander Chat: use skills/commander-chat/SKILL.md (0.6.0) e protocolos específicos; não inventar estado ou cartas. Não publicar mãos, ordem de grimório, checkpoints ou resultados pessoais.
 - Seguir workflow docs/workflows/DECK_LIFECYCLE.md. Registrar decisão e versão do módulo no CHANGELOG.md; atualizar ROADMAP.md. Testes: python -m unittest discover -s tests -v, node tests/core.test.cjs, node print-engine/art-fit.test.cjs, node print-engine/validate.cjs (com ativos completos).
 - Sem API paga ou backend obrigatório. Não promova pending para verified sem evidência; não altere regras de mesa ou estatísticas privadas por conveniência.

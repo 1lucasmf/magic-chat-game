@@ -30,3 +30,6 @@ Jogo experimental original de três rotas, separado de Commander Chat 0.5.2 e da
 
 ## Arena Web 0.7.1 — lobby de decks versionados
 O gerador `tools/build_core.py` produz `apps/arena/poc/commander-lobby.html` a partir do índice e da coleção, contendo apenas metadados e referências aos TXT/manifestos. A configuração de duelo aponta versões explícitas e esquema de lobby 0.5.1; revisão/embaralhamento continuam no fluxo Commander Chat. O motor original e suas listas sintéticas não mudaram. A página está acessível pelo Hub 1.0.4, Arena e lobby visual, sem duplicar listas ou assumir física/legalidade.
+
+## Commander Chat 0.6.0 — apresentação econômica
+A Arena de chat ganha apresentação independente (econômico mobile, imersivo v0.5.2, clássico). Projeção pública compacta e diferenças entre revisões; fichas sob demanda; uma confirmação para ações inequívocas. Contratos 0.3.0/0.5.1, decks e POC Web não mudam. O protocolo Expert reforça desenvolvimento, interação e ameaças sem manipular RNG. Medição real no dispositivo permanece pendente.

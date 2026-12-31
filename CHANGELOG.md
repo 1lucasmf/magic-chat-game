@@ -1,3 +1,9 @@
+# Commander Chat v0.6.0 — modo econômico e Expert competitivo
+
+- Modo econômico mobile: mão em lista completa selecionável, miniaturas contextuais, deltas e consultas sob demanda. Modo imersivo v0.5.2 e clássico preservados.
+- Seleção e pagamento em confirmação única quando inequívocos; comandos compostos respeitam prioridade, gatilhos e pontos de decisão. Expert revisa curva, desenvolvimento, ameaça e interação antes de passar.
+- Projeção pública compacta com testes de cobertura, privacidade, diferenças, revisão e combate. Schemas, listas e regras preservados. Consumo de franquia e desafio ainda dependem de partida real; POC Web inalterada.
+
 # Wolverine — Fúria Mutante · 2026-12-31
 
 - Lista aprovada de 100 cartas registrada no catálogo e na coleção como referência para teste, sem afirmar sincronização com EDHPlay ou impressão física.

@@ -1,4 +1,8 @@
 # Roadmap
+## Commander Chat v0.6.0 — modo econômico
+- Protocolo e projeção compacta implementados, modo imersivo preservado; Expert com verificação explícita antes de passar.
+- Próximo gate: comparar partida no celular (franquia inicial/final, duração, autonomia, ameaças e interações); não estimar tokens a partir de percentuais de franquia.
+
 ## Entrega Hub 1.0 — 28/12/2026
 - Fundação: mapa de módulos, AGENTS, README, contratos e ciclo de vida.
 - Core: 16 snapshots EDHPlay registrados, versão explícita por contexto; catálogo 61/31. Projeções compartilhadas e validação de hashes.

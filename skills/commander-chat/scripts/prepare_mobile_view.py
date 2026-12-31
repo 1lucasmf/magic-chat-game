@@ -72,8 +72,61 @@ def build(public, details):
             "coverage":{"hand_count":len(hand),"missing":gaps,
                         "all_descriptions_ready":not any(g["issue"]=="description_missing" for g in gaps)}}
 
+def economical(public, details, previous=None, focus_ids=()):
+    """Compact public-only projection; inspection and selection remain available."""
+    view=build(public,details)
+    prior=None
+    if previous is not None:
+        prior=build(previous,{})
+        if (prior["match_id"],prior["viewer_id"])!=(view["match_id"],view["viewer_id"]) or prior["revision"]>view["revision"]:
+            raise ValueError("Projeção anterior incompatível.")
+    fields=("id","name","zone","owner_id","status","cost","type","pt","tapped","counters")
+    def short(c):
+        return {k:c[k] for k in fields}
+    def board(v):
+        return {c["id"]:short(c) for p in v["players"] for z in ("battlefield","command","graveyard_visible","exile_visible") for c in p[z]}
+    before=board(prior) if prior is not None else {}
+    after=board(view)
+    changed=[c for cid,c in after.items() if before.get(cid)!=c] if prior is not None else []
+    removed=[c for cid,c in before.items() if cid not in after]
+    old_hand={c["id"] for c in prior["hand"]} if prior is not None else set()
+    # With no trusted predecessor, do not assert any card was newly drawn.
+    focus=set(focus_ids)
+    if public["step"]=="pregame":
+        focus.update(c["id"] for c in view["hand"])
+    elif prior is not None:
+        focus.update(c["id"] for c in view["hand"] if c["id"] not in old_hand)
+    for a in view["combat"].get("attackers",[]):
+        focus.add(a.get("attacker") or a.get("attacker_id"))
+    for b in view["combat"].get("blocks",[]):
+        focus.update((b.get("attacker") or b.get("attacker_id"),b.get("blocker") or b.get("blocker_id")))
+    cards={c["id"]:c for c in view["hand"]}
+    cards.update({c["id"]:c for p in view["players"] for z in ("battlefield","command","graveyard_visible","exile_visible") for c in p[z]})
+    if any(cid not in cards for cid in focus_ids):
+        raise ValueError("Consulta fora da visão pública.")
+    view["focus_cards"]=[c for cid,c in cards.items() if cid in focus]
+    view["hand"]=[{**short(c),"inspect_command":c["inspect_command"]} for c in view["hand"]]
+    for p in view["players"]:
+        for z in ("battlefield","command"):
+            p[z]=[{**short(c),"inspect_command":c["inspect_command"]} for c in p[z]]
+        # Public grave/exile accessible on request; counts remain in the scoreboard.
+        for z in ("graveyard_visible","exile_visible"):
+            del p[z]
+    view["changes"]={"baseline_revision":prior["revision"] if prior is not None else None,
+                     "updated":changed,"removed":removed}
+    gaps=[g for g in view["coverage"]["missing"] if g["id"] in focus]
+    view["coverage"].update(missing=gaps,all_descriptions_ready=not any(g["issue"]=="description_missing" for g in gaps))
+    view["view"]="economical"
+    return view
+
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("public",type=Path);parser.add_argument("--cards",type=Path,required=True)
+    parser.add_argument("--mode",choices=("immersive","economical"),default="immersive")
+    parser.add_argument("--previous",type=Path)
+    parser.add_argument("--focus",action="append",default=[])
     args=parser.parse_args()
-    print(json.dumps(build(json.loads(args.public.read_text()),json.loads(args.cards.read_text())),ensure_ascii=False,indent=2))
+    public=json.loads(args.public.read_text());details=json.loads(args.cards.read_text())
+    result=(economical(public,details,json.loads(args.previous.read_text()) if args.previous else None,args.focus)
+            if args.mode=="economical" else build(public,details))
+    print(json.dumps(result,ensure_ascii=False,separators=(",",":")) if args.mode=="economical" else json.dumps(result,ensure_ascii=False,indent=2))
