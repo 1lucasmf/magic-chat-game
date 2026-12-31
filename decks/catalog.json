@@ -5762,7 +5762,100 @@
           "Não representa confirmação da composição física."
         ]
       }
+    },
+    {
+      "id": "wolverine",
+      "version": "proposta-2026-12-31",
+      "name": "Wolverine — Fúria Mutante",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Wolverine, Best There Is"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2026-12-31",
+      "source_filters": {
+        "collection_role": "approved_candidate",
+        "source_path": "decks/wolverine/proposta-2026-12-31/deck.txt",
+        "list_fingerprint": "1753e7deba000531e27c04d417c8e3d04ba3d1b057a889a6aadff92ee1643bcb",
+        "composition_fingerprint": "732922c80ad460ad1379a46164e0204e13dec83c20eab44cf1b42ec6776420ea",
+        "commander_fingerprint": "8a9cbb00f737c4958ac44f3573b6407d1bffc8f79fba6c101149b94d884c808a",
+        "matchmaking_preferred": true
+      },
+      "source_bracket": 3,
+      "sha256": "ef3fa33b90d4d8f3edb5ff3497096a7251026c4cf26856b89d961bd2d71d57e6",
+      "colors": [
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Marvel"
+      ],
+      "primary_style": "aggro",
+      "secondary_styles": [
+        "midrange"
+      ],
+      "tags": [
+        "combat",
+        "equipment",
+        "counters"
+      ],
+      "pace": "fast",
+      "win_conditions": [
+        "combat",
+        "commander_damage"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-31",
+        "game_changers": {
+          "Gamble": [
+            "tutors"
+          ],
+          "Worldly Tutor": [
+            "tutors"
+          ],
+          "Jeska's Will": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 alto; B4 baixo aceitável após revisão.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/wolverine/proposta-2026-12-31/deck.txt",
+      "manifest_json": "decks/wolverine/proposta-2026-12-31/deck.json",
+      "guide_md": "decks/wolverine/proposta-2026-12-31/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-31",
+        "notes": [
+          "Lista apresentada e aprovada por Lucas em conversa; atualização no EDHPlay não verificada.",
+          "Estrutura conferida; nome Oracle, identidade, legalidade e bracket final pendentes.",
+          "Não representa confirmação de composição física."
+        ]
+      }
     }
   ],
-  "status": "61 listas, 31 famílias; 16 snapshots EDHPlay registrados como pending, sem alterar ativos históricos."
+  "status": "62 listas, 32 famílias; Wolverine adicionado como candidato pendente."
 }

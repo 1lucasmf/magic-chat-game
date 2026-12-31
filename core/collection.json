@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-31",
   "profiles": [
     {
       "key": "cloud",
@@ -305,6 +305,25 @@
         "version": "original"
       },
       "guide": "docs/guides/decks/santa-tartaruga.html",
+      "studio": null
+    },
+    {
+      "key": "wolverine",
+      "id": "wolverine",
+      "name": "Wolverine — Fúria Mutante",
+      "online": {
+        "id": "wolverine",
+        "version": "proposta-2026-12-31"
+      },
+      "physical": {
+        "status": "unconfirmed",
+        "version": null
+      },
+      "matchmaking_default": {
+        "id": "wolverine",
+        "version": "proposta-2026-12-31"
+      },
+      "guide": "docs/guides/decks/wolverine.html",
       "studio": null
     }
   ]

@@ -1,6 +1,6 @@
 {
   "protocol_version": "0.5.1",
-  "catalog_revision": "2418ccd092b239bef254f311b06ecf965a963943c8cdf4a631c7dfc3c63e5b6b",
+  "catalog_revision": "ec05b2d8fd5898193e44efa5925a6d162f674ce127671d556fb6e3f0983d848b",
   "entries": [
     {
       "id": "cloud",
@@ -4144,6 +4144,79 @@
       },
       "source_filters": {
         "matchmaking_preferred": false,
+        "precon_comparison": null
+      },
+      "training_ready": false,
+      "suggested_bracket": 3
+    },
+    {
+      "id": "wolverine",
+      "version": "proposta-2026-12-31",
+      "name": "Wolverine — Fúria Mutante",
+      "status": "pending",
+      "active": true,
+      "commanders": [
+        "Wolverine, Best There Is"
+      ],
+      "origin_type": "custom",
+      "colors": [
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Marvel"
+      ],
+      "primary_style": "aggro",
+      "secondary_styles": [
+        "midrange"
+      ],
+      "tags": [
+        "combat",
+        "equipment",
+        "counters"
+      ],
+      "sha256": "ef3fa33b90d4d8f3edb5ff3497096a7251026c4cf26856b89d961bd2d71d57e6",
+      "deck_txt": "decks/wolverine/proposta-2026-12-31/deck.txt",
+      "manifest_json": "decks/wolverine/proposta-2026-12-31/deck.json",
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "evaluated_at": "2026-12-31",
+        "game_changers": {
+          "Gamble": [
+            "tutors"
+          ],
+          "Worldly Tutor": [
+            "tutors"
+          ],
+          "Jeska's Will": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ]
+      },
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2026-12-31"
+      },
+      "source_filters": {
+        "matchmaking_preferred": true,
         "precon_comparison": null
       },
       "training_ready": false,

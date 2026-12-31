@@ -1,3 +1,8 @@
+# Wolverine — Fúria Mutante · 2026-12-31
+
+- Lista aprovada de 100 cartas registrada no catálogo e na coleção como referência para teste, sem afirmar sincronização com EDHPlay ou impressão física.
+- Guia ilustrado com mecânicas, exemplos e imagens ampliáveis; Oracle, legalidade e bracket final permanecem pendentes.
+
 # Changelog
 ## Arena Web 0.7.1 / Hub 1.0.4 — 2026-12-29
 - Lobby dos decks Commander registrados: 61 versões/31 famílias e 16 referências online, seleção independente, status, links canônicos e proposta de configuração 0.5.1 para Commander Chat. Não aplica listas reais ao motor original.

@@ -20,3 +20,5 @@
 - Testar a experiência real Android e links HTMLPreview no ambiente do usuário; considerar habilitar hospedagem estática no GitHub Pages.
 - Refinar tags e quiz com a taxonomia central, e migrar apenas diretórios que tragam benefício comprovado.
 - Performance: registrar partidas reais no ledger privado, validar retomada e estatísticas; não migrar dados privados ao Git.
+
+- Wolverine: validar nomes Oracle e legalidade, importar no EDHPlay e testar a versão proposta antes de confirmar bracket ou impressão.

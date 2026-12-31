@@ -1,0 +1,692 @@
+{
+  "id": "wolverine",
+  "version": "proposta-2026-12-31",
+  "name": "Wolverine — Fúria Mutante",
+  "status": "pending",
+  "bracket": null,
+  "source": "decks/wolverine/proposta-2026-12-31/deck.txt",
+  "verified_at": null,
+  "commanders": [
+    "Wolverine, Best There Is"
+  ],
+  "cards": [
+    {
+      "name": "Wolverine, Best There Is",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "commander"
+    },
+    {
+      "name": "Bloodstained Mire",
+      "count": 1,
+      "oracle_id": "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Boseiju, Who Endures",
+      "count": 1,
+      "oracle_id": "bf1341dd-41a3-49f6-87ec-63170dde4324",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Cinder Glade",
+      "count": 1,
+      "oracle_id": "dfac0258-e148-4d7d-8ded-fc2466d9caa6",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Command Tower",
+      "count": 1,
+      "oracle_id": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Copperline Gorge",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Cragcrown Pathway // Timbercrown Pathway",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Forest",
+      "count": 10,
+      "oracle_id": "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Game Trail",
+      "count": 1,
+      "oracle_id": "00de57d2-7cb6-4337-9bc6-f6711e4dfabf",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Karplusan Forest",
+      "count": 1,
+      "oracle_id": "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Kessig Wolf Run",
+      "count": 1,
+      "oracle_id": "c6911265-54ef-4c16-bcf2-1ffb24b7d426",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Misty Rainforest",
+      "count": 1,
+      "oracle_id": "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Mountain",
+      "count": 8,
+      "oracle_id": "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Rockfall Vale",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Rogue's Passage",
+      "count": 1,
+      "oracle_id": "f29dc596-2121-4421-8463-15f6c2e8b9b3",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Rootbound Crag",
+      "count": 1,
+      "oracle_id": "9516c4c1-d72d-434f-97e1-6a862434a169",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Skarrg, the Rage Pits",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sokenzan, Crucible of Defiance",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Spire Garden",
+      "count": 1,
+      "oracle_id": "45fe016e-1a09-410c-bbe3-4663ba06c5b7",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Stomping Ground",
+      "count": 1,
+      "oracle_id": "16052b52-ade1-406f-a06b-ce7ea607fb63",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Wooded Foothills",
+      "count": 1,
+      "oracle_id": "6587a463-a108-4854-b6d1-944e89b8c8a4",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Basilisk Collar",
+      "count": 1,
+      "oracle_id": "f5f4dd28-f4ae-4d39-b9b8-6ebfd63c93fe",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Birds of Paradise",
+      "count": 1,
+      "oracle_id": "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Bushwhack",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Commander's Plate",
+      "count": 1,
+      "oracle_id": "cae166de-e681-40a0-83a8-3c17cf40e2fc",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Delighted Halfling",
+      "count": 1,
+      "oracle_id": "f9d3b046-0b95-4103-a630-4b3fb88bb60b",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Elvish Mystic",
+      "count": 1,
+      "oracle_id": "3f3b2c10-21f8-4e13-be83-4ef3fa36e123",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Goro-Goro, Disciple of Ryusei",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Gamble",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Brotherhood's End",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Hawkeye's Bow",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Llanowar Elves",
+      "count": 1,
+      "oracle_id": "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Rancor",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Shadowspear",
+      "count": 1,
+      "oracle_id": "8b27326f-e7b8-4a4d-b589-df459246d19a",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Snakeskin Veil",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Sol Ring",
+      "count": 1,
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Trailblazer's Boots",
+      "count": 1,
+      "oracle_id": "634d5009-cbf3-44cb-8c15-7057f501a210",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Tamiyo's Safekeeping",
+      "count": 1,
+      "oracle_id": "bb2b324c-970a-4920-884e-c92ba49669f0",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Tyvar's Stand",
+      "count": 1,
+      "oracle_id": "4247b667-a0a8-4995-97c7-622d20132f7d",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Vandalblast",
+      "count": 1,
+      "oracle_id": "3567c3c8-b3c7-45b7-935b-b1fdbc973720",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Worldly Tutor",
+      "count": 1,
+      "oracle_id": "e8863518-0bfa-49c3-8c6e-6c9116a81051",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Arcane Signet",
+      "count": 1,
+      "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Star of Extinction",
+      "count": 1,
+      "oracle_id": "48220e6c-5752-46e0-9b7f-f0eef274d929",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Brotherhood Regalia",
+      "count": 1,
+      "oracle_id": "d169738e-af0b-4488-a399-3aa1d1933aa1",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Heroic Intervention",
+      "count": 1,
+      "oracle_id": "24882fa2-3fe9-4c1b-aa3d-0e6488b9db27",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Hunter's Bow",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Hunter's Talent",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Kediss, Emberclaw Familiar",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Nature's Lore",
+      "count": 1,
+      "oracle_id": "78826359-fe63-44ad-adc4-a17ffcd710e4",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Power Fist",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Wolverine, Fierce Fighter",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Ram Through",
+      "count": 1,
+      "oracle_id": "4b1befff-48fa-47a3-832e-bdaf43495c02",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Rampant Growth",
+      "count": 1,
+      "oracle_id": "8539f295-5d58-4436-a73a-b9277c4c7795",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Scavenging Ooze",
+      "count": 1,
+      "oracle_id": "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Season of Growth",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "count": 1,
+      "oracle_id": "c8b143ad-43ec-4e0d-a440-e348daa31391",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Temur Battle Rage",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Three Visits",
+      "count": 1,
+      "oracle_id": "1b882a0e-0ede-4d1a-bd1a-9b7cffbcde8e",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Beast Within",
+      "count": 1,
+      "oracle_id": "7735eeba-693b-47e2-bd51-414379cf1016",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Chaos Warp",
+      "count": 1,
+      "oracle_id": "07a0cba9-8768-4fd9-a3d5-b0f83b4bf8e8",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Deflecting Swat",
+      "count": 1,
+      "oracle_id": "ae120613-97d6-4393-b39d-c3e6c076f5d6",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Epic Fight",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Eternal Witness",
+      "count": 1,
+      "oracle_id": "30b24e8e-3b0e-4d8e-90f3-f66eb7c1858c",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Hunter's Insight",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Chaos Terminator Lord",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Jeska's Will",
+      "count": 1,
+      "oracle_id": "0fd114c4-092b-4e28-b0dc-ef529f3bc73e",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Kodama of the West Tree",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Mithril Coat",
+      "count": 1,
+      "oracle_id": "3dc364f3-3094-4660-80ca-9418588c7fde",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Rhythm of the Wild",
+      "count": 1,
+      "oracle_id": "acfa77fd-3610-4f12-9c3c-bd860ce91700",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "X-23, Deadly Weapon",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Bear Umbra",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Halana and Alena, Partners",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Hulkbuster Armor",
+      "count": 1,
+      "oracle_id": "abc3f55e-5fc6-44b3-a2f5-b8f49d93249f",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Mjölnir, Hammer of Thor",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Neyith of the Dire Hunt",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Panther Habit",
+      "count": 1,
+      "oracle_id": "75ec25b3-ae91-46be-af8b-2649727638f4",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Wolverine, Claws Out",
+      "count": 1,
+      "oracle_id": null,
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Karlach, Fury of Avernus",
+      "count": 1,
+      "oracle_id": "037355be-71e7-4866-80a6-80352c304970",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Chandra's Ignition",
+      "count": 1,
+      "oracle_id": "f61680da-606e-4d16-b0a0-361aa5210901",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Return of the Wildspeaker",
+      "count": 1,
+      "oracle_id": "2b76f9e9-cd28-4eaf-8674-215c34263f96",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Xenagos, God of Revels",
+      "count": 1,
+      "oracle_id": "cb15a8dd-57fe-466f-847e-66476b690a1f",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Embercleave",
+      "count": 1,
+      "oracle_id": "4d6120d6-fcce-40bc-9fc6-e1f5beb6c728",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Vigor",
+      "count": 1,
+      "oracle_id": "70787d8b-0a40-43ea-837a-9617dc13e7e5",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    },
+    {
+      "name": "Blasphemous Act",
+      "count": 1,
+      "oracle_id": "7a2484a9-04fd-41a0-8224-610c1c07ed10",
+      "proxy_name": null,
+      "custom_text": null,
+      "role": "main"
+    }
+  ],
+  "custom_agreement": false,
+  "notes": [
+    "Lista apresentada e aprovada por Lucas em conversa; atualização no EDHPlay não verificada.",
+    "Estrutura conferida; nome Oracle, identidade, legalidade e bracket final pendentes.",
+    "Não representa confirmação de composição física."
+  ]
+}
