@@ -26,3 +26,5 @@
 - Performance: registrar partidas reais no ledger privado, validar retomada e estatísticas; não migrar dados privados ao Git.
 
 - Wolverine: validar nomes Oracle e legalidade, importar no EDHPlay e testar a versão proposta antes de confirmar bracket ou impressão.
+
+- Cloud voo/golpe duplo: confirmar composição física completa e validar Oracle, legalidade e bracket após teste.

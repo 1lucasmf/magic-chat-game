@@ -5855,6 +5855,99 @@
           "Não representa confirmação de composição física."
         ]
       }
+    },
+    {
+      "id": "cloud",
+      "version": "voo-golpe-duplo-2027-01-01",
+      "name": "Cloud Equipado",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Cloud, Ex-SOLDIER"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2027-01-01",
+      "source_filters": {
+        "collection_role": "user_upgrade_candidate",
+        "source_path": "decks/lucas-edhplay-b3/Cloud_Equipado.txt",
+        "list_fingerprint": "5c83be2e3c2ff11b1916de6697d65fd972f874b7002b02279716bd26710aa30e",
+        "composition_fingerprint": "c6ea1a7aa3233ef76d8af74ebe9e62e56ba13c4e1720d08d5c51aae76b61afa9",
+        "commander_fingerprint": "2fd917ebf174410622d0dc2bc185961b99178c4a09f543aeba85fde9f7baa29c",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "ca3cdb76e41f13f81b5c5ebf03c07b5230fbb8113e5254cf0c793806e45ee99e",
+      "colors": [
+        "W",
+        "R",
+        "G"
+      ],
+      "themes": [
+        "Final Fantasy VII"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [],
+      "tags": [
+        "equipment",
+        "voltron",
+        "treasure",
+        "artifacts",
+        "extra_combat"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2026-12-28",
+        "game_changers": {
+          "Enlightened Tutor": [
+            "tutors"
+          ],
+          "Jeska's Will": [
+            "resource_advantage"
+          ],
+          "Smothering Tithe": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 3,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": 3,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "3 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Objetivo B3 indicado pela coleção; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/cloud/voo-golpe-duplo-2027-01-01/deck.txt",
+      "manifest_json": "decks/cloud/voo-golpe-duplo-2027-01-01/deck.json",
+      "guide_md": "decks/cloud/voo-golpe-duplo-2027-01-01/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2027-01-01",
+        "notes": [
+          "Versão derivada da lista jogada: Iron Man Armor e Fireshrieker substituem Aettir and Priwen e Conformer Shuriken.",
+          "Usuário informou que fez as duas trocas; composição física completa e sincronização EDHPlay não confirmadas.",
+          "Oracle e legalidade pendentes."
+        ]
+      }
     }
   ],
   "status": "62 listas, 32 famílias; Wolverine adicionado como candidato pendente."

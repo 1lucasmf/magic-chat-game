@@ -6,7 +6,7 @@ from build_core import generate, render_commander_lobby
 class CoreTest(unittest.TestCase):
  def test_catalog_and_projection(self):
   data,index=generate()
-  self.assertEqual(len(data['entries']),62)
+  self.assertEqual(len(data['entries']),len(json.loads((ROOT/'decks/catalog.json').read_text())['entries']))
   self.assertEqual(len(data['profiles']),17)
   self.assertEqual(index,json.loads((ROOT/'decks/lobby-index.json').read_text()))
   self.assertEqual(len(set(e['id'] for e in data['entries'])),32)

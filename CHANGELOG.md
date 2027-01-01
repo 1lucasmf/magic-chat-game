@@ -1,3 +1,7 @@
+# Cloud Equipado — voo e golpe duplo · 2027-01-01
+
+- Nova versão para teste: entram Iron Man Armor e Fireshrieker; saem Aettir and Priwen e Conformer Shuriken. SOLDIER Military Program mantido. Snapshot anterior preservado; composição física completa e sincronização EDHPlay não confirmadas.
+
 # Commander Chat v0.6.0 — modo econômico e Expert competitivo
 
 - Modo econômico mobile: mão em lista completa selecionável, miniaturas contextuais, deltas e consultas sob demanda. Modo imersivo v0.5.2 e clássico preservados.
