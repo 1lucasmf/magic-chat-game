@@ -9,3 +9,27 @@ if(entry){
  const names=MagicCore.tally(entry.cards);for(const item of document.querySelectorAll('[data-card]'))if(!names.has(MagicCore.normalize(item.dataset.card)))item.dataset.outside='1';
 }
 document.querySelectorAll('[data-card]').forEach(async el=>{let n=el.dataset.card;el.textContent=n;try{let r=await fetch('https://api.scryfall.com/cards/named?exact='+encodeURIComponent(n));let c=await r.json();let img=c.image_uris?.normal||c.card_faces?.[0]?.image_uris?.normal;if(img){el.innerHTML='<img loading="lazy" src="'+img+'" alt="'+n+'"><span>'+n+'</span>';el.onclick=()=>openCard(img,n)}else el.innerHTML='<span>'+n+'</span>'}catch(e){el.textContent=n}finally{if(el.dataset.outside){const note=document.createElement('small');note.className='missing-card';note.textContent='Não consta por nome exato na lista';el.append(note)}}});
+
+if(entry){
+ const section=document.createElement('section');section.className='guide-section card-consult';section.id='lista-cartas';
+ section.innerHTML='<h2>Consultar as cartas do deck</h2><p>Lista da referência online <strong></strong>. Toque em uma carta para ver suas habilidades e dicas de uso. A versão física pode ser diferente.</p><label for="card-filter">Buscar na lista</label><input id="card-filter" type="search" placeholder="Nome da carta" autocomplete="off"><p class="card-count" aria-live="polite"></p><div class="card-list"></div>';
+ section.querySelector('strong').textContent=entry.version; document.querySelector('#cartas').after(section);
+ const nav=document.createElement('a');nav.href='#lista-cartas';nav.textContent='Lista e consulta';document.querySelector('.guide-nav').append(nav);
+ const list=section.querySelector('.card-list'),filter=section.querySelector('input'),count=section.querySelector('.card-count');
+ const rows=[...MagicCore.tally(entry.cards).values()].sort((a,b)=>a.name.localeCompare(b.name));
+ for(const row of rows){
+  const item=document.createElement('details');item.className='card-entry';item.dataset.name=MagicCore.normalize(row.name);const summary=document.createElement('summary');summary.textContent=(row.count>1?row.count+'× ':'')+row.name;item.append(summary);const content=document.createElement('div');content.className='card-entry-content';item.append(content);list.append(item);
+  item.addEventListener('toggle',async()=>{if(!item.open||item.dataset.loaded)return;item.dataset.loaded='loading';content.textContent='Consultando a carta…';
+   try{const response=await fetch('https://api.scryfall.com/cards/named?exact='+encodeURIComponent(row.name));if(!response.ok)throw Error('Carta não encontrada');const card=await response.json();
+    let pt=null;try{const query='!"'+card.name.replace(/"/g,'')+'" lang:pt';const tr=await fetch('https://api.scryfall.com/cards/search?q='+encodeURIComponent(query));if(tr.ok){const data=await tr.json();pt=data.data?.find(x=>x.printed_text||x.card_faces?.some(f=>f.printed_text))||null;}}catch(_){}
+    const advice=MagicCardConsult.guidance(card,id);content.textContent='';
+    function para(label,value){const p=document.createElement('p'),b=document.createElement('strong');b.textContent=label+' ';p.append(b,document.createTextNode(value));content.append(p)}
+    para('O que faz:',advice.what);para('Como usar:',advice.play);para('Nível da dica:',advice.kind);
+    const text=pt?(pt.printed_text||(pt.card_faces||[]).map(f=>f.printed_text||'').filter(Boolean).join(' / ')):(card.oracle_text||(card.card_faces||[]).map(f=>f.oracle_text||'').filter(Boolean).join(' / '));
+    if(text)para(pt?'Texto em português (Scryfall):':'Texto de referência em inglês (português indisponível):',text);
+    const link=document.createElement('a');link.href=card.scryfall_uri||'https://scryfall.com/search?q='+encodeURIComponent(row.name);link.target='_blank';link.rel='noopener noreferrer';link.textContent='Abrir carta no Scryfall';content.append(link);item.dataset.loaded='yes';
+   }catch(_){content.textContent='Não foi possível consultar a carta agora. Confira sua conexão e reabra para tentar novamente.';delete item.dataset.loaded;}
+  });
+ }
+ function apply(){const q=MagicCore.normalize(filter.value);let shown=0;for(const el of list.children){el.hidden=!el.dataset.name.includes(q);if(!el.hidden)shown++}count.textContent=shown+' nomes · '+MagicCore.total(entry.cards)+' cartas na lista';}filter.addEventListener('input',apply);apply();
+}

@@ -3,3 +3,5 @@
 .version-info{margin:1rem 0;padding:1rem;border:1px solid var(--line);border-radius:14px}.version-info a{color:var(--accent)}.missing-card{font-size:.75rem;color:#f2ca7b}.guide-nav a:focus-visible{outline:2px solid var(--accent)}
 
 .mechanic{padding:1rem 0;border-top:1px solid var(--line)}.mechanic h3{color:var(--accent);margin:.5rem 0}.mechanic-layout{display:grid;grid-template-columns:minmax(220px,1fr) minmax(240px,1fr);gap:1.2rem;align-items:center}.mechanic-layout p{line-height:1.6}.mechanic .mini-card{flex-basis:110px}@media(max-width:700px){.mechanic-layout{grid-template-columns:1fr}}
+
+.card-consult input{display:block;width:100%;max-width:32rem;padding:.75rem;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);font:inherit;margin:.5rem 0}.card-list{display:grid;gap:.45rem}.card-entry{background:var(--panel2);border-radius:10px;padding:.7rem .9rem}.card-entry summary{cursor:pointer;font-weight:700}.card-entry-content{line-height:1.55;white-space:pre-line}.card-entry-content a{color:var(--accent)}.card-count{color:var(--muted)}

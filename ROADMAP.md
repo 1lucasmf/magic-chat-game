@@ -1,4 +1,7 @@
 # Roadmap
+## Deck Guides 1.1.0
+- Consulta individual e lista da versão online no guia; ampliar e revisar orientações específicas de cada carta e seus contextos.
+- Validar consulta no Android e disponibilidade de traduções do Scryfall.
 ## Commander Chat v0.6.0 — modo econômico
 - Protocolo e projeção compacta implementados, modo imersivo preservado; Expert com verificação explícita antes de passar.
 - Próximo gate: comparar partida no celular (franquia inicial/final, duração, autonomia, ameaças e interações); não estimar tokens a partir de percentuais de franquia.
