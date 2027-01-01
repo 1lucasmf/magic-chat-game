@@ -5948,6 +5948,90 @@
           "Oracle e legalidade pendentes."
         ]
       }
+    },
+    {
+      "id": "smaug",
+      "version": "edhplay-2027-01-01",
+      "name": "Smaug — Tesouros e Fogo",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Smaug the Impenetrable"
+      ],
+      "origin_type": "custom",
+      "source_type": "list",
+      "source_url": null,
+      "source_date": "2027-01-01",
+      "source_filters": {
+        "collection_role": "edhplay_snapshot",
+        "source_path": "decks/smaug/edhplay-2027-01-01/deck.txt",
+        "list_fingerprint": "d2b5d8342a34986b8ac372ff1f3e9381b17dd9563971f15726c55df904bdfea2",
+        "composition_fingerprint": "a6eb011d40c94ef90f349d90c31207910788e386b961ca8891fba8f2a61a5974",
+        "commander_fingerprint": "7673a86f52313292673532d2ef1a57f8420c330752a27d8c6fff36ded6f84309",
+        "matchmaking_preferred": false
+      },
+      "source_bracket": 3,
+      "sha256": "598dcfccbb4756f2270d98c41d993e3b6729dc025197feb5b4c7467eea1d3846",
+      "colors": [
+        "B",
+        "R"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [],
+      "tags": [
+        "treasure",
+        "artifacts",
+        "burn",
+        "big_mana"
+      ],
+      "pace": "midrange",
+      "win_conditions": [
+        "combat"
+      ],
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "source": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+        "evaluated_at": "2027-01-01",
+        "game_changers": {
+          "Jeska's Will": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": null,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ],
+        "rationale": "Lista revisada; avaliação estratégica pendente.",
+        "note": "O mínimo não é o Bracket final. Revisão estratégica e regras oficiais atuais são indispensáveis."
+      },
+      "deck_txt": "decks/smaug/edhplay-2027-01-01/deck.txt",
+      "manifest_json": "decks/smaug/edhplay-2027-01-01/deck.json",
+      "guide_md": "decks/smaug/edhplay-2027-01-01/guia.md",
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2027-01-01",
+        "notes": [
+          "Lista EDHPlay informada pelo usuário em 2027-01-01; sideboard e maybeboard são separados e não entram no jogo.",
+          "Validação estrutural aplicada; Oracle, legalidade e Bracket completos pendentes."
+        ]
+      }
     }
   ],
   "status": "62 listas, 32 famílias; Wolverine adicionado como candidato pendente."

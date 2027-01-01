@@ -1,3 +1,7 @@
+# Smaug — EDHPlay atualizado · 2027-01-01
+
+- Lista principal de 100 cartas informada pelo usuário; sideboard e maybeboard separados. Versão anterior preservada; Oracle, legalidade e bracket pendentes.
+
 # Deck Guides 1.1.0 — consulta por carta · 2027-01-01
 
 - Lista pesquisável por versão online no guia, com consulta sob demanda ao Scryfall, texto em português quando disponível e dicas específicas ou gerais identificadas. Sem afirmar análise individual completa; imagens não são carregadas na lista.

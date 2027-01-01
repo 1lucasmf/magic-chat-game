@@ -1,6 +1,6 @@
 {
   "protocol_version": "0.5.1",
-  "catalog_revision": "31a705ff211d65fe64a8682c51d708b0f29cbe6b3bb2eef7949449d92bdf50d5",
+  "catalog_revision": "6e058dc4823b3089af57e43b6b9966374739bdf78240056f6722cb2256ccf81f",
   "entries": [
     {
       "id": "cloud",
@@ -4295,6 +4295,72 @@
       },
       "training_ready": false,
       "suggested_bracket": 3
+    },
+    {
+      "id": "smaug",
+      "version": "edhplay-2027-01-01",
+      "name": "Smaug — Tesouros e Fogo",
+      "status": "pending",
+      "active": false,
+      "commanders": [
+        "Smaug the Impenetrable"
+      ],
+      "origin_type": "custom",
+      "colors": [
+        "B",
+        "R"
+      ],
+      "themes": [
+        "Tolkien"
+      ],
+      "primary_style": "midrange",
+      "secondary_styles": [],
+      "tags": [
+        "treasure",
+        "artifacts",
+        "burn",
+        "big_mana"
+      ],
+      "sha256": "598dcfccbb4756f2270d98c41d993e3b6729dc025197feb5b4c7467eea1d3846",
+      "deck_txt": "decks/smaug/edhplay-2027-01-01/deck.txt",
+      "manifest_json": "decks/smaug/edhplay-2027-01-01/deck.json",
+      "bracket_assessment": {
+        "rule_snapshot": "2026-12-14",
+        "evaluated_at": "2027-01-01",
+        "game_changers": {
+          "Jeska's Will": [
+            "resource_advantage"
+          ]
+        },
+        "game_changer_count": 1,
+        "fast_mana_count": 0,
+        "minimum_by_known_constraints": 3,
+        "strategic_bracket": null,
+        "estimated_bracket": null,
+        "status": "provisional",
+        "causes": [
+          "1 Game Changer(s)"
+        ],
+        "unknown_traits": [
+          "two_card_combo",
+          "multiple_extra_turns",
+          "mass_land_denial"
+        ]
+      },
+      "validation": {
+        "structural": true,
+        "metadata": false,
+        "commander": false,
+        "legality": false,
+        "guide_complete": false,
+        "reviewed_at": "2027-01-01"
+      },
+      "source_filters": {
+        "matchmaking_preferred": false,
+        "precon_comparison": null
+      },
+      "training_ready": false,
+      "suggested_bracket": null
     }
   ]
 }
