@@ -1,3 +1,7 @@
+# Deck Guides 1.1.0 — consulta por carta · 2027-01-01
+
+- Lista pesquisável por versão online no guia, com consulta sob demanda ao Scryfall, texto em português quando disponível e dicas específicas ou gerais identificadas. Sem afirmar análise individual completa; imagens não são carregadas na lista.
+
 # Cloud Equipado — voo e golpe duplo · 2027-01-01
 
 - Nova versão para teste: entram Iron Man Armor e Fireshrieker; saem Aettir and Priwen e Conformer Shuriken. SOLDIER Military Program mantido. Snapshot anterior preservado; composição física completa e sincronização EDHPlay não confirmadas.
